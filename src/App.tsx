@@ -1,13 +1,25 @@
 import { Layout } from './components/Layout';
+import { LearningDataProvider } from './data/LearningDataContext';
 import { EmptyState } from './components/Status';
 import { useRoute } from './lib/router';
-import { ComingSoon } from './pages/ComingSoon';
+import { ProgressPage } from './pages/ProgressPage';
+import { ReviewPage } from './pages/ReviewPage';
+import { SettingsPage } from './pages/SettingsPage';
+import { VocabularyPage } from './pages/VocabularyPage';
 import { ExplorePage } from './pages/ExplorePage';
 import { PathPage, PathsPage } from './pages/PathsPage';
 import { StoryPage } from './pages/StoryPage';
 import { TodayPage } from './pages/TodayPage';
 
 export function App() {
+  return (
+    <LearningDataProvider>
+      <Routes />
+    </LearningDataProvider>
+  );
+}
+
+function Routes() {
   const route = useRoute();
   return (
     <Layout route={route}>
@@ -24,13 +36,13 @@ export function App() {
           case 'story':
             return <StoryPage key={route.id} id={route.id} />;
           case 'vocabulary':
-            return <ComingSoon title="Vocabulary" description="Saved words will be listed here." />;
+            return <VocabularyPage />;
           case 'review':
-            return <ComingSoon title="Review" description="Spaced-repetition review of your saved words will appear here." />;
+            return <ReviewPage />;
           case 'progress':
-            return <ComingSoon title="Progress" description="Stories completed, quiz results and review activity will appear here." />;
+            return <ProgressPage />;
           case 'settings':
-            return <ComingSoon title="Settings" description="Level, display, backup and data settings will appear here." />;
+            return <SettingsPage />;
           case 'not-found':
             return <EmptyState title="Page not found" />;
         }

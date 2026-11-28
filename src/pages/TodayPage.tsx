@@ -3,6 +3,38 @@ import { useManifest } from '../content/hooks';
 import { EmptyState, ErrorMessage, Loading, PageTitle } from '../components/Status';
 import { StoryCard } from '../components/StoryCard';
 import { href } from '../lib/router';
+import { useLearningData } from '../data/LearningDataContext';
+import { summarise } from '../domain/stats';
+import { formatLevel } from '../domain/difficulty';
+
+function LearningSummary() {
+  const { status, data, now } = useLearningData();
+  if (status === 'loading') return null;
+  const s = summarise(data, now());
+  return (
+    <section aria-labelledby="summary-heading" className="grid gap-3 sm:grid-cols-2">
+      <h2 id="summary-heading" className="sr-only">
+        Your learning
+      </h2>
+      <a
+        href={href('review')}
+        className="rounded-xl border border-stone-200 bg-white p-4 hover:border-accent-600/40 dark:border-stone-800 dark:bg-stone-900"
+      >
+        <p className="text-sm text-stone-600 dark:text-stone-400">Words to review</p>
+        <p className="text-2xl font-semibold tabular-nums">{s.wordsDue}</p>
+        <p className="text-xs text-stone-500">{s.wordsDue > 0 ? 'Review now →' : `${s.wordsLearning} words in your review list`}</p>
+      </a>
+      <a
+        href={href('progress')}
+        className="rounded-xl border border-stone-200 bg-white p-4 hover:border-accent-600/40 dark:border-stone-800 dark:bg-stone-900"
+      >
+        <p className="text-sm text-stone-600 dark:text-stone-400">Stories completed</p>
+        <p className="text-2xl font-semibold tabular-nums">{s.storiesCompleted}</p>
+        <p className="text-xs text-stone-500">Target {formatLevel(data.settings.targetLevel)}</p>
+      </a>
+    </section>
+  );
+}
 
 function greeting(): string {
   const hour = new Date().getHours();
@@ -50,6 +82,7 @@ export function TodayPage() {
                   </p>
                 )}
               </section>
+              <LearningSummary />
               {others.length > 0 && (
                 <section aria-labelledby="recent-heading">
                   <h2 id="recent-heading" className="mb-3 font-medium">
