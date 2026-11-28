@@ -10,15 +10,27 @@ import { href } from '../lib/router';
 
 type Filter = 'all' | 'learning' | 'due' | 'known';
 
-/** Lower-case, tone marks and spaces removed, so "jinzhang" finds "jǐn zhāng". */
-export function normaliseForSearch(text: string): string {
-  return text.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ü/g, 'v').replace(/\s+/g, '');
+/**
+ * Lower-case, tone marks and spaces removed, so "jinzhang" finds "jǐn zhāng". ü (with or without a tone
+ * mark) becomes `umlaut` before tone marks are stripped, so it is not lost as a plain u.
+ */
+export function normaliseForSearch(text: string, umlaut: 'v' | 'u' = 'v'): string {
+  return text
+    .toLowerCase()
+    .normalize('NFC')
+    .replace(/[üǖǘǚǜ]/g, umlaut)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\s+/g, '');
 }
 
+/** Matches Chinese, English, notes and pinyin; ü can be typed as v or u. */
 export function matchesSearch(word: SavedWord, query: string): boolean {
   const q = normaliseForSearch(query);
   if (!q) return true;
-  return [word.word, word.pinyin, word.meaning, word.note ?? ''].some((field) => normaliseForSearch(field).includes(q));
+  return [word.word, word.pinyin, word.meaning, word.note ?? ''].some(
+    (field) => normaliseForSearch(field).includes(q) || normaliseForSearch(field, 'u').includes(q),
+  );
 }
 
 function StatusLabel({ word, now }: { word: SavedWord; now: Date }) {

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useLearningData } from '../data/LearningDataContext';
-import { dueWords, formatInterval, GRADES, previewIntervals, SAME_SESSION_MS, type Grade } from '../data/srs';
+import { dueWords, formatInterval, GRADES, isDue, previewIntervals, SAME_SESSION_MS, type Grade } from '../data/srs';
 import type { SavedWord } from '../data/types';
 import { EmptyState, Loading, PageTitle } from '../components/Status';
 import { ExampleBlock } from '../components/story/WordPanel';
@@ -83,9 +83,19 @@ function ReviewCard({ word, onGrade }: { word: SavedWord; onGrade: (grade: Grade
   );
 }
 
+/** The first word in the session queue that is due now; cards in short learning steps wait their turn. */
+export function nextDue(queue: string[], words: SavedWord[], now: Date): SavedWord | undefined {
+  for (const id of queue) {
+    const word = words.find((w) => w.id === id);
+    if (word && isDue(word, now)) return word;
+  }
+  return undefined;
+}
+
 export function ReviewPage() {
   const { status, data, now, reviewWord } = useLearningData();
   const [session, setSession] = useState<Session | null>(null);
+  const [, setTick] = useState(0);
 
   useEffect(() => {
     if (status === 'ready' && session === null) {
@@ -93,21 +103,56 @@ export function ReviewPage() {
     }
   }, [status, session, data, now]);
 
-  if (status === 'loading' || session === null) return <Loading />;
+  // Words removed or marked known elsewhere drop out of the session.
+  const queue = (session?.queue ?? []).filter((id) => data.words.some((w) => w.id === id && w.status === 'learning'));
+  const at = now();
+  const current = nextDue(queue, data.words, at);
+  const waiting = !current && queue.length > 0;
 
-  const current = data.words.find((w) => w.id === session.queue[0]);
+  // While only not-yet-due learning cards remain, re-check every few seconds.
+  useEffect(() => {
+    if (!waiting) return;
+    const timer = setInterval(() => setTick((t) => t + 1), 5000);
+    return () => clearInterval(timer);
+  }, [waiting]);
+
+  if (status === 'loading' || session === null) return <Loading />;
 
   const grade = async (g: Grade) => {
     if (!current) return;
     const updated = await reviewWord(current.id, g);
     setSession((s) => {
       if (!s) return s;
-      const rest = s.queue.slice(1);
-      // Cards still in short learning steps come back at the end of this session.
+      const rest = s.queue.filter((id) => id !== current.id);
+      // Cards still in short learning steps come back in this session once they are due.
       const comesBack = updated && updated.status === 'learning' && new Date(updated.card.due).getTime() - now().getTime() <= SAME_SESSION_MS;
       return { queue: comesBack ? [...rest, current.id] : rest, done: s.done + 1, again: s.again + (g === 1 ? 1 : 0) };
     });
   };
+
+  if (waiting) {
+    const nextAt = queue
+      .map((id) => data.words.find((w) => w.id === id)!.card.due)
+      .sort()[0]!;
+    return (
+      <>
+        <PageTitle subtitle={`${session.done} done · ${queue.length} coming back soon`}>Review</PageTitle>
+        <div role="status" className="rounded-xl border border-stone-200 bg-white p-6 text-center dark:border-stone-800 dark:bg-stone-900">
+          <p className="font-medium">Next card in {formatInterval(at, new Date(nextAt))}</p>
+          <p className="mt-1 text-sm text-stone-600 dark:text-stone-400">
+            Words you are still learning come back after a short pause. Stay on this page, or come back later.
+          </p>
+          <button
+            type="button"
+            onClick={() => setSession((s) => (s ? { ...s, queue: [] } : s))}
+            className="mt-4 rounded-lg border border-stone-300 px-3 py-2 text-sm font-medium hover:bg-stone-100 dark:border-stone-700 dark:hover:bg-stone-800"
+          >
+            End session
+          </button>
+        </div>
+      </>
+    );
+  }
 
   if (!current) {
     const learning = data.words.filter((w) => w.status === 'learning');
@@ -142,7 +187,7 @@ export function ReviewPage() {
     );
   }
 
-  const remaining = session.queue.length;
+  const remaining = queue.length;
   return (
     <>
       <PageTitle subtitle={`${session.done} done · ${remaining} to go`}>Review</PageTitle>

@@ -80,6 +80,18 @@ describe('learning data', () => {
     expect(screen.getByText(/2 reviews done/)).toBeInTheDocument();
   });
 
+  it('brings an "Again" card back only once it is due', async () => {
+    const { user } = await renderAt(STORY);
+    await saveWordFromStory(user, '紧张, jǐn zhāng');
+    await go('#/review');
+    await user.click(await screen.findByRole('button', { name: 'Show answer' }));
+    await user.click(within(screen.getByRole('group', { name: 'How well did you remember?' })).getByRole('button', { name: /Again/ }));
+    expect(await screen.findByRole('status')).toHaveTextContent('Next card in 1 min');
+    expect(screen.queryByRole('button', { name: 'Show answer' })).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'End session' }));
+    expect(await screen.findByText('Session complete')).toBeInTheDocument();
+  });
+
   it('remembers quiz answers and the rating, and counts the story as completed', async () => {
     const first = await renderAt(STORY);
     await screen.findByRole('heading', { level: 1, name: '有一点辣' });
@@ -164,5 +176,11 @@ describe('vocabulary search', () => {
     expect(matchesSearch(w, 'NERV')).toBe(true);
     expect(matchesSearch(w, 'exam')).toBe(true);
     expect(matchesSearch(w, 'calm')).toBe(false);
+    const nv = { word: '女', pinyin: 'nǚ', meaning: 'female' } as Parameters<typeof matchesSearch>[0];
+    expect(normaliseForSearch('nǚ')).toBe('nv');
+    expect(matchesSearch(nv, 'nv')).toBe(true);
+    expect(matchesSearch(nv, 'nu')).toBe(true);
+    expect(matchesSearch(nv, 'nǚ')).toBe(true);
+    expect(matchesSearch({ ...nv, word: '绿', pinyin: 'lǜ' }, 'lv')).toBe(true);
   });
 });
