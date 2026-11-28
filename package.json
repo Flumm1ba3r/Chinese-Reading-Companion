@@ -14,7 +14,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "validate:content": "tsx scripts/validate-content.ts",
-    "update:manifest": "tsx scripts/update-manifest.ts"
+    "update:manifest": "tsx scripts/update-manifest.ts",
+    "build:hsk-data": "tsx scripts/build-hsk-data.ts",
+    "generate": "tsx scripts/generate-daily-story.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",
@@ -24,6 +26,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",

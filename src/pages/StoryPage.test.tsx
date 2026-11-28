@@ -29,7 +29,8 @@ describe('story reading', () => {
     expect(dialog).toHaveTextContent('nervous; tense');
     expect(dialog).toHaveTextContent('He feels nervous because there are so many unfamiliar dishes.');
     expect(dialog).toHaveTextContent('考试以前我很紧张。');
-    expect(dialog).toHaveTextContent('HSK 4 (estimate, not checked against the list)');
+    expect(dialog).toHaveTextContent('HSK 4');
+    expect(dialog).not.toHaveTextContent('estimate');
     expect(dialog).toHaveTextContent('New in this story');
   });
 

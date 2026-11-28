@@ -1,0 +1,6 @@
+{
+  "$comment": "Settings for the daily story generator. Edit on GitHub to change future stories; the app suggests a level on its Progress screen.",
+  "targetLevel": 3,
+  "preferredTopics": [],
+  "timeZone": "UTC"
+}

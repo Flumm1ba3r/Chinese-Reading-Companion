@@ -1,0 +1,113 @@
+import { StorySchema, STORY_SCHEMA_VERSION, type Story, type Token } from '../../src/schemas/story.schema';
+import { checkStoryContent } from '../../src/schemas/story.checks';
+import type { GeneratedStory } from './generation-schema';
+import { lookupHsk } from './hsk';
+import { pinyinWarnings } from './content';
+import type { StoryPlan } from './plan';
+import { PROMPT_VERSION } from './prompt';
+
+export interface AssembleResult {
+  story?: Story;
+  errors: string[];
+  warnings: string[];
+}
+
+const normalisePinyin = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+
+/** Turns the model's output into a published story, adding verified data and checking every rule. */
+export function assembleStory(
+  generated: GeneratedStory,
+  plan: StoryPlan,
+  meta: { model: string; generatedAt: string },
+): AssembleResult {
+  const known = new Set(plan.knownVocabulary);
+  const warnings: string[] = [];
+
+  const sentences = generated.sentences.map((s) => ({
+    chinese: s.chinese,
+    english: s.english,
+    ...(s.paragraphEnd ? { paragraphEnd: true } : {}),
+    tokens: s.tokens.map((t): Token => ({
+      text: t.text,
+      ...(t.pinyin.trim() ? { pinyin: t.pinyin.trim().replace(/\s+/g, ' ') } : {}),
+      ...(t.gloss ? { gloss: t.gloss } : {}),
+      ...(t.vocab ? { vocab: t.vocab } : {}),
+      ...(t.pinyinNote ? { pinyinNote: t.pinyinNote } : {}),
+    })),
+  }));
+  // The last sentence always ends a paragraph.
+  const last = sentences.at(-1);
+  if (last) last.paragraphEnd = true;
+
+  const vocabulary = generated.vocabulary.map((v) => {
+    const hsk = lookupHsk(v.word);
+    if (hsk && hsk.pinyin.length > 0 && !hsk.pinyin.some((p) => normalisePinyin(p) === normalisePinyin(v.pinyin))) {
+      warnings.push(`vocabulary "${v.word}": pinyin "${v.pinyin}" differs from the HSK list (${hsk.pinyin.join(' / ')})`);
+    }
+    return {
+      word: v.word,
+      pinyin: v.pinyin,
+      meaning: v.meaning,
+      ...(v.partOfSpeech ? { partOfSpeech: v.partOfSpeech } : {}),
+      contextMeaning: v.contextMeaning,
+      // HSK levels come from the word list, never from the model.
+      hskLevel: hsk?.level ?? null,
+      hskSource: hsk?.level ? ('list' as const) : ('none' as const),
+      introduction: known.has(v.word) ? ('previous' as const) : ('new' as const),
+      example: v.example,
+      ...(v.characterBreakdown.length > 0 ? { characterBreakdown: v.characterBreakdown } : {}),
+    };
+  });
+
+  const draft = {
+    schemaVersion: STORY_SCHEMA_VERSION,
+    id: `${plan.date}-${plan.topic}`,
+    date: plan.date,
+    title: generated.title,
+    titlePinyin: generated.titlePinyin,
+    titleEnglish: generated.titleEnglish,
+    topic: plan.topic,
+    ...(plan.path ? { pathId: plan.path.id, pathStep: plan.path.step } : {}),
+    targetLevel: plan.targetLevel,
+    estimatedLevel: generated.estimatedLevel,
+    estimatedReadingMinutes: Math.min(30, Math.max(5, generated.estimatedReadingMinutes)),
+    sentences,
+    englishTranslation: generated.sentences
+      .map((s, i) => s.english + (i === generated.sentences.length - 1 ? '' : s.paragraphEnd ? '\n\n' : ' '))
+      .join('')
+      .trim(),
+    vocabulary,
+    characters: generated.characters,
+    grammar: generated.grammar,
+    questions: generated.questions,
+    generationMetadata: { source: 'generated' as const, model: meta.model, promptVersion: PROMPT_VERSION, generatedAt: meta.generatedAt },
+  };
+
+  const parsed = StorySchema.safeParse(draft);
+  if (!parsed.success) {
+    return { errors: parsed.error.issues.map((i) => `${i.path.join('.') || 'story'}: ${i.message}`), warnings };
+  }
+  const story = parsed.data;
+  const issues = checkStoryContent(story);
+  const errors = issues.filter((i) => i.severity === 'error').map((i) => i.message);
+  warnings.push(...issues.filter((i) => i.severity === 'warning').map((i) => i.message));
+
+  if (new Set(story.questions.map((q) => q.correctAnswerIndex)).size === 1) {
+    warnings.push('all three questions have the answer in the same position');
+  }
+  if (/[0-9A-Za-z]/.test(story.sentences.map((s) => s.chinese).join(''))) errors.push('story contains digits or Latin letters');
+
+  // Flag readings that disagree with pinyin-pro so the learner sees them as uncertain.
+  for (const w of pinyinWarnings(story)) warnings.push(`pinyin ${w}`);
+  const uncertain = new Set(
+    pinyinWarnings(story)
+      .filter((w) => w.startsWith('reading'))
+      .map((w) => w.match(/"([^"]+)"/)?.[1])
+      .filter(Boolean),
+  );
+  for (const s of story.sentences) for (const t of s.tokens) if (uncertain.has(t.text)) t.pinyinUncertain = true;
+
+  if (errors.length > 0) return { errors, warnings };
+  story.generationMetadata.warnings = warnings;
+  return { story, errors, warnings };
+}

@@ -1,0 +1,211 @@
+import { cp, mkdtemp, readdir, readFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { sampleStory } from '../../src/test/fixtures';
+import type { Story } from '../../src/schemas/story.schema';
+import { generate } from '../generate-daily-story';
+import type { ModelResult, StoryModel } from './anthropic';
+import { assembleStory } from './assemble';
+import type { GeneratedStory } from './generation-schema';
+import { lookupHsk } from './hsk';
+import { chooseTopic, planStory } from './plan';
+import { levelGuidance, userPrompt } from './prompt';
+
+/** The sample story in the shape the model returns. */
+function asGenerated(story: Story = sampleStory()): GeneratedStory {
+  return {
+    title: story.title,
+    titlePinyin: story.titlePinyin,
+    titleEnglish: story.titleEnglish,
+    estimatedLevel: story.estimatedLevel,
+    estimatedReadingMinutes: story.estimatedReadingMinutes,
+    sentences: story.sentences.map((s) => ({
+      chinese: s.chinese,
+      english: s.english,
+      paragraphEnd: !!s.paragraphEnd,
+      tokens: s.tokens.map((t) => ({ text: t.text, pinyin: t.pinyin ?? '', gloss: t.gloss ?? null, vocab: t.vocab ?? null, pinyinNote: t.pinyinNote ?? null })),
+    })),
+    vocabulary: story.vocabulary.map((v) => ({
+      word: v.word,
+      pinyin: v.pinyin,
+      meaning: v.meaning,
+      partOfSpeech: v.partOfSpeech ?? null,
+      contextMeaning: v.contextMeaning,
+      example: v.example,
+      characterBreakdown: v.characterBreakdown ?? [],
+    })),
+    characters: story.characters,
+    grammar: story.grammar,
+    questions: story.questions,
+  };
+}
+
+const config = { targetLevel: 3, preferredTopics: [], timeZone: 'UTC' };
+const paths = [{ id: 'at-the-restaurant', title: 'At the restaurant', titleChinese: '在饭馆', description: 'd', topics: ['food' as const] }];
+
+function published(date: string, topic: Story['topic'], extra: Partial<Story> = {}): Story {
+  return { ...sampleStory(), id: `${date}-${topic}`, date, topic, isFixture: undefined, ...extra };
+}
+
+async function tempContent() {
+  const dir = await mkdtemp(path.join(os.tmpdir(), 'crc-content-'));
+  await cp(path.resolve(import.meta.dirname, '../../public/content'), dir, { recursive: true });
+  return dir;
+}
+
+const fakeModel = (...results: ModelResult[]): StoryModel & { prompts: string[] } => {
+  const prompts: string[] = [];
+  const fn = (async (_system: string, user: string) => {
+    prompts.push(user);
+    return results[Math.min(prompts.length - 1, results.length - 1)]!;
+  }) as StoryModel & { prompts: string[] };
+  fn.prompts = prompts;
+  return fn;
+};
+
+describe('planning', () => {
+  it('avoids recently used topics and is stable for a date', () => {
+    const topic = chooseTopic('2026-12-01', ['food', 'travel', 'shopping', 'hobbies'], []);
+    expect(['food', 'travel', 'shopping', 'hobbies']).not.toContain(topic);
+    expect(chooseTopic('2026-12-01', ['food', 'travel', 'shopping', 'hobbies'], [])).toBe(topic);
+  });
+
+  it('respects preferred topics and still rotates within them', () => {
+    expect(['food', 'travel']).toContain(chooseTopic('2026-12-01', [], ['food', 'travel']));
+    expect(chooseTopic('2026-12-01', ['food'], ['food', 'travel'])).toBe('travel');
+    expect(chooseTopic('2026-12-01', ['food'], ['food'])).toBe('food');
+  });
+
+  it('continues a learning path and lists earlier target words', () => {
+    const plan = planStory({
+      date: '2026-12-03',
+      config,
+      existing: [published('2026-12-01', 'food', { pathId: 'at-the-restaurant', pathStep: 1 })],
+      paths,
+      topicOverride: 'food',
+    });
+    expect(plan.path).toMatchObject({ id: 'at-the-restaurant', step: 2 });
+    expect(plan.path?.previous[0]?.title).toBe('有一点辣');
+    expect(plan.knownVocabulary).toContain('紧张');
+    expect(userPrompt(plan)).toContain('step 2 of the learning path');
+  });
+
+  it('describes difficulty with small nudges around a level', () => {
+    expect(levelGuidance(3)).toContain('HSK 1–3');
+    expect(levelGuidance(3.2)).toContain('slightly above');
+    expect(levelGuidance(2.8)).toContain('slightly below');
+  });
+});
+
+describe('assembling a generated story', () => {
+  const plan = planStory({ date: '2026-12-02', config, existing: [], paths, topicOverride: 'food' });
+  const meta = { model: 'test-model', generatedAt: '2026-12-02T06:00:00.000Z' };
+
+  it('produces a valid story with HSK levels from the word list, not the model', () => {
+    const { story, errors } = assembleStory(asGenerated(), plan, meta);
+    expect(errors).toEqual([]);
+    expect(story?.id).toBe('2026-12-02-food');
+    const zuihou = story?.vocabulary.find((v) => v.word === '最后');
+    expect(zuihou).toMatchObject({ hskLevel: lookupHsk('最后')!.level, hskSource: 'list', introduction: 'new' });
+    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '1' });
+    expect(story?.isFixture).toBeUndefined();
+  });
+
+  it('marks words from earlier stories as previously introduced', () => {
+    const later = planStory({ date: '2026-12-05', config, existing: [published('2026-12-01', 'food')], paths, topicOverride: 'food' });
+    const { story } = assembleStory(asGenerated(), later, meta);
+    expect(story?.vocabulary.find((v) => v.word === '紧张')?.introduction).toBe('previous');
+  });
+
+  it('rejects broken segmentation, digits and bad answers with readable errors', () => {
+    const g = asGenerated();
+    g.sentences[0]!.tokens.pop();
+    expect(assembleStory(g, plan, meta).errors.join('\n')).toMatch(/do not match the sentence/);
+
+    const digits = asGenerated();
+    digits.sentences[0]!.chinese = '小林来北京工作已经3个月了。';
+    digits.sentences[0]!.tokens[5] = { text: '3', pinyin: '', gloss: 'three', vocab: null, pinyinNote: null };
+    expect(assembleStory(digits, plan, meta).errors).toContain('story contains digits or Latin letters');
+
+    const answers = asGenerated();
+    answers.questions[0]!.correctAnswerIndex = 7;
+    expect(assembleStory(answers, plan, meta).errors.join('\n')).toMatch(/correctAnswerIndex/);
+  });
+
+  it('marks readings that disagree with pinyin-pro as uncertain', () => {
+    const g = asGenerated();
+    const token = g.sentences[0]!.tokens.find((t) => t.text === '北京')!;
+    token.pinyin = 'Nán jīng';
+    const { story, warnings } = assembleStory(g, plan, meta);
+    expect(warnings.some((w) => w.includes('"北京"'))).toBe(true);
+    expect(story?.sentences[0]!.tokens.find((t) => t.text === '北京')?.pinyinUncertain).toBe(true);
+  });
+});
+
+describe('generate', () => {
+  const ok = { ok: true as const, story: asGenerated(), model: 'test-model' };
+
+  it('writes the story and updates the manifest', async () => {
+    const dir = await tempContent();
+    const outcome = await generate({ date: '2026-12-02', topic: 'food', model: fakeModel(ok), contentDir: dir });
+    expect(outcome).toMatchObject({ status: 'written', id: '2026-12-02-food' });
+    const manifest = JSON.parse(await readFile(path.join(dir, 'manifest.json'), 'utf8'));
+    expect(manifest.stories[0]).toMatchObject({ id: '2026-12-02-food', file: 'stories/2026-12-02-food.json' });
+    expect(manifest.stories.map((s: { id: string }) => s.id)).toContain('sample-first-sichuan-meal');
+  });
+
+  it('skips a date that already has a story unless asked to regenerate', async () => {
+    const dir = await tempContent();
+    await generate({ date: '2026-12-02', topic: 'food', model: fakeModel(ok), contentDir: dir });
+    const model = fakeModel(ok);
+    expect(await generate({ date: '2026-12-02', model, contentDir: dir })).toMatchObject({ status: 'skipped' });
+    expect(model.prompts).toHaveLength(0);
+
+    expect(await generate({ date: '2026-12-02', topic: 'travel', regenerate: true, model: fakeModel(ok), contentDir: dir })).toMatchObject({
+      status: 'written',
+      id: '2026-12-02-travel',
+    });
+    expect((await readdir(path.join(dir, 'stories'))).filter((f) => f.startsWith('2026-12-02'))).toEqual(['2026-12-02-travel.json']);
+  });
+
+  it('retries with the validation problems, then succeeds', async () => {
+    const dir = await tempContent();
+    const broken = asGenerated();
+    broken.sentences[0]!.tokens.pop();
+    const model = fakeModel({ ok: true, story: broken, model: 'm' }, ok);
+    expect(await generate({ date: '2026-12-02', topic: 'food', model, contentDir: dir })).toMatchObject({ status: 'written' });
+    expect(model.prompts).toHaveLength(2);
+    expect(model.prompts[1]).toContain('A previous attempt was rejected');
+    expect(model.prompts[1]).toContain('do not match the sentence');
+  });
+
+  it('gives up after three invalid attempts and leaves content unchanged', async () => {
+    const dir = await tempContent();
+    const before = await readFile(path.join(dir, 'manifest.json'), 'utf8');
+    const model = fakeModel({ ok: false, problem: 'the output was cut off (max_tokens)', retryable: true });
+    expect(await generate({ date: '2026-12-02', model, contentDir: dir })).toMatchObject({ status: 'failed' });
+    expect(model.prompts).toHaveLength(3);
+    expect(await readFile(path.join(dir, 'manifest.json'), 'utf8')).toBe(before);
+  });
+
+  it('stops at once on a rejected API key', async () => {
+    const dir = await tempContent();
+    const model = fakeModel({ ok: false, problem: 'the API key was rejected', retryable: false });
+    expect(await generate({ date: '2026-12-02', model, contentDir: dir })).toMatchObject({ status: 'failed', reason: 'the API key was rejected' });
+    expect(model.prompts).toHaveLength(1);
+  });
+
+  it('writes a dry run elsewhere without touching published content', async () => {
+    const dir = await tempContent();
+    const before = await readFile(path.join(dir, 'manifest.json'), 'utf8');
+    const out = path.join(dir, '..', `dry-${Date.now()}.json`);
+    expect(await generate({ date: '2026-12-02', topic: 'food', dryRunOut: out, model: fakeModel(ok), contentDir: dir })).toMatchObject({ status: 'written', file: out });
+    expect(await readFile(path.join(dir, 'manifest.json'), 'utf8')).toBe(before);
+    expect(JSON.parse(await readFile(out, 'utf8')).id).toBe('2026-12-02-food');
+  });
+
+  it('rejects an invalid date', async () => {
+    expect(await generate({ date: '2026-02-30', model: fakeModel(ok), contentDir: await tempContent() })).toMatchObject({ status: 'failed' });
+  });
+});
