@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28T00:00:00Z",
+  "stories": [
+    {
+      "id": "sample-first-sichuan-meal",
+      "date": "2026-11-28",
+      "file": "stories/sample-first-sichuan-meal.json",
+      "title": "有一点辣",
+      "titleEnglish": "A Little Spicy",
+      "topic": "food",
+      "pathId": "at-the-restaurant",
+      "pathStep": 1,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 249,
+      "isFixture": true
+    }
+  ]
+}

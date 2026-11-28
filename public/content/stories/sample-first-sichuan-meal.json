@@ -1,0 +1,1530 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-first-sichuan-meal",
+  "date": "2026-11-28",
+  "title": "有一点辣",
+  "titlePinyin": "Yǒu yī diǎn là",
+  "titleEnglish": "A Little Spicy",
+  "topic": "food",
+  "pathId": "at-the-restaurant",
+  "pathStep": 1,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "isFixture": true,
+  "sentences": [
+    {
+      "chinese": "小林来北京工作已经三个月了。",
+      "english": "Xiao Lin has been working in Beijing for three months now.",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "come"
+        },
+        {
+          "text": "北京",
+          "pinyin": "Běi jīng",
+          "gloss": "Beijing"
+        },
+        {
+          "text": "工作",
+          "pinyin": "gōng zuò",
+          "gloss": "work"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "三",
+          "pinyin": "sān",
+          "gloss": "three"
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "gloss": "(measure word)"
+        },
+        {
+          "text": "月",
+          "pinyin": "yuè",
+          "gloss": "month"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他每天中午都在公司附近的一家小饭馆吃饭，可是他总是点西红柿鸡蛋面。",
+      "english": "Every day at noon he eats at a small restaurant near his office, but he always orders tomato and egg noodles.",
+      "paragraphEnd": true,
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měi tiān",
+          "gloss": "every day"
+        },
+        {
+          "text": "中午",
+          "pinyin": "zhōng wǔ",
+          "gloss": "noon"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all; even"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company; office"
+        },
+        {
+          "text": "附近",
+          "pinyin": "fù jìn",
+          "gloss": "nearby",
+          "vocab": "附近"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive / linking particle)"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is usually read yì before a first-tone syllable like jiā. The dictionary tone is yī."
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "gloss": "(measure word for shops and restaurants)"
+        },
+        {
+          "text": "小",
+          "pinyin": "xiǎo",
+          "gloss": "small"
+        },
+        {
+          "text": "饭馆",
+          "pinyin": "fàn guǎn",
+          "gloss": "restaurant"
+        },
+        {
+          "text": "吃饭",
+          "pinyin": "chī fàn",
+          "gloss": "eat (a meal)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "总是",
+          "pinyin": "zǒng shì",
+          "gloss": "always"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order (food)"
+        },
+        {
+          "text": "西红柿鸡蛋面",
+          "pinyin": "xī hóng shì jī dàn miàn",
+          "gloss": "tomato and egg noodles"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "这个星期五，他决定去旁边新开的四川饭馆试一试。",
+      "english": "This Friday, he decided to try the Sichuan restaurant that had just opened next door.",
+      "tokens": [
+        {
+          "text": "这个",
+          "pinyin": "zhè ge",
+          "gloss": "this"
+        },
+        {
+          "text": "星期五",
+          "pinyin": "xīng qī wǔ",
+          "gloss": "Friday"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "决定",
+          "pinyin": "jué dìng",
+          "gloss": "decide",
+          "vocab": "决定"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "旁边",
+          "pinyin": "páng biān",
+          "gloss": "next door; nearby"
+        },
+        {
+          "text": "新",
+          "pinyin": "xīn",
+          "gloss": "newly"
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "gloss": "open"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive / linking particle)"
+        },
+        {
+          "text": "四川",
+          "pinyin": "Sì chuān",
+          "gloss": "Sichuan (a province known for spicy food)"
+        },
+        {
+          "text": "饭馆",
+          "pinyin": "fàn guǎn",
+          "gloss": "restaurant"
+        },
+        {
+          "text": "试一试",
+          "pinyin": "shì yi shì",
+          "gloss": "give it a try",
+          "pinyinNote": "一 is unstressed (neutral tone) between a repeated verb."
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员拿来菜单，问他：“您想吃什么？”",
+      "english": "The waiter brought the menu and asked him, \"What would you like to eat?\"",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "waiter / server"
+        },
+        {
+          "text": "拿来",
+          "pinyin": "ná lái",
+          "gloss": "bring"
+        },
+        {
+          "text": "菜单",
+          "pinyin": "cài dān",
+          "gloss": "menu",
+          "vocab": "菜单"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "ask"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "think; want"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "eat"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shén me",
+          "gloss": "what"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "菜单上的菜很多，小林有点紧张。",
+      "english": "There were lots of dishes on the menu, and Xiao Lin felt a little nervous.",
+      "tokens": [
+        {
+          "text": "菜单",
+          "pinyin": "cài dān",
+          "gloss": "menu",
+          "vocab": "菜单"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "on"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive / linking particle)"
+        },
+        {
+          "text": "菜",
+          "pinyin": "cài",
+          "gloss": "dish (of food)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "many"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "有点",
+          "pinyin": "yǒu diǎn",
+          "gloss": "a bit"
+        },
+        {
+          "text": "紧张",
+          "pinyin": "jǐn zhāng",
+          "gloss": "nervous",
+          "vocab": "紧张"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他指着一张图片说：“这个辣不辣？”",
+      "english": "He pointed at a picture and asked, \"Is this spicy?\"",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "指着",
+          "pinyin": "zhǐ zhe",
+          "gloss": "pointing at"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is usually read yì before a first-tone syllable like zhāng. The dictionary tone is yī."
+        },
+        {
+          "text": "张",
+          "pinyin": "zhāng",
+          "gloss": "(measure word for flat things)"
+        },
+        {
+          "text": "图片",
+          "pinyin": "tú piàn",
+          "gloss": "picture"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhè ge",
+          "gloss": "this"
+        },
+        {
+          "text": "辣不辣",
+          "pinyin": "là bu là",
+          "gloss": "is it spicy?",
+          "vocab": "辣",
+          "pinyinNote": "不 is unstressed (neutral tone) in the \"A不A\" question pattern."
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员笑着回答：“有一点辣，不过很好吃。”",
+      "english": "The waiter smiled and answered, \"It's a little spicy, but it's delicious.\"",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "waiter / server"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "回答",
+          "pinyin": "huí dá",
+          "gloss": "answer"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "有一点",
+          "pinyin": "yǒu yī diǎn",
+          "gloss": "a little",
+          "pinyinNote": "一 is usually read yì before a third-tone syllable like diǎn. The dictionary tone is yī."
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy",
+          "vocab": "辣"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "不过",
+          "pinyin": "bù guò",
+          "gloss": "but; however",
+          "vocab": "不过",
+          "pinyinNote": "不 is read bú here because the next syllable (guò) is fourth tone. The dictionary tone is bù."
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "好吃",
+          "pinyin": "hǎo chī",
+          "gloss": "tasty"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小林想了想，就点了这个菜，还要了一杯冰茶。",
+      "english": "Xiao Lin thought for a moment, then ordered the dish and a glass of iced tea.",
+      "paragraphEnd": true,
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "想了想",
+          "pinyin": "xiǎng le xiǎng",
+          "gloss": "thought for a moment"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order (food)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhè ge",
+          "gloss": "this"
+        },
+        {
+          "text": "菜",
+          "pinyin": "cài",
+          "gloss": "dish (of food)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "also; still"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "ask for; want"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is usually read yì before a first-tone syllable like bēi. The dictionary tone is yī."
+        },
+        {
+          "text": "杯",
+          "pinyin": "bēi",
+          "gloss": "cup; glass"
+        },
+        {
+          "text": "冰茶",
+          "pinyin": "bīng chá",
+          "gloss": "iced tea"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "菜做好了，闻起来非常香。",
+      "english": "When the dish was ready, it smelled wonderful.",
+      "tokens": [
+        {
+          "text": "菜",
+          "pinyin": "cài",
+          "gloss": "dish (of food)"
+        },
+        {
+          "text": "做好",
+          "pinyin": "zuò hǎo",
+          "gloss": "finish making"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "闻起来",
+          "pinyin": "wén qǐ lai",
+          "gloss": "smell (like)",
+          "pinyinNote": "起来 is often unstressed after a verb (wén qi lai)."
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēi cháng",
+          "gloss": "very; extremely"
+        },
+        {
+          "text": "香",
+          "pinyin": "xiāng",
+          "gloss": "fragrant; smells good"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他吃了一口，马上觉得嘴里很热，眼泪都快出来了。",
+      "english": "He took a bite and immediately felt his mouth burning. Tears almost came to his eyes.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "eat"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "一口",
+          "pinyin": "yī kǒu",
+          "gloss": "a mouthful",
+          "pinyinNote": "一 is usually read yì before a third-tone syllable like kǒu. The dictionary tone is yī."
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "马上",
+          "pinyin": "mǎ shàng",
+          "gloss": "immediately",
+          "vocab": "马上"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "jué de",
+          "gloss": "feel"
+        },
+        {
+          "text": "嘴",
+          "pinyin": "zuǐ",
+          "gloss": "mouth"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "inside"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "热",
+          "pinyin": "rè",
+          "gloss": "hot"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "眼泪",
+          "pinyin": "yǎn lèi",
+          "gloss": "tears"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all; even"
+        },
+        {
+          "text": "快",
+          "pinyin": "kuài",
+          "gloss": "almost"
+        },
+        {
+          "text": "出来",
+          "pinyin": "chū lai",
+          "gloss": "come out",
+          "pinyinNote": "来 is usually unstressed (neutral tone) after a verb; the dictionary tone is lái."
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "原来，对四川人来说，“有一点辣”已经很辣了！",
+      "english": "It turned out that for people from Sichuan, \"a little spicy\" is already very spicy!",
+      "paragraphEnd": true,
+      "tokens": [
+        {
+          "text": "原来",
+          "pinyin": "yuán lái",
+          "gloss": "it turns out",
+          "vocab": "原来"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "对",
+          "pinyin": "duì",
+          "gloss": "for; to"
+        },
+        {
+          "text": "四川",
+          "pinyin": "Sì chuān",
+          "gloss": "Sichuan"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "来说",
+          "pinyin": "lái shuō",
+          "gloss": "(as) for…"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "有一点",
+          "pinyin": "yǒu yī diǎn",
+          "gloss": "a little",
+          "pinyinNote": "一 is usually read yì before a third-tone syllable like diǎn. The dictionary tone is yī."
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy",
+          "vocab": "辣"
+        },
+        {
+          "text": "”"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy",
+          "vocab": "辣"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "！"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员笑着给他拿来一碗米饭，说：“吃米饭就不那么辣了。”",
+      "english": "The waiter smiled and brought him a bowl of rice. \"Eat some rice and it won't feel so spicy.\"",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "waiter / server"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "for; to"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "拿来",
+          "pinyin": "ná lái",
+          "gloss": "bring"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is usually read yì before a third-tone syllable like wǎn. The dictionary tone is yī."
+        },
+        {
+          "text": "碗",
+          "pinyin": "wǎn",
+          "gloss": "bowl"
+        },
+        {
+          "text": "米饭",
+          "pinyin": "mǐ fàn",
+          "gloss": "cooked rice"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "eat"
+        },
+        {
+          "text": "米饭",
+          "pinyin": "mǐ fàn",
+          "gloss": "cooked rice"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú before a fourth-tone syllable like nà. The dictionary tone is bù."
+        },
+        {
+          "text": "那么",
+          "pinyin": "nà me",
+          "gloss": "so; that"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy",
+          "vocab": "辣"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小林一边吃饭一边喝茶，最后把菜都吃完了。",
+      "english": "Xiao Lin ate rice and drank tea, and in the end he finished the whole dish.",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while; at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is usually read yì before a first-tone syllable like biān. The dictionary tone is yī."
+        },
+        {
+          "text": "吃饭",
+          "pinyin": "chī fàn",
+          "gloss": "eat (a meal)"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while; at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is usually read yì before a first-tone syllable like biān. The dictionary tone is yī."
+        },
+        {
+          "text": "喝",
+          "pinyin": "hē",
+          "gloss": "drink"
+        },
+        {
+          "text": "茶",
+          "pinyin": "chá",
+          "gloss": "tea"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "最后",
+          "pinyin": "zuì hòu",
+          "gloss": "in the end",
+          "vocab": "最后"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(moves the object before the verb)"
+        },
+        {
+          "text": "菜",
+          "pinyin": "cài",
+          "gloss": "dish (of food)"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all; even"
+        },
+        {
+          "text": "吃完",
+          "pinyin": "chī wán",
+          "gloss": "finish eating"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action / change)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "回公司的路上，他想：下次还来这里，不过要先说“少放辣”。",
+      "english": "On the way back to the office, he thought: next time I'll come here again, but first I'll ask for \"less chilli\".",
+      "paragraphEnd": true,
+      "tokens": [
+        {
+          "text": "回",
+          "pinyin": "huí",
+          "gloss": "return to"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company; office"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive / linking particle)"
+        },
+        {
+          "text": "路上",
+          "pinyin": "lù shang",
+          "gloss": "on the way"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "think; want"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "下次",
+          "pinyin": "xià cì",
+          "gloss": "next time"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "also; still"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "come"
+        },
+        {
+          "text": "这里",
+          "pinyin": "zhè lǐ",
+          "gloss": "here"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "不过",
+          "pinyin": "bù guò",
+          "gloss": "but; however",
+          "vocab": "不过",
+          "pinyinNote": "不 is read bú here because the next syllable (guò) is fourth tone. The dictionary tone is bù."
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "will; want to"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "少",
+          "pinyin": "shǎo",
+          "gloss": "less"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "put in"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy",
+          "vocab": "辣"
+        },
+        {
+          "text": "”"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ],
+  "englishTranslation": "Xiao Lin has been working in Beijing for three months now. Every day at noon he eats at a small restaurant near his office, but he always orders tomato and egg noodles.\n\nThis Friday, he decided to try the Sichuan restaurant that had just opened next door. The waiter brought the menu and asked him, \"What would you like to eat?\" There were lots of dishes on the menu, and Xiao Lin felt a little nervous. He pointed at a picture and asked, \"Is this spicy?\" The waiter smiled and answered, \"It's a little spicy, but it's delicious.\" Xiao Lin thought for a moment, then ordered the dish and a glass of iced tea.\n\nWhen the dish was ready, it smelled wonderful. He took a bite and immediately felt his mouth burning. Tears almost came to his eyes. It turned out that for people from Sichuan, \"a little spicy\" is already very spicy!\n\nThe waiter smiled and brought him a bowl of rice. \"Eat some rice and it won't feel so spicy.\" Xiao Lin ate rice and drank tea, and in the end he finished the whole dish. On the way back to the office, he thought: next time I'll come here again, but first I'll ask for \"less chilli\".",
+  "vocabulary": [
+    {
+      "word": "附近",
+      "pinyin": "fù jìn",
+      "meaning": "nearby; vicinity",
+      "partOfSpeech": "noun",
+      "contextMeaning": "The small restaurant is near his office.",
+      "hskLevel": 3,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "我家附近有一个公园。",
+        "pinyin": "Wǒ jiā fù jìn yǒu yī gè gōng yuán.",
+        "english": "There is a park near my home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "附",
+          "meaning": "attached; close to"
+        },
+        {
+          "character": "近",
+          "meaning": "near"
+        }
+      ]
+    },
+    {
+      "word": "决定",
+      "pinyin": "jué dìng",
+      "meaning": "to decide; decision",
+      "partOfSpeech": "verb",
+      "contextMeaning": "He made up his mind to try a different restaurant.",
+      "hskLevel": 3,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "我决定明天去看电影。",
+        "pinyin": "Wǒ jué dìng míng tiān qù kàn diàn yǐng.",
+        "english": "I decided to go and see a film tomorrow."
+      },
+      "characterBreakdown": [
+        {
+          "character": "决",
+          "meaning": "decide; definitely"
+        },
+        {
+          "character": "定",
+          "meaning": "settle; fix"
+        }
+      ]
+    },
+    {
+      "word": "菜单",
+      "pinyin": "cài dān",
+      "meaning": "menu",
+      "partOfSpeech": "noun",
+      "contextMeaning": "The restaurant menu the waiter brings.",
+      "hskLevel": 3,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "请给我看一下菜单。",
+        "pinyin": "Qǐng gěi wǒ kàn yī xià cài dān.",
+        "english": "Please let me have a look at the menu."
+      },
+      "characterBreakdown": [
+        {
+          "character": "菜",
+          "meaning": "dish (of food)"
+        },
+        {
+          "character": "单",
+          "meaning": "list; sheet"
+        }
+      ]
+    },
+    {
+      "word": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "nervous; tense",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "He feels nervous because there are so many unfamiliar dishes.",
+      "hskLevel": 4,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "考试以前我很紧张。",
+        "pinyin": "Kǎo shì yǐ qián wǒ hěn jǐn zhāng.",
+        "english": "I was very nervous before the exam."
+      },
+      "characterBreakdown": [
+        {
+          "character": "紧",
+          "meaning": "tight"
+        },
+        {
+          "character": "张",
+          "meaning": "stretch; open"
+        }
+      ]
+    },
+    {
+      "word": "辣",
+      "pinyin": "là",
+      "meaning": "spicy; hot (taste)",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "How hot the Sichuan dish is.",
+      "hskLevel": 4,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "四川菜很辣。",
+        "pinyin": "Sì chuān cài hěn là.",
+        "english": "Sichuan food is very spicy."
+      }
+    },
+    {
+      "word": "不过",
+      "pinyin": "bù guò",
+      "meaning": "but; however",
+      "partOfSpeech": "conjunction",
+      "contextMeaning": "Adds a contrast: a little spicy, but delicious.",
+      "hskLevel": 4,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "这件衣服很好看，不过有点贵。",
+        "pinyin": "Zhè jiàn yī fu hěn hǎo kàn, bù guò yǒu diǎn guì.",
+        "english": "This piece of clothing looks nice, but it is a bit expensive."
+      }
+    },
+    {
+      "word": "马上",
+      "pinyin": "mǎ shàng",
+      "meaning": "immediately; right away",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "He feels the heat as soon as he takes a bite.",
+      "hskLevel": 3,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "你等一下，我马上来。",
+        "pinyin": "Nǐ děng yī xià, wǒ mǎ shàng lái.",
+        "english": "Wait a moment, I'm coming right away."
+      }
+    },
+    {
+      "word": "原来",
+      "pinyin": "yuán lái",
+      "meaning": "it turns out; originally",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "Introduces the explanation he discovers: \"a little spicy\" means something different in Sichuan.",
+      "hskLevel": 4,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "原来你也认识他！",
+        "pinyin": "Yuán lái nǐ yě rèn shi tā!",
+        "english": "So you know him too!"
+      },
+      "characterBreakdown": [
+        {
+          "character": "原",
+          "meaning": "original; at first"
+        },
+        {
+          "character": "来",
+          "meaning": "come"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "while (doing two things at once)",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "Used twice (一边…一边…) to show he eats and drinks at the same time.",
+      "hskLevel": 3,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "他一边听音乐一边做作业。",
+        "pinyin": "Tā yī biān tīng yīn yuè yī biān zuò zuò yè.",
+        "english": "He does his homework while listening to music."
+      }
+    },
+    {
+      "word": "最后",
+      "pinyin": "zuì hòu",
+      "meaning": "finally; in the end; last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "In the end, he finishes the whole dish.",
+      "hskLevel": 3,
+      "hskSource": "estimate",
+      "introduction": "new",
+      "example": {
+        "chinese": "最后我们决定坐火车去。",
+        "pinyin": "Zuì hòu wǒ men jué dìng zuò huǒ chē qù.",
+        "english": "In the end we decided to go by train."
+      }
+    }
+  ],
+  "characters": [
+    {
+      "character": "辣",
+      "pinyin": [
+        "là"
+      ],
+      "meanings": [
+        "spicy",
+        "hot (in taste)"
+      ],
+      "commonWords": [
+        {
+          "word": "辣椒",
+          "pinyin": "là jiāo",
+          "meaning": "chilli pepper"
+        },
+        {
+          "word": "麻辣",
+          "pinyin": "má là",
+          "meaning": "numbing and spicy"
+        }
+      ]
+    },
+    {
+      "character": "菜",
+      "pinyin": [
+        "cài"
+      ],
+      "meanings": [
+        "dish (of food)",
+        "vegetable"
+      ],
+      "commonWords": [
+        {
+          "word": "点菜",
+          "pinyin": "diǎn cài",
+          "meaning": "to order food"
+        },
+        {
+          "word": "蔬菜",
+          "pinyin": "shū cài",
+          "meaning": "vegetables"
+        }
+      ]
+    },
+    {
+      "character": "紧",
+      "pinyin": [
+        "jǐn"
+      ],
+      "meanings": [
+        "tight",
+        "tense",
+        "urgent"
+      ],
+      "commonWords": [
+        {
+          "word": "紧张",
+          "pinyin": "jǐn zhāng",
+          "meaning": "nervous"
+        },
+        {
+          "word": "要紧",
+          "pinyin": "yào jǐn",
+          "meaning": "important; serious"
+        }
+      ]
+    },
+    {
+      "character": "近",
+      "pinyin": [
+        "jìn"
+      ],
+      "meanings": [
+        "near",
+        "close"
+      ],
+      "commonWords": [
+        {
+          "word": "附近",
+          "pinyin": "fù jìn",
+          "meaning": "nearby"
+        },
+        {
+          "word": "最近",
+          "pinyin": "zuì jìn",
+          "meaning": "recently"
+        }
+      ]
+    },
+    {
+      "character": "原",
+      "pinyin": [
+        "yuán"
+      ],
+      "meanings": [
+        "original",
+        "former",
+        "at first"
+      ],
+      "commonWords": [
+        {
+          "word": "原来",
+          "pinyin": "yuán lái",
+          "meaning": "originally; it turns out"
+        },
+        {
+          "word": "原因",
+          "pinyin": "yuán yīn",
+          "meaning": "reason; cause"
+        }
+      ]
+    },
+    {
+      "character": "定",
+      "pinyin": [
+        "dìng"
+      ],
+      "meanings": [
+        "to fix; to settle",
+        "to decide"
+      ],
+      "commonWords": [
+        {
+          "word": "决定",
+          "pinyin": "jué dìng",
+          "meaning": "to decide"
+        },
+        {
+          "word": "一定",
+          "pinyin": "yī dìng",
+          "meaning": "certainly; must"
+        }
+      ]
+    },
+    {
+      "character": "单",
+      "pinyin": [
+        "dān"
+      ],
+      "meanings": [
+        "single",
+        "list; sheet"
+      ],
+      "commonWords": [
+        {
+          "word": "菜单",
+          "pinyin": "cài dān",
+          "meaning": "menu"
+        },
+        {
+          "word": "简单",
+          "pinyin": "jiǎn dān",
+          "meaning": "simple"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "A 不 A？",
+      "name": "Affirmative–negative question",
+      "explanation": "Say a verb or adjective, then 不, then the same word again to ask a yes/no question. It means the same as adding 吗 at the end.",
+      "usage": "Very common in everyday speech. Do not add 吗 as well: say 辣不辣？ or 辣吗？, not 辣不辣吗？",
+      "storyExample": {
+        "chinese": "这个辣不辣？",
+        "pinyin": "Zhè ge là bu là?",
+        "english": "Is this spicy?"
+      },
+      "extraExample": {
+        "chinese": "你明天忙不忙？",
+        "pinyin": "Nǐ míng tiān máng bu máng?",
+        "english": "Are you busy tomorrow?"
+      }
+    },
+    {
+      "pattern": "对 + person + 来说",
+      "name": "\"For someone\" / from someone's point of view",
+      "explanation": "对 … 来说 means \"for (someone)\" or \"as far as (someone) is concerned\". The rest of the sentence describes how things look to that person.",
+      "usage": "Used when something is true for one person or group but not necessarily for others. It usually comes at the start of the sentence.",
+      "storyExample": {
+        "chinese": "对四川人来说，“有一点辣”已经很辣了",
+        "pinyin": "Duì Sì chuān rén lái shuō, “yǒu yī diǎn là” yǐ jīng hěn là le",
+        "english": "For people from Sichuan, \"a little spicy\" is already very spicy"
+      },
+      "extraExample": {
+        "chinese": "对我来说，汉字比语法难。",
+        "pinyin": "Duì wǒ lái shuō, Hàn zì bǐ yǔ fǎ nán.",
+        "english": "For me, characters are harder than grammar."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小林以前中午常常吃什么？",
+      "questionEnglish": "What did Xiao Lin usually eat for lunch before?",
+      "options": [
+        "西红柿鸡蛋面",
+        "四川菜",
+        "米饭和冰茶"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The story says he always ordered tomato and egg noodles: 他总是点西红柿鸡蛋面."
+    },
+    {
+      "question": "服务员说这个菜怎么样？",
+      "questionEnglish": "What did the waiter say about the dish?",
+      "options": [
+        "一点也不辣",
+        "有一点辣，不过很好吃",
+        "非常辣，不好吃"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The waiter said 有一点辣，不过很好吃: \"a little spicy, but delicious\"."
+    },
+    {
+      "question": "下次去这家饭馆，小林打算怎么做？",
+      "questionEnglish": "What does Xiao Lin plan to do next time he goes to this restaurant?",
+      "options": [
+        "不去了",
+        "只喝冰茶",
+        "先说“少放辣”"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "On the way back he thinks he will first ask for 少放辣 (\"less chilli\")."
+    }
+  ],
+  "generationMetadata": {
+    "source": "fixture",
+    "generatedAt": "2026-11-28T00:00:00Z",
+    "warnings": []
+  }
+}

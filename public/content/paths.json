@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "paths": [
+    {
+      "id": "at-the-restaurant",
+      "title": "At the restaurant",
+      "titleChinese": "在饭馆",
+      "description": "Ordering, asking about dishes, dealing with spice and paying the bill.",
+      "topics": ["food"]
+    },
+    {
+      "id": "everyday-life",
+      "title": "Everyday life",
+      "titleChinese": "日常生活",
+      "description": "Routines, health, neighbours, family and friends.",
+      "topics": ["health-routine", "family-friends"]
+    },
+    {
+      "id": "travel-in-china",
+      "title": "Travel in China",
+      "titleChinese": "在中国旅行",
+      "description": "Trains, taxis, hotels, directions and sightseeing.",
+      "topics": ["travel"]
+    },
+    {
+      "id": "work-and-study",
+      "title": "Work and study",
+      "titleChinese": "工作和学习",
+      "description": "Colleagues, meetings, classes and exams.",
+      "topics": ["work-study"]
+    },
+    {
+      "id": "shopping-and-services",
+      "title": "Shopping and services",
+      "titleChinese": "购物和服务",
+      "description": "Markets, online orders, repairs, banks and solving small problems.",
+      "topics": ["shopping", "problem-solving"]
+    }
+  ]
+}
