@@ -1101,7 +1101,7 @@
       "partOfSpeech": "noun",
       "contextMeaning": "The small restaurant is near his office.",
       "hskLevel": 3,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "我家附近有一个公园。",
@@ -1126,7 +1126,7 @@
       "partOfSpeech": "verb",
       "contextMeaning": "He made up his mind to try a different restaurant.",
       "hskLevel": 3,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "我决定明天去看电影。",
@@ -1151,7 +1151,7 @@
       "partOfSpeech": "noun",
       "contextMeaning": "The restaurant menu the waiter brings.",
       "hskLevel": 3,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "请给我看一下菜单。",
@@ -1176,7 +1176,7 @@
       "partOfSpeech": "adjective",
       "contextMeaning": "He feels nervous because there are so many unfamiliar dishes.",
       "hskLevel": 4,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "考试以前我很紧张。",
@@ -1201,7 +1201,7 @@
       "partOfSpeech": "adjective",
       "contextMeaning": "How hot the Sichuan dish is.",
       "hskLevel": 4,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "四川菜很辣。",
@@ -1216,7 +1216,7 @@
       "partOfSpeech": "conjunction",
       "contextMeaning": "Adds a contrast: a little spicy, but delicious.",
       "hskLevel": 4,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "这件衣服很好看，不过有点贵。",
@@ -1231,7 +1231,7 @@
       "partOfSpeech": "adverb",
       "contextMeaning": "He feels the heat as soon as he takes a bite.",
       "hskLevel": 3,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "你等一下，我马上来。",
@@ -1246,7 +1246,7 @@
       "partOfSpeech": "adverb",
       "contextMeaning": "Introduces the explanation he discovers: \"a little spicy\" means something different in Sichuan.",
       "hskLevel": 4,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "原来你也认识他！",
@@ -1271,7 +1271,7 @@
       "partOfSpeech": "adverb",
       "contextMeaning": "Used twice (一边…一边…) to show he eats and drinks at the same time.",
       "hskLevel": 3,
-      "hskSource": "estimate",
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "他一边听音乐一边做作业。",
@@ -1285,8 +1285,8 @@
       "meaning": "finally; in the end; last",
       "partOfSpeech": "adverb",
       "contextMeaning": "In the end, he finishes the whole dish.",
-      "hskLevel": 3,
-      "hskSource": "estimate",
+      "hskLevel": 4,
+      "hskSource": "list",
       "introduction": "new",
       "example": {
         "chinese": "最后我们决定坐火车去。",

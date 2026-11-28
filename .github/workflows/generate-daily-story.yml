@@ -1,0 +1,139 @@
+name: Generate daily story
+
+# Normally started once a day by cron-job.org through the workflow-dispatch API (see README, "Daily
+# generation"). The GitHub schedule below is only a fallback: a date that already has a story is
+# skipped, so a second run on the same day changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Date to generate (YYYY-MM-DD). Empty = today in the time zone from config/generation.json.
+        type: string
+        required: false
+        default: ''
+      topic:
+        description: Topic (empty = automatic rotation)
+        type: choice
+        required: false
+        default: ''
+        options:
+          - ''
+          - food
+          - shopping
+          - travel
+          - work-study
+          - family-friends
+          - health-routine
+          - hobbies
+          - culture-social
+          - problem-solving
+      regenerate:
+        description: Replace the existing story for this date
+        type: boolean
+        default: false
+      dry_run:
+        description: Test run - generate and validate, show the result in the run summary, publish nothing
+        type: boolean
+        default: false
+  schedule:
+    - cron: '41 5 * * *' # fallback, 05:41 UTC
+
+permissions:
+  contents: read
+
+concurrency:
+  group: generate-story
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write # only to commit the generated story
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Always the latest default branch, so a queued run sees a story committed by the run before it.
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      - name: Generate story
+        env:
+          # The key is only given to this step. It is never printed; GitHub also masks it in logs.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Optional repository variable to choose the model (default claude-opus-5-5).
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          # Inputs are passed as environment variables, never pasted into the shell command.
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_TOPIC: ${{ inputs.topic }}
+          INPUT_REGENERATE: ${{ inputs.regenerate }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          [ -n "$INPUT_DATE" ] && args+=(--date "$INPUT_DATE")
+          [ -n "$INPUT_TOPIC" ] && args+=(--topic "$INPUT_TOPIC")
+          [ "$INPUT_REGENERATE" = "true" ] && args+=(--regenerate)
+          [ "$INPUT_DRY_RUN" = "true" ] && args+=(--dry-run --out generated/dry-run-story.json)
+          npm run generate -- "${args[@]}"
+
+      - name: Show dry-run result
+        if: inputs.dry_run
+        run: |
+          if [ ! -f generated/dry-run-story.json ]; then echo "No story was generated." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          node -e '
+            const s = require("./generated/dry-run-story.json");
+            const text = s.sentences.map((x) => x.chinese).join("");
+            const lines = [
+              `## Dry run: ${s.title} (${s.titleEnglish})`,
+              `${s.date} · ${s.topic} · ${s.estimatedLevel} · ${[...text.matchAll(/\p{Script=Han}/gu)].length} characters`,
+              "", text, "",
+              `**Vocabulary:** ${s.vocabulary.map((v) => `${v.word} ${v.pinyin} (${v.hskLevel ? "HSK " + v.hskLevel : "off list"})`).join(", ")}`,
+              "", "**Warnings:**", ...(s.generationMetadata.warnings?.length ? s.generationMetadata.warnings.map((w) => `- ${w}`) : ["- none"]),
+              "", "<details><summary>Full JSON</summary>", "", "```json", JSON.stringify(s, null, 2), "```", "", "</details>",
+            ];
+            require("fs").appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+          '
+
+      - name: Validate all published content
+        run: npm run validate:content
+
+      - name: Commit new story
+        id: commit
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git add public/content
+          if git diff --cached --quiet; then
+            echo "No new content to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add daily story ($(git diff --cached --name-only -- public/content/stories | xargs -n1 basename | tr '\n' ' '))"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:${{ github.event.repository.default_branch }}; then break; fi
+            [ "$attempt" = 3 ] && exit 1
+            git pull --rebase origin ${{ github.event.repository.default_branch }}
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # Pushes made with the workflow's own token do not start other workflows, so deploy from here.
+  deploy:
+    needs: generate
+    if: needs.generate.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ needs.generate.outputs.sha }}
