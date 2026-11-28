@@ -54,7 +54,7 @@ function TokenButton({
           <ruby key={i} className="[ruby-position:over]">
             {p.char}
             <rt
-              className={`font-sans text-[0.5em] tracking-normal text-stone-500 dark:text-stone-400 ${token.pinyinUncertain ? 'italic underline decoration-dotted' : ''}`}
+              className={`font-sans text-[0.5em] tracking-normal text-stone-600 dark:text-stone-400 ${token.pinyinUncertain ? 'italic underline decoration-dotted' : ''}`}
             >
               {p.syllable ?? ''}
             </rt>

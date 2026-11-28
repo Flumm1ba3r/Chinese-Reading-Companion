@@ -71,7 +71,7 @@ export function BottomSheet({
           <button
             type="button"
             onClick={onClose}
-            className="-mr-2 grid size-10 shrink-0 place-items-center rounded-full text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-800"
+            className="-mr-2 grid size-10 shrink-0 place-items-center rounded-full text-stone-600 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800"
           >
             <span aria-hidden="true" className="text-2xl leading-none">×</span>
             <span className="sr-only">Close</span>

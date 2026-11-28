@@ -31,6 +31,11 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
     <div className="min-h-dvh md:flex">
       <a
         href="#main"
+        onClick={(e) => {
+          // Routes live in the URL hash, so move focus without changing it.
+          e.preventDefault();
+          document.getElementById('main')?.focus();
+        }}
         className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-stone-900"
       >
         Skip to content
@@ -77,13 +82,13 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
           </nav>
         </header>
 
-        <main id="main" className="mx-auto w-full max-w-3xl flex-1 px-4 pt-6 pb-28 md:px-8 md:pb-12">
+        <main id="main" tabIndex={-1} className="mx-auto outline-none w-full max-w-3xl flex-1 px-4 pt-6 pb-28 md:px-8 md:pb-12">
           {children}
         </main>
 
         {/* Phone bottom bar */}
         <nav
-          aria-label="Main"
+          aria-label="Main sections"
           className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-stone-200 bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden dark:border-stone-800 dark:bg-paper-dark/95"
         >
           {NAV.filter((i) => i.primary).map((item) => (
@@ -91,7 +96,7 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
               key={item.route}
               href={href(item.path)}
               aria-current={isActive(item, route) ? 'page' : undefined}
-              className="flex flex-col items-center gap-0.5 py-2 text-xs text-stone-500 aria-[current=page]:text-accent-700 dark:text-stone-400 dark:aria-[current=page]:text-accent-100"
+              className="flex flex-col items-center gap-0.5 py-2 text-xs text-stone-600 aria-[current=page]:text-accent-700 dark:text-stone-400 dark:aria-[current=page]:text-accent-100"
             >
               <Icon name={item.icon} />
               {item.label}

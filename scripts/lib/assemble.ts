@@ -39,10 +39,14 @@ export function assembleStory(
   const last = sentences.at(-1);
   if (last) last.paragraphEnd = true;
 
+  const conflicting = new Set<string>();
   const vocabulary = generated.vocabulary.map((v) => {
     const hsk = lookupHsk(v.word);
-    if (hsk && hsk.pinyin.length > 0 && !hsk.pinyin.some((p) => normalisePinyin(p) === normalisePinyin(v.pinyin))) {
-      warnings.push(`vocabulary "${v.word}": pinyin "${v.pinyin}" differs from the HSK list (${hsk.pinyin.join(' / ')})`);
+    // A reading that disagrees with the word list is published as uncertain, with the list's reading shown.
+    const conflict = !!hsk && hsk.pinyin.length > 0 && !hsk.pinyin.some((p) => normalisePinyin(p) === normalisePinyin(v.pinyin));
+    if (conflict) {
+      conflicting.add(v.word);
+      warnings.push(`vocabulary "${v.word}": pinyin "${v.pinyin}" differs from the HSK list (${hsk.pinyin.join(' / ')}); marked uncertain`);
     }
     return {
       word: v.word,
@@ -55,6 +59,7 @@ export function assembleStory(
       hskSource: hsk?.level ? ('list' as const) : ('none' as const),
       introduction: known.has(v.word) ? ('previous' as const) : ('new' as const),
       example: v.example,
+      ...(conflict ? { pinyinUncertain: true, listPinyin: hsk.pinyin } : {}),
       ...(v.characterBreakdown.length > 0 ? { characterBreakdown: v.characterBreakdown } : {}),
     };
   });
@@ -105,7 +110,11 @@ export function assembleStory(
       .map((w) => w.match(/"([^"]+)"/)?.[1])
       .filter(Boolean),
   );
-  for (const s of story.sentences) for (const t of s.tokens) if (uncertain.has(t.text)) t.pinyinUncertain = true;
+  for (const s of story.sentences) {
+    for (const t of s.tokens) {
+      if (uncertain.has(t.text) || (t.vocab && t.text === t.vocab && conflicting.has(t.vocab))) t.pinyinUncertain = true;
+    }
+  }
 
   if (errors.length > 0) return { errors, warnings };
   story.generationMetadata.warnings = warnings;

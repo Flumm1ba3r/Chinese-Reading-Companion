@@ -54,7 +54,7 @@ export function Quiz({
             <li key={qi} className="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900">
               <fieldset>
                 <legend className="mb-3">
-                  <span className="mr-2 text-sm text-stone-500">{qi + 1}.</span>
+                  <span className="mr-2 text-sm text-stone-600 dark:text-stone-400">{qi + 1}.</span>
                   <span lang="zh-CN" className="hanzi text-lg">
                     {q.question}
                   </span>

@@ -16,7 +16,7 @@ function Stat({ label, value, detail }: { label: string; value: string; detail?:
     <div className="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900">
       <p className="text-sm text-stone-600 dark:text-stone-400">{label}</p>
       <p className="mt-1 text-2xl font-semibold tabular-nums">{value}</p>
-      {detail && <p className="mt-0.5 text-xs text-stone-500">{detail}</p>}
+      {detail && <p className="mt-0.5 text-xs text-stone-600 dark:text-stone-400">{detail}</p>}
     </div>
   );
 }
@@ -53,7 +53,7 @@ function ActivityGrid({ days }: { days: DayActivity[] }) {
     <figure>
       <div className="grid grid-cols-7 gap-[2px]" aria-hidden="true">
         {weekdays.map((d, i) => (
-          <span key={i} className="pb-1 text-center text-xs text-stone-500">
+          <span key={i} className="pb-1 text-center text-xs text-stone-600 dark:text-stone-400">
             {d}
           </span>
         ))}
@@ -68,7 +68,7 @@ function ActivityGrid({ days }: { days: DayActivity[] }) {
           />
         ))}
       </div>
-      <figcaption className="mt-2 flex items-center gap-2 text-xs text-stone-500">
+      <figcaption className="mt-2 flex items-center gap-2 text-xs text-stone-600 dark:text-stone-400">
         Less
         {LEVEL_CLASSES.map((c, i) => (
           <span key={i} className={`size-3 rounded-[3px] ${c}`} aria-hidden="true" />

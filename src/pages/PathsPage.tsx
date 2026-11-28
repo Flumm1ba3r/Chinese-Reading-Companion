@@ -27,7 +27,7 @@ export function PathsPage() {
                 <p className="hanzi text-sm text-accent-700 dark:text-accent-100">{p.titleChinese}</p>
                 <p className="font-medium">{p.title}</p>
                 <p className="mt-1 text-sm text-stone-600 dark:text-stone-400">{p.description}</p>
-                <p className="mt-3 text-xs text-stone-500">
+                <p className="mt-3 text-xs text-stone-600 dark:text-stone-400">
                   {count === 0 ? 'No stories yet' : `${count} ${count === 1 ? 'story' : 'stories'}`}
                 </p>
               </a>
@@ -55,7 +55,7 @@ export function PathPage({ id }: { id: string }) {
         <Icon name="back" className="size-4" /> All paths
       </a>
       <PageTitle subtitle={path.description}>
-        {path.title} <span className="hanzi font-normal text-stone-500">{path.titleChinese}</span>
+        {path.title} <span className="hanzi font-normal text-stone-600 dark:text-stone-400">{path.titleChinese}</span>
       </PageTitle>
       {stories.length === 0 ? (
         <EmptyState title="No stories in this path yet">New stories are added to paths as they are generated.</EmptyState>

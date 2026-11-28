@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from '../App';
 import { clearContentCache } from '../content/hooks';
-import { contentFetch } from '../test/fixtures';
+import { contentFetch, sampleStory } from '../test/fixtures';
 
 async function openStory() {
   vi.stubGlobal('fetch', contentFetch());
@@ -45,6 +45,18 @@ describe('story reading', () => {
     await user.click(screen.getByRole('button', { name: /Back to the word/ }));
     await user.click(screen.getByRole('button', { name: 'Character 张, zhāng' }));
     expect(screen.getByRole('dialog')).toHaveTextContent('This story has no detailed entry for 张. Here it is read zhāng.');
+  });
+
+  it('warns when a word\'s reading conflicts with the HSK list', async () => {
+    const story = JSON.parse(JSON.stringify(sampleStory()));
+    Object.assign(story.vocabulary.find((v: { word: string }) => v.word === '紧张'), { pinyinUncertain: true, listPinyin: ['jǐn zhāng'], pinyin: 'jǐn zhàng' });
+    vi.stubGlobal('fetch', contentFetch({ 'stories/sample-first-sichuan-meal.json': () => new Response(JSON.stringify(story)) }));
+    window.location.hash = '#/story/sample-first-sichuan-meal';
+    render(<App />);
+    await screen.findByRole('heading', { level: 1, name: '有一点辣' });
+    const user = userEvent.setup();
+    await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '紧张, jǐn zhāng' })[0]!);
+    expect(screen.getByRole('note')).toHaveTextContent('differs from the HSK word list (list: jǐn zhāng)');
   });
 
   it('shows a quick gloss for words that are not target vocabulary', async () => {
