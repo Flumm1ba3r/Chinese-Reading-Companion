@@ -62,6 +62,9 @@ export const VocabularySchema = z.object({
   /** Relative to previously published stories, not to the learner's own history. */
   introduction: z.enum(['new', 'previous', 'review']),
   example: ExampleSchema,
+  /** Set when the pinyin disagrees with the HSK word list; `listPinyin` holds the list's reading(s). */
+  pinyinUncertain: z.boolean().optional(),
+  listPinyin: z.array(z.string().min(1)).optional(),
   /** What each character contributes to this word. */
   characterBreakdown: z
     .array(z.object({ character: z.string().length(1), meaning: z.string().min(1) }))

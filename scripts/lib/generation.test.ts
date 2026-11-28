@@ -133,6 +133,16 @@ describe('assembling a generated story', () => {
     expect(assembleStory(answers, plan, meta).errors.join('\n')).toMatch(/correctAnswerIndex/);
   });
 
+  it('publishes vocabulary pinyin that conflicts with the HSK list as uncertain, with the list reading', () => {
+    const g = asGenerated();
+    g.vocabulary.find((v) => v.word === '菜单')!.pinyin = 'cài dàn';
+    const { story, warnings } = assembleStory(g, plan, meta);
+    expect(warnings.some((w) => w.includes('"菜单"') && w.includes('marked uncertain'))).toBe(true);
+    expect(story?.vocabulary.find((v) => v.word === '菜单')).toMatchObject({ pinyinUncertain: true, listPinyin: ['cài dān'] });
+    expect(story?.sentences.flatMap((s) => s.tokens).filter((t) => t.text === '菜单').every((t) => t.pinyinUncertain)).toBe(true);
+    expect(assembleStory(asGenerated(), plan, meta).story?.vocabulary.some((v) => v.pinyinUncertain)).toBe(false);
+  });
+
   it('marks readings that disagree with pinyin-pro as uncertain', () => {
     const g = asGenerated();
     const token = g.sentences[0]!.tokens.find((t) => t.text === '北京')!;

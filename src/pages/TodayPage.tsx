@@ -22,7 +22,7 @@ function LearningSummary() {
       >
         <p className="text-sm text-stone-600 dark:text-stone-400">Words to review</p>
         <p className="text-2xl font-semibold tabular-nums">{s.wordsDue}</p>
-        <p className="text-xs text-stone-500">{s.wordsDue > 0 ? 'Review now →' : `${s.wordsLearning} words in your review list`}</p>
+        <p className="text-xs text-stone-600 dark:text-stone-400">{s.wordsDue > 0 ? 'Review now →' : `${s.wordsLearning} words in your review list`}</p>
       </a>
       <a
         href={href('progress')}
@@ -30,7 +30,7 @@ function LearningSummary() {
       >
         <p className="text-sm text-stone-600 dark:text-stone-400">Stories completed</p>
         <p className="text-2xl font-semibold tabular-nums">{s.storiesCompleted}</p>
-        <p className="text-xs text-stone-500">Target {formatLevel(data.settings.targetLevel)}</p>
+        <p className="text-xs text-stone-600 dark:text-stone-400">Target {formatLevel(data.settings.targetLevel)}</p>
       </a>
     </section>
   );

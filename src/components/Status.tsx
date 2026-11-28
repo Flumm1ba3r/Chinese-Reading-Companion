@@ -3,7 +3,7 @@ import type { ContentError } from '../content/api';
 
 export function Loading({ label = 'Loading…' }: { label?: string }) {
   return (
-    <div role="status" className="flex items-center gap-3 py-12 text-stone-500">
+    <div role="status" className="flex items-center gap-3 py-12 text-stone-600 dark:text-stone-400">
       <span className="size-5 animate-spin rounded-full border-2 border-stone-300 border-t-accent-600" aria-hidden="true" />
       {label}
     </div>

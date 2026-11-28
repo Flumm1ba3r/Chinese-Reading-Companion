@@ -28,7 +28,7 @@ function Pill({ children, tone = 'stone' }: { children: ReactNode; tone?: 'stone
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="mt-5 first:mt-0">
-      <h3 className="mb-1 text-xs font-semibold tracking-wide text-stone-500 uppercase">{title}</h3>
+      <h3 className="mb-1 text-xs font-semibold tracking-wide text-stone-600 dark:text-stone-400 uppercase">{title}</h3>
       {children}
     </section>
   );
@@ -60,7 +60,7 @@ function PronunciationNotes({ token }: { token: Token }) {
           <li key={h}>{h}</li>
         ))}
       </ul>
-      <p className="mt-1 text-xs text-stone-500">The pinyin shown is the dictionary tone.</p>
+      <p className="mt-1 text-xs text-stone-600 dark:text-stone-400">The pinyin shown is the dictionary tone.</p>
     </Section>
   );
 }
@@ -76,7 +76,7 @@ function CharacterView({ story, token, char, syllable }: { story: Story; token: 
         <Section title={`In ${token.text}`}>
           <p>
             {syllable && <span className="mr-2 text-stone-600 dark:text-stone-400">{syllable}</span>}
-            {role ? role.meaning : <span className="text-stone-500">No breakdown for this word.</span>}
+            {role ? role.meaning : <span className="text-stone-600 dark:text-stone-400">No breakdown for this word.</span>}
           </p>
         </Section>
       )}
@@ -84,7 +84,7 @@ function CharacterView({ story, token, char, syllable }: { story: Story; token: 
         <>
           <Section title="Readings">
             <p>{entry.pinyin.join(', ')}</p>
-            {entry.pinyin.length > 1 && <p className="text-xs text-stone-500">This character has more than one reading.</p>}
+            {entry.pinyin.length > 1 && <p className="text-xs text-stone-600 dark:text-stone-400">This character has more than one reading.</p>}
           </Section>
           <Section title="Meanings">
             <p>{entry.meanings.join('; ')}</p>
@@ -147,6 +147,13 @@ function WordView({
         </p>
       )}
 
+      {vocab?.pinyinUncertain && (
+        <p role="note" className="mb-3 rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">
+          The reading {vocab.pinyin} differs from the HSK word list
+          {vocab.listPinyin?.length ? ` (list: ${vocab.listPinyin.join(' / ')})` : ''}. It may be wrong; check a dictionary.
+        </p>
+      )}
+
       <Section title="Meaning">
         <p className="text-lg">{vocab ? vocab.meaning : (token.gloss ?? 'No explanation available for this word.')}</p>
       </Section>
@@ -179,7 +186,7 @@ function WordView({
                   <span lang="zh-CN" className="hanzi text-2xl">
                     {c.char}
                   </span>
-                  <span className="text-xs text-stone-500">{c.syllable}</span>
+                  <span className="text-xs text-stone-600 dark:text-stone-400">{c.syllable}</span>
                 </button>
               ) : null,
             )}
@@ -187,7 +194,7 @@ function WordView({
         </Section>
       )}
 
-      {!vocab && <p className="mt-5 text-xs text-stone-500">Quick gloss from the story; not one of this story's target words.</p>}
+      {!vocab && <p className="mt-5 text-xs text-stone-600 dark:text-stone-400">Quick gloss from the story; not one of this story's target words.</p>}
     </>
   );
 }

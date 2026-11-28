@@ -65,7 +65,7 @@ function KeyWords({ story, onSelect }: { story: Story; onSelect: (s: Selection) 
               <span lang="zh-CN" className="hanzi text-lg">
                 {v.word}
               </span>
-              <span className="text-sm text-stone-500">{v.pinyin}</span>
+              <span className="text-sm text-stone-600 dark:text-stone-400">{v.pinyin}</span>
               <span className="ml-auto truncate text-sm text-stone-700 dark:text-stone-300">{v.meaning}</span>
             </button>
           </li>

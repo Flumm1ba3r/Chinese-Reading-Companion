@@ -42,7 +42,7 @@ function ReviewCard({ word, onGrade }: { word: SavedWord; onGrade: (grade: Grade
           <button type="button" onClick={() => setRevealed(true)} className="rounded-lg bg-accent-600 px-6 py-3 font-medium text-white hover:bg-accent-700">
             Show answer
           </button>
-          <p className="mt-2 text-xs text-stone-500">Try to recall the reading and meaning first. Shortcut: Space.</p>
+          <p className="mt-2 text-xs text-stone-600 dark:text-stone-400">Try to recall the reading and meaning first. Shortcut: Space.</p>
         </div>
       ) : (
         <div className="mt-4">
@@ -72,11 +72,11 @@ function ReviewCard({ word, onGrade }: { word: SavedWord; onGrade: (grade: Grade
                 className="flex flex-col items-center rounded-lg border border-stone-300 px-1 py-2 hover:border-accent-600 hover:bg-accent-50 dark:border-stone-700 dark:hover:bg-accent-700/20"
               >
                 <span className="font-medium">{g.label}</span>
-                <span className="text-xs text-stone-500">{formatInterval(now(), intervals[g.grade])}</span>
+                <span className="text-xs text-stone-600 dark:text-stone-400">{formatInterval(now(), intervals[g.grade])}</span>
               </button>
             ))}
           </div>
-          <p className="mt-2 text-center text-xs text-stone-500">Keys 1–4. The time is when you will see this word again.</p>
+          <p className="mt-2 text-center text-xs text-stone-600 dark:text-stone-400">Keys 1–4. The time is when you will see this word again.</p>
         </div>
       )}
     </div>

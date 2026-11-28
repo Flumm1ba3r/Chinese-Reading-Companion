@@ -44,6 +44,34 @@ describe('App', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('not in the published list');
   });
 
+  it('reports a story file that is missing', async () => {
+    renderAt('#/story/sample-first-sichuan-meal', contentFetch({ 'stories/sample-first-sichuan-meal.json': () => new Response('', { status: 404 }) }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('Not found');
+  });
+
+  it('reports a story file that is damaged', async () => {
+    renderAt('#/story/sample-first-sichuan-meal', contentFetch({ 'stories/sample-first-sichuan-meal.json': () => new Response('{"schemaVersion": 1}') }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('This content is damaged');
+  });
+
+  it('shows empty states when there is no learning data yet', async () => {
+    renderAt('#/vocabulary');
+    expect(await screen.findByText('No saved words yet')).toBeInTheDocument();
+  });
+
+  it('shows the empty review state', async () => {
+    renderAt('#/review');
+    expect(await screen.findByText('No words to review yet')).toBeInTheDocument();
+  });
+
+  it('skip link moves focus to the main content without changing the route', async () => {
+    renderAt('#/explore');
+    await screen.findByRole('heading', { name: 'Explore' });
+    screen.getByRole('link', { name: 'Skip to content' }).click();
+    expect(document.getElementById('main')).toHaveFocus();
+    expect(window.location.hash).toBe('#/explore');
+  });
+
   it('lists learning paths with their story counts', async () => {
     renderAt('#/paths');
     expect(await screen.findByText('At the restaurant')).toBeInTheDocument();

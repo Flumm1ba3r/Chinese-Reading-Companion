@@ -36,7 +36,7 @@ export function matchesSearch(word: SavedWord, query: string): boolean {
 function StatusLabel({ word, now }: { word: SavedWord; now: Date }) {
   if (word.status === 'known') return <span className="text-xs text-emerald-700 dark:text-emerald-300">Known</span>;
   if (isDue(word, now)) return <span className="text-xs font-medium text-accent-700 dark:text-accent-100">Due</span>;
-  return <span className="text-xs text-stone-500">Review in {formatInterval(now, new Date(word.card.due))}</span>;
+  return <span className="text-xs text-stone-600 dark:text-stone-400">Review in {formatInterval(now, new Date(word.card.due))}</span>;
 }
 
 const action = 'rounded-lg border border-stone-300 px-3 py-2 text-sm font-medium hover:bg-stone-100 dark:border-stone-700 dark:hover:bg-stone-800';
@@ -98,7 +98,7 @@ function WordDetail({ word, onClose }: { word: SavedWord; onClose: () => void })
         )
       }
     >
-      <p className="text-lg">{word.meaning || <span className="text-stone-500">No meaning saved.</span>}</p>
+      <p className="text-lg">{word.meaning || <span className="text-stone-600 dark:text-stone-400">No meaning saved.</span>}</p>
       <p className="mt-1 flex flex-wrap gap-x-3 text-sm text-stone-600 dark:text-stone-400">
         {word.partOfSpeech && <span>{word.partOfSpeech}</span>}
         {word.hskLabel && <span>{word.hskLabel}</span>}
@@ -109,13 +109,13 @@ function WordDetail({ word, onClose }: { word: SavedWord; onClose: () => void })
       </p>
       {word.example && (
         <section className="mt-5">
-          <h3 className="mb-1 text-xs font-semibold tracking-wide text-stone-500 uppercase">Example</h3>
+          <h3 className="mb-1 text-xs font-semibold tracking-wide text-stone-600 dark:text-stone-400 uppercase">Example</h3>
           <ExampleBlock example={word.example} />
         </section>
       )}
       {word.source && (
         <section className="mt-5">
-          <h3 className="mb-1 text-xs font-semibold tracking-wide text-stone-500 uppercase">Where you met it</h3>
+          <h3 className="mb-1 text-xs font-semibold tracking-wide text-stone-600 dark:text-stone-400 uppercase">Where you met it</h3>
           <p lang="zh-CN" className="hanzi">
             {word.source.sentence}
           </p>
@@ -126,7 +126,7 @@ function WordDetail({ word, onClose }: { word: SavedWord; onClose: () => void })
         </section>
       )}
       <section className="mt-5">
-        <label htmlFor="word-note" className="mb-1 block text-xs font-semibold tracking-wide text-stone-500 uppercase">
+        <label htmlFor="word-note" className="mb-1 block text-xs font-semibold tracking-wide text-stone-600 dark:text-stone-400 uppercase">
           Your note
         </label>
         <textarea
@@ -222,7 +222,7 @@ export function VocabularyPage() {
                       {w.word}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-sm text-stone-500">{w.pinyin}</span>
+                      <span className="block text-sm text-stone-600 dark:text-stone-400">{w.pinyin}</span>
                       <span className="block truncate">{w.meaning}</span>
                     </span>
                     <StatusLabel word={w} now={at} />

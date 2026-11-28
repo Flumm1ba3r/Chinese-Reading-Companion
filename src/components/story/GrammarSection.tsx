@@ -21,11 +21,11 @@ export function GrammarSection({ grammar }: { grammar: GrammarPoint[] }) {
             <p className="mt-2 text-sm text-stone-600 dark:text-stone-400">{g.usage}</p>
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               <div className="rounded-lg bg-stone-50 p-3 dark:bg-stone-800/60">
-                <p className="mb-1 text-xs font-semibold tracking-wide text-stone-500 uppercase">From the story</p>
+                <p className="mb-1 text-xs font-semibold tracking-wide text-stone-600 dark:text-stone-400 uppercase">From the story</p>
                 <ExampleBlock example={g.storyExample} />
               </div>
               <div className="rounded-lg bg-stone-50 p-3 dark:bg-stone-800/60">
-                <p className="mb-1 text-xs font-semibold tracking-wide text-stone-500 uppercase">Another example</p>
+                <p className="mb-1 text-xs font-semibold tracking-wide text-stone-600 dark:text-stone-400 uppercase">Another example</p>
                 <ExampleBlock example={g.extraExample} />
               </div>
             </div>
