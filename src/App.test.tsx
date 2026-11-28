@@ -36,7 +36,7 @@ describe('App', () => {
     renderAt('#/story/sample-first-sichuan-meal');
     expect(await screen.findByRole('heading', { level: 1, name: '有一点辣' })).toBeInTheDocument();
     expect(screen.getByLabelText('Story')).toHaveTextContent('小林来北京工作已经三个月了。');
-    expect(screen.getByText('English translation')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^English:/ })).toBeInTheDocument();
   });
 
   it('reports an unknown story as not found', async () => {

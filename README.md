@@ -4,7 +4,15 @@ A mobile-first web app for learning to read Mandarin Chinese, starting around HS
 
 Live site: `https://flumm1ba3r.github.io/Chinese-Reading-Companion/`
 
-> **Status:** Phase 2 of 6 (foundation). Stories can be browsed and read; word explanations, quizzes, vocabulary review and AI generation arrive in later phases. The only story published so far is a hand-written sample, labelled "Sample" in the app.
+> **Status:** Phase 3 of 6 (learning interactions). Stories can be read in Chinese, pinyin, English or a sentence-by-sentence learning view; words and characters can be tapped for explanations; each story has grammar notes, a quiz and a difficulty rating. Saving progress and vocabulary review (Phase 4) and AI generation (Phase 5) come next. The only story published so far is a hand-written sample, labelled "Sample" in the app.
+
+## Reading a story
+
+- **Views:** 汉字 (Chinese only), Pinyin (pinyin above each character), English, and Learn (each sentence with pinyin and its translation). The choice is remembered on this device.
+- **Tap a word** for its meaning, its meaning in this story, an example sentence, its HSK level (with where that level comes from), and whether it is new. Words without a full entry show a short gloss.
+- **Tap a character** inside the word panel for its readings, meanings, what it contributes to the word and common words containing it. Radicals, stroke order and etymology are not shown, because they are not reliably available yet.
+- **Pronunciation:** pinyin always shows the dictionary tone. Tone changes in speech (不 before a fourth tone, two third tones in a row, and the notes written into the story for 一 and neutral tones) are explained in the word panel. Readings that could not be verified are marked.
+- **Grammar, quiz and rating:** up to two grammar points with examples, three comprehension questions answered once each with an explanation, then a five-step difficulty rating (Very easy to Very hard).
 
 ## How it works
 
