@@ -1,4 +1,7 @@
 import { useCallback, useState } from 'react';
+import { useLearningData, type NewWord, type StoryRef } from '../data/LearningDataContext';
+import { WordActions } from '../components/story/WordActions';
+import { hskLabel } from '../components/story/WordPanel';
 import { useManifest, useStory } from '../content/hooks';
 import { ErrorMessage, Loading } from '../components/Status';
 import { StoryMeta, formatDate } from '../components/StoryCard';
@@ -7,16 +10,37 @@ import { StoryText, type StoryView, type TokenRef } from '../components/story/St
 import { ViewSwitcher } from '../components/story/ViewSwitcher';
 import { WordPanel } from '../components/story/WordPanel';
 import { GrammarSection } from '../components/story/GrammarSection';
-import { Quiz, quizScore, type QuizAnswers } from '../components/story/Quiz';
+import { Quiz, quizScore } from '../components/story/Quiz';
 import { DifficultyRating } from '../components/story/DifficultyRating';
-import { RATING_LABELS, type Rating } from '../domain/difficulty';
+import { RATING_LABELS } from '../domain/difficulty';
 import { href } from '../lib/router';
 import { readPreference, writePreference } from '../lib/preferences';
 import type { Story, Token } from '../schemas/story.schema';
 
 const VIEWS = ['chinese', 'pinyin', 'english', 'learning'] as const;
 
-type Selection = { token: Token; sentenceEnglish: string; ref?: TokenRef };
+type Selection = { token: Token; sentenceEnglish: string; sentence?: string; ref?: TokenRef };
+
+/** What gets saved to the learner's collection for a tapped word. */
+export function wordToSave(story: Story, selection: Selection): NewWord | null {
+  const { token } = selection;
+  const vocab = story.vocabulary.find((v) => v.word === token.vocab);
+  const sentence = selection.sentence ?? story.sentences.find((s) => s.chinese.includes(vocab?.word ?? token.text))?.chinese ?? '';
+  const source = { storyId: story.id, storyTitle: story.title, sentence, sentenceEnglish: selection.sentenceEnglish };
+  if (vocab) {
+    return {
+      word: vocab.word,
+      pinyin: vocab.pinyin,
+      meaning: vocab.meaning,
+      ...(vocab.partOfSpeech ? { partOfSpeech: vocab.partOfSpeech } : {}),
+      hskLabel: hskLabel(vocab),
+      example: vocab.example,
+      source,
+    };
+  }
+  if (!token.pinyin) return null;
+  return { word: token.text, pinyin: token.pinyin, meaning: token.gloss ?? '', source };
+}
 
 function KeyWords({ story, onSelect }: { story: Story; onSelect: (s: Selection) => void }) {
   if (story.vocabulary.length === 0) return null;
@@ -57,13 +81,13 @@ export function StoryPage({ id }: { id: string }) {
   const [view, setView] = useState<StoryView>(() => readPreference('view', VIEWS, 'chinese'));
   const [highlight, setHighlight] = useState(() => readPreference('highlight', ['on', 'off'], 'on') === 'on');
   const [selection, setSelection] = useState<Selection | null>(null);
-  const [answers, setAnswers] = useState<QuizAnswers | null>(null);
-  const [rating, setRating] = useState<Rating | undefined>();
   const closePanel = useCallback(() => setSelection(null), []);
+
+  const learning = useLearningData();
 
   if (manifest.status === 'error') return <ErrorMessage error={manifest.error} onRetry={manifest.retry} />;
   if (story.status === 'error') return <ErrorMessage error={story.error} onRetry={story.retry} />;
-  if (story.status === 'loading') return <Loading label="Loading story…" />;
+  if (story.status === 'loading' || learning.status === 'loading') return <Loading label="Loading story…" />;
 
   const s = story.data;
   const changeView = (v: StoryView) => {
@@ -76,7 +100,12 @@ export function StoryPage({ id }: { id: string }) {
       return !h;
     });
   };
+  const ref: StoryRef = { id: s.id, title: s.title, date: s.date, topic: s.topic };
+  const progress = learning.data.progress.find((p) => p.storyId === s.id);
+  const answers = progress?.quizAnswers.length === s.questions.length ? progress.quizAnswers : null;
   const quizDone = answers !== null && answers.every((a) => a !== null);
+  const rating = progress?.rating;
+  const toSave = selection ? wordToSave(s, selection) : null;
 
   return (
     <article>
@@ -122,15 +151,19 @@ export function StoryPage({ id }: { id: string }) {
           selected={selection?.ref}
           onSelect={(ref) => {
             const sentence = s.sentences[ref.sentence]!;
-            setSelection({ token: sentence.tokens[ref.token]!, sentenceEnglish: sentence.english, ref });
+            setSelection({ token: sentence.tokens[ref.token]!, sentenceEnglish: sentence.english, sentence: sentence.chinese, ref });
           }}
         />
       </section>
 
       <KeyWords story={s} onSelect={setSelection} />
       <GrammarSection grammar={s.grammar} />
-      <Quiz questions={s.questions} onAnswer={setAnswers} />
-      {quizDone && <DifficultyRating value={rating} onRate={setRating} />}
+      <Quiz
+        questions={s.questions}
+        initialAnswers={answers ?? undefined}
+        onAnswer={(a) => void learning.recordQuiz(ref, a, quizScore(s.questions, a), s.questions.length)}
+      />
+      {quizDone && <DifficultyRating value={rating} onRate={(r) => void learning.rateStory(ref, r)} />}
 
       {quizDone && rating && (
         <section aria-labelledby="done-heading" className="mt-6 rounded-xl bg-emerald-50 p-4 text-emerald-950 dark:bg-emerald-900/30 dark:text-emerald-50">
@@ -138,11 +171,16 @@ export function StoryPage({ id }: { id: string }) {
             Story complete
           </h2>
           <p className="mt-1 text-sm">
-            Quiz: {quizScore(s.questions, answers)} of {s.questions.length} · Difficulty: {RATING_LABELS[rating]}
+            Quiz: {progress?.quizCorrect ?? 0} of {s.questions.length} · Difficulty: {RATING_LABELS[rating]}
           </p>
-          <a href={href('explore')} className="mt-3 inline-block text-sm font-medium underline">
-            Find another story
-          </a>
+          <div className="mt-3 flex flex-wrap gap-4 text-sm font-medium">
+            <a href={href('explore')} className="underline">
+              Find another story
+            </a>
+            <a href={href('progress')} className="underline">
+              See your progress
+            </a>
+          </div>
         </section>
       )}
 
@@ -153,6 +191,7 @@ export function StoryPage({ id }: { id: string }) {
           token={selection.token}
           sentenceEnglish={selection.sentenceEnglish}
           onClose={closePanel}
+          actions={toSave ? <WordActions word={toSave} /> : undefined}
         />
       )}
     </article>

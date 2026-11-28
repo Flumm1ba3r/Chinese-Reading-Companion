@@ -4,7 +4,7 @@ A mobile-first web app for learning to read Mandarin Chinese, starting around HS
 
 Live site: `https://flumm1ba3r.github.io/Chinese-Reading-Companion/`
 
-> **Status:** Phase 3 of 6 (learning interactions). Stories can be read in Chinese, pinyin, English or a sentence-by-sentence learning view; words and characters can be tapped for explanations; each story has grammar notes, a quiz and a difficulty rating. Saving progress and vocabulary review (Phase 4) and AI generation (Phase 5) come next. The only story published so far is a hand-written sample, labelled "Sample" in the app.
+> **Status:** Phase 4 of 6 (local learning data). Reading, word explanations, quizzes, difficulty ratings, saved words, spaced-repetition review, progress and backups all work. AI story generation (Phase 5) comes next; the only story published so far is a hand-written sample, labelled "Sample" in the app.
 
 ## Reading a story
 
@@ -28,6 +28,22 @@ Browser ◀────────────── static app + JSON content 
 - **Content:** static JSON in `public/content/`, validated at runtime with Zod.
 - **Generation (Phase 5):** a GitHub Actions workflow calls the Anthropic API with a key stored as a repository secret. The key never reaches the browser or the repository.
 - **Your progress (Phase 4):** stored locally in your browser, with export and import for backups.
+
+## Your learning data
+
+Everything personal stays in your browser, in IndexedDB: quiz answers, difficulty ratings, saved words, review history and settings. Nothing is sent to a server or written to this repository, and there are no accounts.
+
+- **It does not sync.** Each browser on each device has its own data. To move it, use **Settings → Export backup** and then **Import backup** on the other device (importing replaces the data there, after a confirmation).
+- **Back up now and then.** Clearing site data in the browser deletes it. The app asks the browser to keep its storage persistent, but browsers may still remove data under storage pressure. In a private window nothing is kept after closing; the app warns when storage is unavailable.
+- **Reset:** Settings → Reset deletes everything after a confirmation.
+
+### Vocabulary review (spaced repetition)
+
+Saved words are scheduled with **FSRS** (Free Spaced Repetition Scheduler) through the maintained [`ts-fsrs`](https://github.com/open-spaced-repetition/ts-fsrs) library, using its default parameters (90% target retention) with interval fuzzing. After revealing a card you choose **Again, Hard, Good or Easy**; each button shows when the word will come back. Words answered "Again" or still in short learning steps return later in the same session. Words marked "known" are not reviewed. The session size is set in Settings (default 30).
+
+### Level suggestions
+
+After each story you rate its difficulty. Ratings move a *suggested* level in small steps (Very easy +0.2, Easy +0.1, Normal 0, Hard −0.1, Very hard −0.3, on a scale where 1.0 is one HSK level). Only the last five ratings since the target was set count, and the suggestion never moves more than 0.5 from the target. Your target level changes only when you accept a suggestion on the Progress screen, and you can reset the suggestion or turn suggestions off in Settings.
 
 ## Content files
 
