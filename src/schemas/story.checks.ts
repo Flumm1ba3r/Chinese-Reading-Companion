@@ -100,9 +100,8 @@ export function checkStoryContent(story: Story): ContentIssue[] {
     }
   }
 
-  const opening = (text.match(/“/g) ?? []).length;
-  const closing = (text.match(/”/g) ?? []).length;
-  if (opening !== closing) error(`quotation marks are unbalanced (${opening} “ and ${closing} ”)`);
+  const quoteProblem = checkQuotes(text);
+  if (quoteProblem) error(quoteProblem);
 
   story.questions.forEach((q, i) => {
     if (new Set(q.options).size !== q.options.length) error(`question ${i + 1} has duplicate options`);
@@ -111,6 +110,24 @@ export function checkStoryContent(story: Story): ContentIssue[] {
   if (story.pathStep !== undefined && story.pathId === undefined) error('pathStep is set without pathId');
 
   return issues;
+}
+
+/** Quotation marks must alternate “ … ” (Chinese text nests with ‘ ’, not with a second “). */
+export function checkQuotes(text: string): string | null {
+  const opening = (text.match(/“/g) ?? []).length;
+  const closing = (text.match(/”/g) ?? []).length;
+  if (opening !== closing) return `quotation marks are unbalanced (${opening} “ and ${closing} ”)`;
+  let open = false;
+  for (const ch of text) {
+    if (ch === '“') {
+      if (open) return 'quotation marks are out of order (“ inside an open quotation)';
+      open = true;
+    } else if (ch === '”') {
+      if (!open) return 'quotation marks are out of order (” without an opening “)';
+      open = false;
+    }
+  }
+  return null;
 }
 
 export function hasErrors(issues: ContentIssue[]): boolean {
