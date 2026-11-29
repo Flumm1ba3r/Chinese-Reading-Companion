@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ManifestSchema, PathsFileSchema, StorySchema } from './story.schema';
-import { checkStoryContent, countHan, hasErrors, storyText, syllables } from './story.checks';
+import { checkQuotes, checkStoryContent, countHan, hasErrors, storyText, syllables } from './story.checks';
 import { manifest, readContent, sampleStory } from '../test/fixtures';
 
 describe('StorySchema', () => {
@@ -72,6 +72,21 @@ describe('checkStoryContent', () => {
     story.sentences = story.sentences.slice(0, 2);
     story.vocabulary = story.vocabulary.filter((v) => storyText(story).includes(v.word));
     expect(checkStoryContent(story).some((i) => i.severity === 'error' && i.message.includes('Chinese characters'))).toBe(true);
+  });
+
+  it('flags unbalanced quotation marks', () => {
+    const story = sampleStory();
+    const s4 = story.sentences[3]!;
+    s4.tokens = s4.tokens.filter((t) => t.text !== '”');
+    s4.chinese = s4.tokens.map((t) => t.text).join('');
+    expect(checkStoryContent(story).map((i) => i.message)).toContain('quotation marks are unbalanced (6 “ and 5 ”)');
+  });
+
+  it('flags quotation marks in the wrong order even when the counts match', () => {
+    expect(checkQuotes('他说：“好。”')).toBeNull();
+    expect(checkQuotes('他说：”好。“')).toBe('quotation marks are out of order (” without an opening “)');
+    expect(checkQuotes('“一“二”三”')).toBe('quotation marks are out of order (“ inside an open quotation)');
+    expect(checkQuotes('“好。”他说：“再见。”')).toBeNull();
   });
 
   it('flags inconsistent HSK markers', () => {

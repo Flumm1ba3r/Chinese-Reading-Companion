@@ -1,5 +1,6 @@
 import { StorySchema, STORY_SCHEMA_VERSION, type Story, type Token } from '../../src/schemas/story.schema';
-import { checkStoryContent } from '../../src/schemas/story.checks';
+import { checkStoryContent, countHan, syllables } from '../../src/schemas/story.checks';
+import { cedictEntries } from './cedict';
 import type { GeneratedStory } from './generation-schema';
 import { lookupHsk } from './hsk';
 import { pinyinWarnings } from './content';
@@ -14,6 +15,23 @@ export interface AssembleResult {
 }
 
 const normalisePinyin = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+const squash = (s: string) => s.toLowerCase().replace(/\s+/g, '');
+
+/**
+ * Models sometimes write vocabulary pinyin without syllable spaces ("jiějué"). When the same letters appear,
+ * correctly spaced, for that word in the story tokens, the HSK list or CC-CEDICT, use that spacing instead
+ * of rejecting the whole story.
+ */
+export function respaceVocabularyPinyin(word: string, pinyin: string, generated: GeneratedStory): string {
+  if (syllables(pinyin).length === countHan(word)) return pinyin;
+  const candidates = [
+    ...generated.sentences.flatMap((s) => s.tokens.filter((t) => t.text === word).map((t) => t.pinyin)),
+    ...(lookupHsk(word)?.pinyin ?? []),
+    ...cedictEntries(word).map((e) => e.pinyin),
+  ];
+  const match = candidates.find((c) => syllables(c).length === countHan(word) && squash(c) === squash(pinyin));
+  return match ? match.trim().replace(/\s+/g, ' ') : pinyin;
+}
 
 /** Turns the model's output into a published story, adding verified data and checking every rule. */
 export function assembleStory(
@@ -43,7 +61,8 @@ export function assembleStory(
   const conflicting = new Set<string>();
   const vocabulary = generated.vocabulary.map((generatedEntry) => {
     // Restore the dictionary tone of 一 before comparing with the HSK list, so 一边 "yì biān" is not a conflict.
-    const v = { ...generatedEntry, pinyin: restoreYi(generatedEntry.word, generatedEntry.pinyin) };
+    const spaced = respaceVocabularyPinyin(generatedEntry.word, generatedEntry.pinyin, generated);
+    const v = { ...generatedEntry, pinyin: restoreYi(generatedEntry.word, spaced) };
     const hsk = lookupHsk(v.word);
     // A reading that disagrees with the word list is published as uncertain, with the list's reading shown.
     const conflict = !!hsk && hsk.pinyin.length > 0 && !hsk.pinyin.some((p) => normalisePinyin(p) === normalisePinyin(v.pinyin));
@@ -88,7 +107,7 @@ export function assembleStory(
     characters: generated.characters,
     grammar: generated.grammar,
     questions: generated.questions,
-    generationMetadata: { source: 'generated' as const, model: meta.model, promptVersion: PROMPT_VERSION, generatedAt: meta.generatedAt },
+    generationMetadata: { source: 'generated' as const, model: meta.model, promptVersion: PROMPT_VERSION, scenario: plan.scenario, generatedAt: meta.generatedAt },
   };
 
   const parsed = StorySchema.safeParse(draft);
