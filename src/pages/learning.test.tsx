@@ -70,11 +70,11 @@ describe('learning data', () => {
 
     await go('#/review');
     expect(await screen.findByText(/0 done · 2 to go/)).toBeInTheDocument();
-    await user.click(screen.getByRole('button', { name: 'Show answer' }));
+    await user.click(await screen.findByRole('button', { name: 'Show answer' }));
     const grades = screen.getByRole('group', { name: 'How well did you remember?' });
     expect(within(grades).getAllByRole('button').map((b) => b.textContent?.replace(/\d.*/, ''))).toEqual(['Again', 'Hard', 'Good', 'Easy']);
     await user.click(within(grades).getByRole('button', { name: /Easy/ }));
-    await user.click(screen.getByRole('button', { name: 'Show answer' }));
+    await user.click(await screen.findByRole('button', { name: 'Show answer' }));
     await user.keyboard('4');
     expect(await screen.findByText('Session complete')).toBeInTheDocument();
     expect(screen.getByText(/2 reviews done/)).toBeInTheDocument();
