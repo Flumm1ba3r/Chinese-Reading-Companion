@@ -16,7 +16,8 @@
     "validate:content": "tsx scripts/validate-content.ts",
     "update:manifest": "tsx scripts/update-manifest.ts",
     "build:hsk-data": "tsx scripts/build-hsk-data.ts",
-    "generate": "tsx scripts/generate-daily-story.ts"
+    "generate": "tsx scripts/generate-daily-story.ts",
+    "build:characters": "tsx scripts/build-character-dictionary.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",
@@ -36,6 +37,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "axe-core": "^4.14.1",
+    "cedict-json": "^1.3.20251213",
     "fake-indexeddb": "^6.2.8",
     "jsdom": "^31.0.1",
     "pinyin-pro": "^3.29.5",

@@ -33,7 +33,7 @@ Story
 
 Segmentation (tokens)
 - Split each sentence into tokens: words as a dictionary would list them, and every punctuation mark as its own token. The token texts joined together must equal the sentence exactly, with no spaces added or removed.
-- Put a short English gloss on every word token (null for punctuation).
+- Put a short English gloss on every word token (empty string for punctuation). Use an empty string for any field that does not apply.
 
 Pinyin
 - Token pinyin: tone marks, one syllable per Chinese character, syllables separated by single spaces (菜单 → "cài dān"). Empty string for punctuation.

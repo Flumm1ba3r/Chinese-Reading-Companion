@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
-import type { LearningPath, Manifest, Story } from '../schemas/story.schema';
-import { ContentError, loadManifest, loadPaths, loadStory } from './api';
+import type { CharacterDictionary, LearningPath, Manifest, Story } from '../schemas/story.schema';
+import { ContentError, loadCharacterDictionary, loadManifest, loadPaths, loadStory } from './api';
 
 export type AsyncState<T> =
   | { status: 'loading' }
@@ -66,4 +66,8 @@ export function useStory(id: string, manifest: Manifest | undefined) {
     if (!entry) return Promise.reject(new ContentError('not-found', 'This story is not in the published list.'));
     return loadStory(entry);
   });
+}
+
+export function useCharacterDictionary() {
+  return useLoader<CharacterDictionary>('characters', () => loadCharacterDictionary());
 }

@@ -3,7 +3,8 @@ import { z } from 'zod';
 /**
  * The shape the model is asked to produce (sent as a structured-output JSON schema). It is deliberately
  * simpler than the published story format: no ids, dates, HSK levels or metadata, which the script adds or
- * checks itself, and nullable fields instead of optional ones. Length rules are checked after generation.
+ * checks itself. It avoids nullable fields (each one multiplies the size of the structured-output grammar):
+ * an empty string means "none". Length rules are checked after generation.
  */
 const Example = z.strictObject({
   chinese: z.string(),
@@ -27,9 +28,9 @@ export const GeneratedStorySchema = z.strictObject({
           z.strictObject({
             text: z.string().describe('A word or a single punctuation mark; tokens joined must equal the sentence'),
             pinyin: z.string().describe('Dictionary pinyin with tone marks, one syllable per character, space separated; empty for punctuation'),
-            gloss: z.string().nullable().describe('Short English meaning in this sentence; null for punctuation'),
-            vocab: z.string().nullable().describe('The vocabulary entry word this token belongs to, or null'),
-            pinyinNote: z.string().nullable().describe('Note on spoken tone changes or neutral tone, or null'),
+            gloss: z.string().describe('Short English meaning in this sentence; empty for punctuation'),
+            vocab: z.string().describe('The target word this token is or contains; empty if none'),
+            pinyinNote: z.string().describe('Note on spoken tone changes or neutral tone; empty if none'),
           }),
         )
         .describe('Word segmentation of the sentence'),
@@ -40,7 +41,7 @@ export const GeneratedStorySchema = z.strictObject({
       word: z.string(),
       pinyin: z.string(),
       meaning: z.string(),
-      partOfSpeech: z.string().nullable(),
+      partOfSpeech: z.string().describe('e.g. verb, noun; empty if unclear'),
       contextMeaning: z.string().describe('What the word means in this story, in English'),
       example: Example.describe('A new short example sentence, not from the story'),
       characterBreakdown: z.array(z.strictObject({ character: z.string(), meaning: z.string() })),

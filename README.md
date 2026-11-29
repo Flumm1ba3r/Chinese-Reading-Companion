@@ -20,7 +20,7 @@ Until the first story is generated, the app shows a hand-written sample story la
 
 - **Views:** 汉字 (Chinese only), Pinyin (pinyin above each character), English, and Learn (each sentence with pinyin and its translation). The choice is remembered on this device.
 - **Tap a word** for its meaning, its meaning in this story, an example sentence, its HSK level (with where that level comes from), and whether it is new. Words without a full entry show a short gloss.
-- **Tap a character** inside the word panel for its readings, meanings, what it contributes to the word and common words containing it. Radicals, stroke order and etymology are not shown, because they are not reliably available yet.
+- **Tap a character** inside the word panel for its readings, meanings, what it contributes to the word and common words containing it. Every character can be looked up, including those in names such as 小林: if the story has no entry of its own, the app shows the character's readings and meanings from the CC-CEDICT dictionary, with the reading used in the word first. Radicals, stroke order and etymology are not shown, because they are not reliably available yet.
 - **Pronunciation:** pinyin always shows the dictionary tone. Tone changes in speech (不 before a fourth tone, two third tones in a row, and the notes written into the story for 一 and neutral tones) are explained in the word panel. Readings that could not be verified are marked.
 - **Grammar, quiz and rating:** up to two grammar points with examples, three comprehension questions answered once each with an explanation, then a five-step difficulty rating (Very easy to Very hard).
 
@@ -76,10 +76,10 @@ After each story you rate its difficulty. Ratings move a *suggested* level in sm
 1. Works out the date (today in the time zone from `config/generation.json`, or the date you give).
 2. Stops without changes if that date already has a story (unless *regenerate* is set).
 3. Picks a topic: it rotates through the topics (or your `preferredTopics`), avoiding the last few used, and continues the matching learning path.
-4. Asks Claude (default model `claude-opus-5-5`, changeable with the repository variable `CLAUDE_MODEL`) for the story using a structured-output JSON schema, with the level guidance, recent stories to avoid, and earlier target words.
+4. Asks Claude (default model `claude-opus-5-5`, changeable with the repository variable `CLAUDE_MODEL`) for the story using a structured-output JSON schema, with the level guidance, recent stories to avoid, and earlier target words. If the API cannot compile the schema, the run switches to asking for the same JSON in the prompt; the reply is then checked against the same schema and rules.
 5. Validates the result: the story schema, token segmentation (tokens must rebuild each sentence exactly), one pinyin syllable per character, 150–250 characters, no digits or Latin letters, vocabulary present in the text, three well-formed questions. HSK levels are taken from the word list, never from the model. Pinyin that disagrees with `pinyin-pro` is marked as uncertain in the app.
 6. Retries up to three times, telling the model what was wrong, and fails without publishing anything if no attempt passes.
-7. Writes `public/content/stories/<date>-<topic>.json`, updates `manifest.json`, commits only if something changed, and deploys to GitHub Pages in the same run.
+7. Writes `public/content/stories/<date>-<topic>.json`, updates `manifest.json` and the character dictionary, commits only if something changed, and deploys to GitHub Pages in the same run.
 
 ### Setup
 
@@ -119,11 +119,16 @@ Options: `--date YYYY-MM-DD`, `--topic <id>`, `--regenerate`, `--dry-run --out <
 
 `scripts/data/hsk-words.json` is derived from the MIT-licensed [Complete HSK Vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) dataset (licence in `scripts/data/HSK-WORDS-LICENSE.txt`), pinned to a commit. The app uses HSK 2.0 levels (1–6); words not on that list are shown as "Outside HSK list / level uncertain". Rebuild with `npm run build:hsk-data`.
 
+### Character dictionary
+
+`public/content/characters.json` holds readings and meanings for every character in the HSK lists and in every published story (about 3,000 characters, ~130 KB compressed, loaded only when a character is opened). It is derived from [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) via the `cedict-json` package and is licensed **CC BY-SA 4.0**, like its source. The generator updates it with each new story; rebuild it by hand with `npm run build:characters`. `npm run validate:content` fails if a story character is missing from it.
+
 ## Content files
 
 ```text
 public/content/
   manifest.json        list of published stories, newest first (generated, do not edit by hand)
+  characters.json      character dictionary from CC-CEDICT (generated, CC BY-SA 4.0)
   paths.json           themed learning paths
   stories/<id>.json    one file per story
 ```
@@ -162,6 +167,7 @@ Then open the URL it prints (ends in `/Chinese-Reading-Companion/`).
 | `npm run update:manifest` | Rebuild `manifest.json` from the story files |
 | `npm run generate` | Generate a story (needs `ANTHROPIC_API_KEY`; see *Daily story generation*) |
 | `npm run build:hsk-data` | Rebuild the HSK word list from the pinned dataset |
+| `npm run build:characters` | Rebuild the character dictionary |
 | `npm run build` | Production build into `dist/` |
 
 `.env.example` lists the local settings (`VITE_BASE_PATH`, `VITE_REPOSITORY_URL`), both only needed for forks. Never put an API key in a `.env` file in this project.
@@ -198,6 +204,7 @@ URLs use `#/…` routes (for example `#/story/<id>`) so every screen can be refr
 | Deploy fails with "Ensure GitHub Pages has been enabled" | Pages is not switched on: Settings → Pages → Source: GitHub Actions, then re-run the deploy. |
 | No new story today | Check Actions → *Generate daily story*. No run at all: the cron-job.org token expired or the job is disabled (its history shows the HTTP status; 401/403 = token problem). The 05:41 UTC fallback still runs. |
 | Generation run fails with "ANTHROPIC_API_KEY is not set" or "the API key was rejected" | Add or replace the repository secret. |
+| Generation fails with "The compiled grammar is too large" | Fixed: the schema was simplified, and the run now switches to JSON in the prompt if the API still rejects it. |
 | Generation fails after three attempts | The run log lists what each attempt got wrong. Run it again; if it keeps failing, try another topic or check the model variable. Nothing is published from a failed run. |
 | Story shows "This content is damaged" | A story file does not match the format. Run `npm run validate:content` to see which and why. |
 | The site shows an old version | Reload; content is revalidated on every visit. A deploy takes a minute or two after a run. |

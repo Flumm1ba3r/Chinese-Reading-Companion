@@ -3,6 +3,7 @@ import { BottomSheet } from '../BottomSheet';
 import { isHan } from '../../schemas/story.checks';
 import type { Example, Story, Token, Vocabulary } from '../../schemas/story.schema';
 import { pairCharacters, sandhiHints } from '../../domain/pinyin';
+import { useCharacterDictionary } from '../../content/hooks';
 
 export function hskLabel(v: Pick<Vocabulary, 'hskLevel' | 'hskSource'>): string {
   if (v.hskSource === 'none' || v.hskLevel === null) return 'Outside HSK list / level uncertain';
@@ -105,11 +106,45 @@ function CharacterView({ story, token, char, syllable }: { story: Story; token: 
           )}
         </>
       ) : (
-        <p className="mt-5 text-sm text-stone-600 dark:text-stone-400">
-          This story has no detailed entry for {char}
-          {syllable ? `. Here it is read ${syllable}.` : '.'}
-        </p>
+        <DictionaryEntry char={char} syllable={syllable} />
       )}
+    </>
+  );
+}
+
+/** Readings from the CC-CEDICT character dictionary, with the reading used here listed first. */
+function DictionaryEntry({ char, syllable }: { char: string; syllable?: string }) {
+  const dictionary = useCharacterDictionary();
+  if (dictionary.status === 'loading') return <p className="mt-5 text-sm text-stone-600 dark:text-stone-400">Looking up {char}…</p>;
+  const readings = dictionary.status === 'ready' ? dictionary.data.characters[char] : undefined;
+  if (!readings) {
+    return (
+      <p className="mt-5 text-sm text-stone-600 dark:text-stone-400">
+        No dictionary entry is available for {char}
+        {syllable ? `. Here it is read ${syllable}.` : '.'}
+      </p>
+    );
+  }
+  const here = syllable?.toLowerCase();
+  const ordered = [...readings].sort((a, b) => Number(b.pinyin.toLowerCase() === here) - Number(a.pinyin.toLowerCase() === here));
+  return (
+    <>
+      <Section title={ordered.length > 1 ? 'Readings and meanings' : 'Meaning'}>
+        <ul className="space-y-2">
+          {ordered.map((r) => (
+            <li key={r.pinyin}>
+              <span className="font-medium">{r.pinyin}</span>
+              {r.pinyin.toLowerCase() === here && ordered.length > 1 && (
+                <span className="ml-2 text-xs text-accent-700 dark:text-accent-100">reading used here</span>
+              )}
+              <span className="block text-sm">{r.meanings.join('; ')}</span>
+            </li>
+          ))}
+        </ul>
+      </Section>
+      <p className="mt-4 text-xs text-stone-600 dark:text-stone-400">
+        From the CC-CEDICT dictionary (CC BY-SA 4.0). General meanings; the word as a whole may mean something different.
+      </p>
     </>
   );
 }
@@ -252,7 +287,7 @@ export function WordPanel({
       ) : (
         <>
           <WordView story={story} token={token} sentenceEnglish={sentenceEnglish} onSelectChar={setCharIndex} />
-          {chars.length === 1 && chars[0] && isHan(chars[0].char) && story.characters.some((c) => c.character === chars[0]!.char) && (
+          {chars.length === 1 && chars[0] && isHan(chars[0].char) && (
             <div className="mt-6 border-t border-stone-200 pt-4 dark:border-stone-800">
               <h3 className="mb-2 font-medium">
                 Character <span lang="zh-CN" className="hanzi">{chars[0].char}</span>

@@ -44,7 +44,33 @@ describe('story reading', () => {
 
     await user.click(screen.getByRole('button', { name: /Back to the word/ }));
     await user.click(screen.getByRole('button', { name: 'Character 张, zhāng' }));
-    expect(screen.getByRole('dialog')).toHaveTextContent('This story has no detailed entry for 张. Here it is read zhāng.');
+    expect(await screen.findByText(/From the CC-CEDICT dictionary/)).toBeInTheDocument();
+    expect(screen.getByRole('dialog')).toHaveTextContent('sheet of paper');
+  });
+
+  it('explains each character of a name from the dictionary', async () => {
+    const user = await openStory();
+    await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '小林, Xiǎo Lín' })[0]!);
+    await user.click(screen.getByRole('button', { name: 'Character 小, Xiǎo' }));
+    expect(await screen.findByText(/small; tiny/)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: /Back to the word/ }));
+    await user.click(screen.getByRole('button', { name: 'Character 林, Lín' }));
+    expect(await screen.findByText(/woods; forest/)).toBeInTheDocument();
+    expect(screen.getByRole('dialog')).toHaveTextContent('surname Lin');
+  });
+
+  it('says so plainly when the dictionary has no entry', async () => {
+    vi.stubGlobal(
+      'fetch',
+      contentFetch({ 'characters.json': () => new Response(JSON.stringify({ schemaVersion: 1, source: 's', license: 'l', characters: {} })) }),
+    );
+    window.location.hash = '#/story/sample-first-sichuan-meal';
+    render(<App />);
+    await screen.findByRole('heading', { level: 1, name: '有一点辣' });
+    const user = userEvent.setup();
+    await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '紧张, jǐn zhāng' })[0]!);
+    await user.click(screen.getByRole('button', { name: 'Character 张, zhāng' }));
+    expect(await screen.findByText('No dictionary entry is available for 张. Here it is read zhāng.')).toBeInTheDocument();
   });
 
   it('warns when a word\'s reading conflicts with the HSK list', async () => {

@@ -16,6 +16,7 @@ import { anthropicModel, DEFAULT_MODEL, type StoryModel } from './lib/anthropic'
 import { assembleStory } from './lib/assemble';
 import { loadConfig, todayIn } from './lib/config';
 import { buildManifest, CONTENT_DIR, loadStories, readJson, STORIES_DIR, writeJson } from './lib/content';
+import { writeCharacterDictionary } from './lib/character-dictionary';
 import { planStory } from './lib/plan';
 import { SYSTEM_PROMPT, userPrompt } from './lib/prompt';
 
@@ -91,6 +92,8 @@ export async function generate(options: GenerateOptions): Promise<GenerateOutcom
     await writeJson(file, story);
     const all = [...loaded.flatMap((l) => (l.story && !sameDate.includes(l.story) ? [l.story] : [])), story];
     await writeJson(path.join(contentDir, 'manifest.json'), buildManifest(all));
+    // Make sure every character of the new story can be looked up in the app.
+    await writeCharacterDictionary(all, path.join(contentDir, 'characters.json'));
     console.log(`Published ${story.id}: ${story.title} (${story.titleEnglish})`);
     return { status: 'written', file, id: story.id };
   }
