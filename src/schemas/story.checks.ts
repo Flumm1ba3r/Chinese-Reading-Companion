@@ -9,7 +9,7 @@ export interface ContentIssue {
 const HAN = /\p{Script=Han}/u;
 const HAN_GLOBAL = /\p{Script=Han}/gu;
 
-export const STORY_LENGTH = { min: 150, max: 250, hardMin: 120, hardMax: 300 } as const;
+export const STORY_LENGTH = { min: 180, max: 250, hardMin: 150, hardMax: 300 } as const;
 
 export function countHan(text: string): number {
   return text.match(HAN_GLOBAL)?.length ?? 0;

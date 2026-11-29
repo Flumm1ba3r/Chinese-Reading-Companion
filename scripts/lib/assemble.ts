@@ -5,6 +5,7 @@ import { lookupHsk } from './hsk';
 import { pinyinWarnings } from './content';
 import type { StoryPlan } from './plan';
 import { PROMPT_VERSION } from './prompt';
+import { normaliseYiTones, restoreYi } from './yi-tone';
 
 export interface AssembleResult {
   story?: Story;
@@ -40,7 +41,9 @@ export function assembleStory(
   if (last) last.paragraphEnd = true;
 
   const conflicting = new Set<string>();
-  const vocabulary = generated.vocabulary.map((v) => {
+  const vocabulary = generated.vocabulary.map((generatedEntry) => {
+    // Restore the dictionary tone of 一 before comparing with the HSK list, so 一边 "yì biān" is not a conflict.
+    const v = { ...generatedEntry, pinyin: restoreYi(generatedEntry.word, generatedEntry.pinyin) };
     const hsk = lookupHsk(v.word);
     // A reading that disagrees with the word list is published as uncertain, with the list's reading shown.
     const conflict = !!hsk && hsk.pinyin.length > 0 && !hsk.pinyin.some((p) => normalisePinyin(p) === normalisePinyin(v.pinyin));
@@ -93,6 +96,8 @@ export function assembleStory(
     return { errors: parsed.error.issues.map((i) => `${i.path.join('.') || 'story'}: ${i.message}`), warnings };
   }
   const story = parsed.data;
+  const yi = normaliseYiTones(story);
+  if (yi > 0) warnings.push(`restored the dictionary tone of 一 in ${yi} place(s) and added notes on the spoken tone`);
   const issues = checkStoryContent(story);
   const errors = issues.filter((i) => i.severity === 'error').map((i) => i.message);
   warnings.push(...issues.filter((i) => i.severity === 'warning').map((i) => i.message));

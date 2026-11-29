@@ -1,6 +1,7 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pinyin as toPinyin } from 'pinyin-pro';
+import { isDictionaryReading } from './cedict';
 import {
   ManifestSchema,
   PathsFileSchema,
@@ -70,6 +71,9 @@ export function pinyinWarnings(story: Story): string[] {
       // Same syllables but a different tone is usually a neutral-tone or sandhi difference.
       const kind = toneless(token.pinyin) === toneless(expected) ? 'tone' : 'reading';
       if (kind === 'tone' && token.pinyinNote) continue; // already explained to the learner
+      // pinyin-pro gives most neutral tones a full tone (晚上 wǎn shàng). A reading CC-CEDICT lists for the
+      // word, neutral tones included (wan3 shang5), is not worth a warning; anything else still is.
+      if (isDictionaryReading(token.text, token.pinyin)) continue;
       warnings.push(`${kind} differs for "${token.text}": story "${token.pinyin}", pinyin-pro "${expected}"`);
     }
   }

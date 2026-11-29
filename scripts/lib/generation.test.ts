@@ -113,7 +113,7 @@ describe('assembling a generated story', () => {
     expect(story?.id).toBe('2026-12-02-food');
     const zuihou = story?.vocabulary.find((v) => v.word === '最后');
     expect(zuihou).toMatchObject({ hskLevel: lookupHsk('最后')!.level, hskSource: 'list', introduction: 'new' });
-    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '1' });
+    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '2' });
     expect(story?.isFixture).toBeUndefined();
   });
 
@@ -146,6 +146,15 @@ describe('assembling a generated story', () => {
     expect(story?.vocabulary.find((v) => v.word === '菜单')).toMatchObject({ pinyinUncertain: true, listPinyin: ['cài dān'] });
     expect(story?.sentences.flatMap((s) => s.tokens).filter((t) => t.text === '菜单').every((t) => t.pinyinUncertain)).toBe(true);
     expect(assembleStory(asGenerated(), plan, meta).story?.vocabulary.some((v) => v.pinyinUncertain)).toBe(false);
+  });
+
+  it('restores 一 in vocabulary before comparing it with the HSK list', () => {
+    const g = asGenerated();
+    g.vocabulary.find((v) => v.word === '一边')!.pinyin = 'yì biān';
+    const { story, warnings } = assembleStory(g, plan, meta);
+    expect(story?.vocabulary.find((v) => v.word === '一边')).toMatchObject({ pinyin: 'yī biān' });
+    expect(story?.vocabulary.find((v) => v.word === '一边')?.pinyinUncertain).toBeUndefined();
+    expect(warnings.some((w) => w.includes('"一边"'))).toBe(false);
   });
 
   it('marks readings that disagree with pinyin-pro as uncertain', () => {
