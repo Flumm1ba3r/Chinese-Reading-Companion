@@ -5,6 +5,7 @@ import { lookupHsk } from './hsk';
 import { pinyinWarnings } from './content';
 import type { StoryPlan } from './plan';
 import { PROMPT_VERSION } from './prompt';
+import { normaliseYiTones } from './yi-tone';
 
 export interface AssembleResult {
   story?: Story;
@@ -93,6 +94,8 @@ export function assembleStory(
     return { errors: parsed.error.issues.map((i) => `${i.path.join('.') || 'story'}: ${i.message}`), warnings };
   }
   const story = parsed.data;
+  const yi = normaliseYiTones(story);
+  if (yi > 0) warnings.push(`restored the dictionary tone of 一 in ${yi} place(s) and added notes on the spoken tone`);
   const issues = checkStoryContent(story);
   const errors = issues.filter((i) => i.severity === 'error').map((i) => i.message);
   warnings.push(...issues.filter((i) => i.severity === 'warning').map((i) => i.message));

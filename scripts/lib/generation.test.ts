@@ -113,7 +113,7 @@ describe('assembling a generated story', () => {
     expect(story?.id).toBe('2026-12-02-food');
     const zuihou = story?.vocabulary.find((v) => v.word === '最后');
     expect(zuihou).toMatchObject({ hskLevel: lookupHsk('最后')!.level, hskSource: 'list', introduction: 'new' });
-    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '1' });
+    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '2' });
     expect(story?.isFixture).toBeUndefined();
   });
 

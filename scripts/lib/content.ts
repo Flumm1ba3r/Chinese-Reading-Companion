@@ -1,6 +1,7 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pinyin as toPinyin } from 'pinyin-pro';
+import { toneOf } from '../../src/domain/pinyin';
 import {
   ManifestSchema,
   PathsFileSchema,
@@ -54,6 +55,17 @@ export function buildManifest(stories: Story[]): Manifest {
  * Compares token pinyin with pinyin-pro's reading. Disagreements are reported as warnings, not errors:
  * neither the model nor the library is always right, so a person should look at them.
  */
+/**
+ * True when the story's pinyin differs from the reference only where the story uses a neutral tone
+ * (晚上 wǎn shang vs wǎn shàng). pinyin-pro does not know most neutral tones, so these are not worth a warning.
+ */
+export function onlyNeutralDifferences(story: string, reference: string): boolean {
+  const a = story.toLowerCase().trim().split(/\s+/);
+  const b = reference.toLowerCase().trim().split(/\s+/);
+  if (a.length !== b.length) return false;
+  return a.every((syllable, i) => syllable === b[i] || toneOf(syllable) === 5);
+}
+
 export function pinyinWarnings(story: Story): string[] {
   const warnings: string[] = [];
   const normalise = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
@@ -70,6 +82,7 @@ export function pinyinWarnings(story: Story): string[] {
       // Same syllables but a different tone is usually a neutral-tone or sandhi difference.
       const kind = toneless(token.pinyin) === toneless(expected) ? 'tone' : 'reading';
       if (kind === 'tone' && token.pinyinNote) continue; // already explained to the learner
+      if (kind === 'tone' && onlyNeutralDifferences(token.pinyin, expected)) continue; // e.g. 晚上 wǎn shang
       warnings.push(`${kind} differs for "${token.text}": story "${token.pinyin}", pinyin-pro "${expected}"`);
     }
   }
