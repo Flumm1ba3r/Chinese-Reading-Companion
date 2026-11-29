@@ -90,8 +90,20 @@ Stories are made on demand, so none is lost on days you don't read: every story 
 ### Setup
 
 1. **API key:** Settings → Secrets and variables → Actions → *New repository secret* named `ANTHROPIC_API_KEY`. It is passed only to the generation step and never reaches the website, the repository or the logs.
-2. **Optional model:** a repository *variable* (not secret) `CLAUDE_MODEL`, e.g. `claude-sonnet-5-5` for lower cost.
+2. **Optional model:** a repository *variable* (not secret) `CLAUDE_MODEL` (Settings → Secrets and variables → Actions → *Variables*). See *Choosing a model* below.
 3. **Test it:** Actions → *Generate new story* → *Run workflow* with **dry run** ticked. The generated story and any warnings appear in the run summary; nothing is published.
+
+### Choosing a model
+
+| `CLAUDE_MODEL` | Rough cost per story* | Notes |
+| --- | --- | --- |
+| `claude-opus-5-5` (default) | ~$0.40–0.70 | Most capable; best for natural writing and accurate explanations. |
+| `claude-sonnet-5-5` | ~$0.20–0.35 | Good middle ground. |
+| `claude-haiku-5-5` | ~$0.01–0.02 | Very cheap; check a few stories yourself (dry run) before relying on it. No automatic retry on another model if it declines a request. |
+
+\* Estimated from a story of ~4,000 input and ~20,000–30,000 output tokens (the story, pinyin, glosses and explanations, plus the model's reasoning) at list prices for prompts under 100K tokens; a run that needs retries costs up to three times as much. Exact usage is printed in each run's log ("input=… output=… tokens").
+
+The automatic checks apply to every model, but they check **structure, not meaning**: segmentation, pinyin syllable counts, HSK levels (taken from the word list), pinyin cross-checks, story length and the quiz format. Structural mistakes cause a retry instead of a broken story. Mistakes in meaning are **not** caught and can be published: unnatural Chinese, a wrong translation or gloss, a misleading grammar explanation, or a quiz whose marked answer is wrong. Every model can make these; cheaper models make them more often. Read new stories with that in mind, and compare models with a few dry runs before settling on one.
 
 ### Changing what is generated
 
