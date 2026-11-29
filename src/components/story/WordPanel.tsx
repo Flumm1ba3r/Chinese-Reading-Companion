@@ -116,7 +116,19 @@ function CharacterView({ story, token, char, syllable }: { story: Story; token: 
 function DictionaryEntry({ char, syllable }: { char: string; syllable?: string }) {
   const dictionary = useCharacterDictionary();
   if (dictionary.status === 'loading') return <p className="mt-5 text-sm text-stone-600 dark:text-stone-400">Looking up {char}…</p>;
-  const readings = dictionary.status === 'ready' ? dictionary.data.characters[char] : undefined;
+  if (dictionary.status === 'error') {
+    return (
+      <div role="alert" className="mt-5 text-sm">
+        <p>The character dictionary could not be loaded{syllable ? `; here ${char} is read ${syllable}` : ''}.</p>
+        {dictionary.error.kind === 'network' && (
+          <button type="button" onClick={dictionary.retry} className="mt-2 rounded-lg border border-stone-300 px-3 py-1.5 font-medium hover:bg-stone-100 dark:border-stone-700 dark:hover:bg-stone-800">
+            Try again
+          </button>
+        )}
+      </div>
+    );
+  }
+  const readings = dictionary.data.characters[char];
   if (!readings) {
     return (
       <p className="mt-5 text-sm text-stone-600 dark:text-stone-400">

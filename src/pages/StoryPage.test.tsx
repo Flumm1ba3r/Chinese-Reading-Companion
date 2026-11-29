@@ -73,6 +73,19 @@ describe('story reading', () => {
     expect(await screen.findByText('No dictionary entry is available for 张. Here it is read zhāng.')).toBeInTheDocument();
   });
 
+  it('tells a failed dictionary download apart from a missing entry', async () => {
+    vi.stubGlobal('fetch', contentFetch({ 'characters.json': () => Promise.reject(new TypeError('offline')) }));
+    window.location.hash = '#/story/sample-first-sichuan-meal';
+    render(<App />);
+    await screen.findByRole('heading', { level: 1, name: '有一点辣' });
+    const user = userEvent.setup();
+    await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '紧张, jǐn zhāng' })[0]!);
+    await user.click(screen.getByRole('button', { name: 'Character 张, zhāng' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('The character dictionary could not be loaded; here 张 is read zhāng.');
+    expect(screen.getByRole('button', { name: 'Try again' })).toBeInTheDocument();
+    expect(screen.queryByText(/No dictionary entry/)).not.toBeInTheDocument();
+  });
+
   it('warns when a word\'s reading conflicts with the HSK list', async () => {
     const story = JSON.parse(JSON.stringify(sampleStory()));
     Object.assign(story.vocabulary.find((v: { word: string }) => v.word === '紧张'), { pinyinUncertain: true, listPinyin: ['jǐn zhāng'], pinyin: 'jǐn zhàng' });
