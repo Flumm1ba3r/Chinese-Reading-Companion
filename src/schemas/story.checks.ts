@@ -9,7 +9,7 @@ export interface ContentIssue {
 const HAN = /\p{Script=Han}/u;
 const HAN_GLOBAL = /\p{Script=Han}/gu;
 
-export const STORY_LENGTH = { min: 180, max: 250, hardMin: 150, hardMax: 300 } as const;
+export const STORY_LENGTH = { min: 200, max: 260, hardMin: 170, hardMax: 320 } as const;
 
 export function countHan(text: string): number {
   return text.match(HAN_GLOBAL)?.length ?? 0;
@@ -99,6 +99,10 @@ export function checkStoryContent(story: Story): ContentIssue[] {
       warn(`grammar "${g.pattern}" story example is not quoted exactly from the story`);
     }
   }
+
+  const opening = (text.match(/“/g) ?? []).length;
+  const closing = (text.match(/”/g) ?? []).length;
+  if (opening !== closing) error(`quotation marks are unbalanced (${opening} “ and ${closing} ”)`);
 
   story.questions.forEach((q, i) => {
     if (new Set(q.options).size !== q.options.length) error(`question ${i + 1} has duplicate options`);

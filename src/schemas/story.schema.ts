@@ -148,6 +148,8 @@ export const StorySchema = z.object({
     source: z.enum(['generated', 'fixture']),
     model: z.string().min(1).optional(),
     promptVersion: z.string().min(1).optional(),
+    /** The starting situation the story was asked to use (to avoid repeating it soon). */
+    scenario: z.string().min(1).optional(),
     generatedAt: z.iso.datetime(),
     /** Non-fatal issues found by validation (e.g. an unverified reading). */
     warnings: z.array(z.string()).optional(),

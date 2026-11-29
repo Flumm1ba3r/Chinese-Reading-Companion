@@ -74,6 +74,14 @@ describe('checkStoryContent', () => {
     expect(checkStoryContent(story).some((i) => i.severity === 'error' && i.message.includes('Chinese characters'))).toBe(true);
   });
 
+  it('flags unbalanced quotation marks', () => {
+    const story = sampleStory();
+    const s4 = story.sentences[3]!;
+    s4.tokens = s4.tokens.filter((t) => t.text !== '”');
+    s4.chinese = s4.tokens.map((t) => t.text).join('');
+    expect(checkStoryContent(story).map((i) => i.message)).toContain('quotation marks are unbalanced (6 “ and 5 ”)');
+  });
+
   it('flags inconsistent HSK markers', () => {
     const story = sampleStory();
     story.vocabulary[0]!.hskSource = 'none';

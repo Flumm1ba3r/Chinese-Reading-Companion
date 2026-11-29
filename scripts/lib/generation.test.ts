@@ -6,10 +6,11 @@ import { sampleStory } from '../../src/test/fixtures';
 import type { Story } from '../../src/schemas/story.schema';
 import { generate, uniqueId } from '../generate-story';
 import type { ModelResult, StoryModel } from './anthropic';
-import { assembleStory } from './assemble';
+import { assembleStory, respaceVocabularyPinyin } from './assemble';
 import type { GeneratedStory } from './generation-schema';
 import { lookupHsk } from './hsk';
 import { chooseTopic, planStory } from './plan';
+import { chooseScenario, SCENARIOS } from './scenarios';
 import { levelGuidance, userPrompt } from './prompt';
 
 /** The sample story in the shape the model returns. */
@@ -70,16 +71,38 @@ describe('planning', () => {
     expect(uniqueId('2026-12-02-food', new Set(['2026-12-02-food', '2026-12-02-food-2']))).toBe('2026-12-02-food-3');
   });
 
-  it('avoids recently used topics and is stable for a date', () => {
-    const topic = chooseTopic('2026-12-01', ['food', 'travel', 'shopping', 'hobbies'], []);
-    expect(['food', 'travel', 'shopping', 'hobbies']).not.toContain(topic);
-    expect(chooseTopic('2026-12-01', ['food', 'travel', 'shopping', 'hobbies'], [])).toBe(topic);
+  it('avoids recently used topics, whatever the random draw', () => {
+    for (const r of [0, 0.3, 0.6, 0.99]) {
+      expect(['food', 'travel', 'shopping', 'hobbies']).not.toContain(chooseTopic(['food', 'travel', 'shopping', 'hobbies'], [], () => r));
+    }
+  });
+
+  it('does not depend on the date, so same-day stories can get different topics', () => {
+    const picks = new Set([0, 0.2, 0.4, 0.6, 0.8].map((r) => planStory({ date: '2026-12-02', config, existing: [], paths, random: () => r }).topic));
+    expect(picks.size).toBeGreaterThan(1);
   });
 
   it('respects preferred topics and still rotates within them', () => {
-    expect(['food', 'travel']).toContain(chooseTopic('2026-12-01', [], ['food', 'travel']));
-    expect(chooseTopic('2026-12-01', ['food'], ['food', 'travel'])).toBe('travel');
-    expect(chooseTopic('2026-12-01', ['food'], ['food'])).toBe('food');
+    expect(['food', 'travel']).toContain(chooseTopic([], ['food', 'travel']));
+    expect(chooseTopic(['food'], ['food', 'travel'])).toBe('travel');
+    expect(chooseTopic(['food'], ['food'])).toBe('food');
+  });
+
+  it('picks a situation for the topic and avoids recently used ones', () => {
+    expect(SCENARIOS['problem-solving']).toContain(chooseScenario('problem-solving', []));
+    const used = SCENARIOS.food.slice(1);
+    expect(chooseScenario('food', used, () => 0.5)).toBe(SCENARIOS.food[0]);
+    const recent = published('2026-12-01', 'food', { generationMetadata: { ...sampleStory().generationMetadata, scenario: SCENARIOS.food[0] } });
+    for (const r of [0, 0.5, 0.99]) {
+      expect(planStory({ date: '2026-12-02', config, existing: [recent], paths, topicOverride: 'food', random: () => r }).scenario).not.toBe(SCENARIOS.food[0]);
+    }
+  });
+
+  it('gives the model the situation and summaries of recent stories', () => {
+    const plan = planStory({ date: '2026-12-02', config, existing: [published('2026-12-01', 'food')], paths, topicOverride: 'travel', random: () => 0 });
+    const prompt = userPrompt(plan);
+    expect(prompt).toContain(`Situation to start from: ${SCENARIOS.travel[0]}`);
+    expect(prompt).toContain('Xiao Lin has been working in Beijing');
   });
 
   it('continues a learning path and lists earlier target words', () => {
@@ -113,7 +136,7 @@ describe('assembling a generated story', () => {
     expect(story?.id).toBe('2026-12-02-food');
     const zuihou = story?.vocabulary.find((v) => v.word === '最后');
     expect(zuihou).toMatchObject({ hskLevel: lookupHsk('最后')!.level, hskSource: 'list', introduction: 'new' });
-    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '2' });
+    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '3', scenario: plan.scenario });
     expect(story?.isFixture).toBeUndefined();
   });
 
@@ -146,6 +169,17 @@ describe('assembling a generated story', () => {
     expect(story?.vocabulary.find((v) => v.word === '菜单')).toMatchObject({ pinyinUncertain: true, listPinyin: ['cài dān'] });
     expect(story?.sentences.flatMap((s) => s.tokens).filter((t) => t.text === '菜单').every((t) => t.pinyinUncertain)).toBe(true);
     expect(assembleStory(asGenerated(), plan, meta).story?.vocabulary.some((v) => v.pinyinUncertain)).toBe(false);
+  });
+
+  it('repairs vocabulary pinyin written without syllable spaces instead of rejecting the story', () => {
+    const g = asGenerated();
+    g.vocabulary.find((v) => v.word === '紧张')!.pinyin = 'jǐnzhāng';
+    g.vocabulary.find((v) => v.word === '最后')!.pinyin = 'zuìhòu';
+    const { story, errors } = assembleStory(g, plan, meta);
+    expect(errors).toEqual([]);
+    expect(story?.vocabulary.find((v) => v.word === '紧张')?.pinyin).toBe('jǐn zhāng');
+    expect(story?.vocabulary.find((v) => v.word === '最后')?.pinyin).toBe('zuì hòu');
+    expect(respaceVocabularyPinyin('紧张', 'jǐnzhàng', g)).toBe('jǐnzhàng'); // different letters: left for the checks
   });
 
   it('restores 一 in vocabulary before comparing it with the HSK list', () => {

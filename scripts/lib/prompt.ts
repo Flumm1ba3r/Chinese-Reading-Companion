@@ -1,6 +1,6 @@
 import type { StoryPlan } from './plan';
 
-export const PROMPT_VERSION = '2';
+export const PROMPT_VERSION = '3';
 
 /** Plain-language difficulty guidance for a level on the 1.0–6.0 scale. */
 export function levelGuidance(level: number): string {
@@ -27,8 +27,10 @@ export const SYSTEM_PROMPT = `You write short graded reading stories for an adul
 
 Story
 - Simplified Chinese, natural contemporary Mandarin as people actually speak and write it. No sentences written only to show off vocabulary.
-- 200–250 Chinese characters in total (never fewer than 180), split into 3–4 short paragraphs.
-- A coherent everyday situation with a small plot or problem and an ending. Vary characters, places and situations; do not reuse the plots of the recent stories you are given.
+- 220–260 Chinese characters in total (never fewer than 200), split into 3–4 short paragraphs. Count before answering.
+- A coherent everyday situation with a small plot or problem and an ending. Start from the situation you are given. Vary characters, names, places and plots; do not reuse the plots, problems or settings of the recent stories you are given.
+- The ending, and any lesson a character draws, must follow logically from what happened in the story.
+- Speech: keep everything a character says inside one pair of quotation marks “…”, even when it runs over several sentences; never leave part of a quotation outside the marks.
 - Write numbers, times and prices in Chinese characters, not digits. Do not use Latin letters. Avoid erhua (儿) word endings.
 - estimatedReadingMinutes is the time for the whole session (reading, looking up words, grammar and quiz), usually 10–15.
 
@@ -38,11 +40,11 @@ Segmentation (tokens)
 
 Pinyin
 - Token pinyin: tone marks, one syllable per Chinese character, syllables separated by single spaces (菜单 → "cài dān"). Empty string for punctuation.
-- Always write the dictionary tone. Never write spoken tone changes into the pinyin: 一 is always yī (一个 "yī gè", 一直 "yī zhí", 一边 "yī biān"), 不 is always bù, and third tones stay third tones. Where the spoken tone differs (一 and 不 changes, A不A questions, verb-一-verb), explain it in pinyinNote, e.g. "不 is read bú here because the next syllable is fourth tone."
+- Always write the dictionary tone. Never write spoken tone changes into the pinyin: 一 is always yī (一个 "yī gè", 一直 "yī zhí", 一边 "yī biān"), 不 is always bù, and third tones stay third tones. Use pinyinNote only where the spoken tone differs from the written pinyin (一 and 不 changes, A不A questions, verb-一-verb) or a reading is unusual; do not add notes for ordinary neutral tones such as 喜欢 xǐ huan or 东西 dōng xi. Explain it in pinyinNote, e.g. "不 is read bú here because the next syllable is fourth tone."
 - Neutral-tone syllables have no tone mark (了 le, 的 de, 吗 ma, 们 men, 子 in 样子 zi). Capitalise the first letter of every personal name and place name (小林 "Xiǎo Lín", 北京 "Běi jīng"), in token pinyin and everywhere else. For characters with several readings, use the reading that fits this sentence.
 
 Vocabulary (target words)
-- Choose target words that appear verbatim in the story and suit the level. Mark every token that is (or contains) a target word with vocab = that word.
+- Choose target words that appear verbatim in the story and are at or slightly above the learner's level (for HSK 3: mostly HSK 3–4 words, never HSK 1–2 words such as 因为 or 喜欢). Mark every token that is (or contains) a target word with vocab = that word.
 - Give dictionary pinyin, a concise English meaning, part of speech, the meaning in this story, a new short example sentence (not from the story) with pinyin and English, and for words of two or more characters what each character contributes.
 - In characterBreakdown give each character's ordinary dictionary meaning (泡 "bubble", not "bulb"). If a character's role in the word is not obvious, write its basic meaning and add "(meaning not obvious in this word)" instead of inventing an explanation.
 - Some target words may be words from earlier stories that are worth reviewing.
@@ -64,6 +66,7 @@ export function userPrompt(plan: StoryPlan, problems: string[] = []): string {
   const parts = [
     `Write the story for ${plan.date}.`,
     `Topic: ${plan.topicLabel}.`,
+    `Situation to start from: ${plan.scenario}. Build your own characters and plot around it.`,
     `Learner level: about HSK ${plan.targetLevel.toFixed(1)}. ${levelGuidance(plan.targetLevel)}`,
   ];
   if (plan.path) {
@@ -75,7 +78,9 @@ export function userPrompt(plan: StoryPlan, problems: string[] = []): string {
     }
   }
   if (plan.recent.length > 0) {
-    parts.push(`Recent stories (avoid similar plots and titles):\n${plan.recent.map((r) => `- ${r.date} ${r.title} (${r.titleEnglish}), ${r.topic}`).join('\n')}`);
+    parts.push(
+      `Recent stories (do not repeat their plots, problems, settings or titles):\n${plan.recent.map((r) => `- ${r.title} (${r.titleEnglish}), ${r.topic}: ${r.summary}`).join('\n')}`,
+    );
   }
   if (plan.knownVocabulary.length > 0) {
     parts.push(`Target words of earlier stories (the learner has seen these; reuse a few naturally if it fits):\n${plan.knownVocabulary.join('、')}`);
