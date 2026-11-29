@@ -74,6 +74,15 @@ export function latestStory(manifest: Manifest): ManifestEntry | undefined {
   return manifest.stories.find((s) => !s.isFixture) ?? manifest.stories[0];
 }
 
+/**
+ * The story to suggest next: the newest generated story not yet completed; if all are read, the newest
+ * story. Older unread stories are listed separately so none is missed.
+ */
+export function nextStory(manifest: Manifest, completed: ReadonlySet<string>): { story?: ManifestEntry; unread: boolean } {
+  const unread = manifest.stories.find((s) => !s.isFixture && !completed.has(s.id));
+  return unread ? { story: unread, unread: true } : { story: latestStory(manifest), unread: false };
+}
+
 export function storiesInPath(manifest: Manifest, pathId: string): ManifestEntry[] {
   return manifest.stories
     .filter((s) => s.pathId === pathId)

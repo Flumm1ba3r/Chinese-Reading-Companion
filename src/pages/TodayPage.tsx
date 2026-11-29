@@ -1,4 +1,5 @@
-import { latestStory } from '../content/api';
+import { nextStory } from '../content/api';
+import { NewStoryButton } from '../components/NewStoryButton';
 import { useManifest } from '../content/hooks';
 import { EmptyState, ErrorMessage, Loading, PageTitle } from '../components/Status';
 import { StoryCard } from '../components/StoryCard';
@@ -45,51 +46,74 @@ function greeting(): string {
 
 export function TodayPage() {
   const manifest = useManifest();
+  const learning = useLearningData();
   return (
     <>
       <PageTitle subtitle="One short story, a few new words, about 10–15 minutes.">
         <span className="hanzi">{greeting()}</span>
       </PageTitle>
-      {manifest.status === 'loading' && <Loading label="Loading today's story…" />}
+      {(manifest.status === 'loading' || learning.status === 'loading') && <Loading label="Loading stories…" />}
       {manifest.status === 'error' && <ErrorMessage error={manifest.error} onRetry={manifest.retry} />}
       {manifest.status === 'ready' &&
+        learning.status === 'ready' &&
         (() => {
-          const latest = latestStory(manifest.data);
-          if (!latest) {
+          const completed = new Set(learning.data.progress.filter((p) => p.completedAt).map((p) => p.storyId));
+          const { story: featured, unread } = nextStory(manifest.data, completed);
+          if (!featured) {
             return (
-              <EmptyState title="No stories published yet">
-                The first daily story appears here once the generation workflow has run.
-              </EmptyState>
+              <div className="space-y-6">
+                <EmptyState title="No stories published yet">Generate your first story below.</EmptyState>
+                <NewStoryButton manifest={manifest.data} />
+              </div>
             );
           }
-          const others = manifest.data.stories.filter((s) => s.id !== latest.id).slice(0, 3);
+          const waiting = manifest.data.stories.filter((s) => s.id !== featured.id && !s.isFixture && !completed.has(s.id));
+          const recent = manifest.data.stories.filter((s) => s.id !== featured.id && !waiting.includes(s)).slice(0, 3);
           return (
             <div className="space-y-8">
               <section aria-labelledby="today-heading">
                 <h2 id="today-heading" className="sr-only">
-                  Today's story
+                  Next story
                 </h2>
-                <StoryCard story={latest} label={latest.isFixture ? 'Sample story' : "Today's story"} />
+                <StoryCard story={featured} label={featured.isFixture ? 'Sample story' : unread ? 'Next story to read' : 'Newest story'} />
                 <a
-                  href={href(`story/${latest.id}`)}
+                  href={href(`story/${featured.id}`)}
                   className="mt-3 inline-flex items-center justify-center rounded-lg bg-accent-600 px-4 py-2.5 font-medium text-white hover:bg-accent-700"
                 >
-                  Start reading
+                  {completed.has(featured.id) ? 'Read again' : 'Start reading'}
                 </a>
-                {latest.isFixture && (
+                {featured.isFixture && (
                   <p className="mt-3 text-sm text-stone-600 dark:text-stone-400">
-                    This is a hand-written sample. Daily stories will replace it once generation is switched on.
+                    This is a hand-written sample. Generated stories will appear here once you create one.
                   </p>
                 )}
               </section>
               <LearningSummary />
-              {others.length > 0 && (
+              {waiting.length > 0 && (
+                <section aria-labelledby="unread-heading">
+                  <h2 id="unread-heading" className="mb-3 font-medium">
+                    Not read yet ({waiting.length})
+                  </h2>
+                  <div className="grid gap-3">
+                    {waiting.slice(0, 5).map((s) => (
+                      <StoryCard key={s.id} story={s} />
+                    ))}
+                  </div>
+                  {waiting.length > 5 && (
+                    <a href={href('explore')} className="mt-3 inline-block text-sm underline">
+                      See all stories
+                    </a>
+                  )}
+                </section>
+              )}
+              <NewStoryButton manifest={manifest.data} />
+              {recent.length > 0 && (
                 <section aria-labelledby="recent-heading">
                   <h2 id="recent-heading" className="mb-3 font-medium">
                     Recent stories
                   </h2>
                   <div className="grid gap-3">
-                    {others.map((s) => (
+                    {recent.map((s) => (
                       <StoryCard key={s.id} story={s} />
                     ))}
                   </div>

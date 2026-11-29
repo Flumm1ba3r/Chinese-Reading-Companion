@@ -6,9 +6,7 @@ import { LocalDataNote } from '../components/LocalDataNote';
 import { formatDate } from '../components/StoryCard';
 import { href } from '../lib/router';
 import generationConfig from '../../config/generation.json';
-
-/** Public repository, used to link to the generator settings. Override with VITE_REPOSITORY_URL for a fork. */
-export const REPOSITORY_URL = import.meta.env.VITE_REPOSITORY_URL ?? 'https://github.com/Flumm1ba3r/Chinese-Reading-Companion';
+import { REPOSITORY_URL } from '../lib/repository';
 const CONFIG_EDIT_URL = `${REPOSITORY_URL}/edit/main/config/generation.json`;
 
 function Stat({ label, value, detail }: { label: string; value: string; detail?: string }) {
@@ -147,7 +145,7 @@ export function LevelCard() {
       )}
       <div className="mt-4 border-t border-stone-200 pt-3 text-sm text-stone-600 dark:border-stone-800 dark:text-stone-400">
         <p>
-          New daily stories are written for <strong className="text-stone-900 dark:text-stone-100">{formatLevel(generationConfig.targetLevel)}</strong>.
+          New stories are written for <strong className="text-stone-900 dark:text-stone-100">{formatLevel(generationConfig.targetLevel)}</strong>.
           {Math.abs(generationConfig.targetLevel - targetLevel) >= 0.05 && <> That differs from your target level.</>}
         </p>
         <p className="mt-1">
@@ -157,7 +155,7 @@ export function LevelCard() {
           <a href={CONFIG_EDIT_URL} target="_blank" rel="noreferrer" className="underline">
             config/generation.json on GitHub
           </a>{' '}
-          (you need to be signed in to GitHub). Stories from the next day on use the new level.
+          (you need to be signed in to GitHub). New stories use the new level.
         </p>
       </div>
     </section>

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { CharacterDictionary, LearningPath, Manifest, Story } from '../schemas/story.schema';
 import { ContentError, loadCharacterDictionary, loadManifest, loadPaths, loadStory } from './api';
 
@@ -12,12 +12,22 @@ function toContentError(e: unknown): ContentError {
 }
 
 /** Runs a loader, tracks loading/error/ready, and offers a retry. Results are shared between screens. */
-function useLoader<T>(key: string, load: () => Promise<T>): AsyncState<T> & { retry: () => void } {
+function useLoader<T>(key: string, load: () => Promise<T>): AsyncState<T> & { retry: () => void; refresh: () => Promise<void> } {
   const [state, setState] = useState<AsyncState<T>>(() => {
     const cached = cache.get(key) as T | undefined;
     return cached === undefined ? { status: 'loading' } : { status: 'ready', data: cached };
   });
   const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    const listener = (data: unknown) => setState({ status: 'ready', data: data as T });
+    const set = listeners.get(key) ?? new Set();
+    set.add(listener);
+    listeners.set(key, set);
+    return () => {
+      set.delete(listener);
+    };
+  }, [key]);
 
   useEffect(() => {
     let cancelled = false;
@@ -41,10 +51,28 @@ function useLoader<T>(key: string, load: () => Promise<T>): AsyncState<T> & { re
     cache.delete(key);
     setAttempt((a) => a + 1);
   }, [key]);
-  return { ...state, retry };
+
+  /** Fetches again in the background, keeping what is shown until new data arrives. Errors are ignored. */
+  const loadRef = useRef(load);
+  loadRef.current = load;
+  const refresh = useCallback(async () => {
+    try {
+      publish(key, await loadRef.current());
+    } catch {
+      // Keep the current data; the next refresh tries again.
+    }
+  }, [key]);
+  return { ...state, retry, refresh };
 }
 
 const cache = new Map<string, unknown>();
+/** Screens showing the same content are told when a background refresh replaces it. */
+const listeners = new Map<string, Set<(data: unknown) => void>>();
+
+function publish(key: string, data: unknown) {
+  cache.set(key, data);
+  for (const listener of listeners.get(key) ?? []) listener(data);
+}
 
 /** For tests. */
 export function clearContentCache(): void {

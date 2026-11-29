@@ -4,7 +4,7 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { sampleStory } from '../../src/test/fixtures';
 import type { Story } from '../../src/schemas/story.schema';
-import { generate } from '../generate-daily-story';
+import { generate, uniqueId } from '../generate-story';
 import type { ModelResult, StoryModel } from './anthropic';
 import { assembleStory } from './assemble';
 import type { GeneratedStory } from './generation-schema';
@@ -65,6 +65,11 @@ const fakeModel = (...results: ModelResult[]): StoryModel & { prompts: string[] 
 };
 
 describe('planning', () => {
+  it('numbers ids when a date and topic repeat', () => {
+    expect(uniqueId('2026-12-02-food', new Set())).toBe('2026-12-02-food');
+    expect(uniqueId('2026-12-02-food', new Set(['2026-12-02-food', '2026-12-02-food-2']))).toBe('2026-12-02-food-3');
+  });
+
   it('avoids recently used topics and is stable for a date', () => {
     const topic = chooseTopic('2026-12-01', ['food', 'travel', 'shopping', 'hobbies'], []);
     expect(['food', 'travel', 'shopping', 'hobbies']).not.toContain(topic);
@@ -167,18 +172,18 @@ describe('generate', () => {
     expect(dictionary.characters['林'][0].pinyin).toBe('lín');
   });
 
-  it('skips a date that already has a story unless asked to regenerate', async () => {
+  it('adds another story on the same day with a unique id, newest first', async () => {
     const dir = await tempContent();
     await generate({ date: '2026-12-02', topic: 'food', model: fakeModel(ok), contentDir: dir });
     const model = fakeModel(ok);
-    expect(await generate({ date: '2026-12-02', model, contentDir: dir })).toMatchObject({ status: 'skipped' });
-    expect(model.prompts).toHaveLength(0);
-
-    expect(await generate({ date: '2026-12-02', topic: 'travel', regenerate: true, model: fakeModel(ok), contentDir: dir })).toMatchObject({
-      status: 'written',
-      id: '2026-12-02-travel',
-    });
-    expect((await readdir(path.join(dir, 'stories'))).filter((f) => f.startsWith('2026-12-02'))).toEqual(['2026-12-02-travel.json']);
+    expect(await generate({ date: '2026-12-02', topic: 'food', model, contentDir: dir })).toMatchObject({ status: 'written', id: '2026-12-02-food-2' });
+    expect(model.prompts[0]).toContain('有一点辣'); // the first story of the day is listed as recent
+    expect((await readdir(path.join(dir, 'stories'))).filter((f) => f.startsWith('2026-12-02')).sort()).toEqual([
+      '2026-12-02-food-2.json',
+      '2026-12-02-food.json',
+    ]);
+    const manifest = JSON.parse(await readFile(path.join(dir, 'manifest.json'), 'utf8'));
+    expect(manifest.stories.slice(0, 2).map((s: { id: string }) => s.id)).toEqual(['2026-12-02-food-2', '2026-12-02-food']);
   });
 
   it('retries with the validation problems, then succeeds', async () => {
