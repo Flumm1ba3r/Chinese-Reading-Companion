@@ -103,7 +103,7 @@ Stories are made on demand, so none is lost on days you don't read: every story 
 
 \* Estimated from a story of ~4,000 input and ~20,000–30,000 output tokens (the story, pinyin, glosses and explanations, plus the model's reasoning) at list prices for prompts under 100K tokens; a run that needs retries costs up to three times as much. Exact usage is printed in each run's log ("input=… output=… tokens").
 
-The automatic checks (segmentation, pinyin syllables, HSK levels from the word list, pinyin cross-checks, story length, quiz structure) apply to every model, so a weaker model mostly costs extra retries rather than publishing broken stories. What the checks cannot judge is how natural the Chinese sounds and how good the explanations are.
+The automatic checks apply to every model, but they check **structure, not meaning**: segmentation, pinyin syllable counts, HSK levels (taken from the word list), pinyin cross-checks, story length and the quiz format. Structural mistakes cause a retry instead of a broken story. Mistakes in meaning are **not** caught and can be published: unnatural Chinese, a wrong translation or gloss, a misleading grammar explanation, or a quiz whose marked answer is wrong. Every model can make these; cheaper models make them more often. Read new stories with that in mind, and compare models with a few dry runs before settling on one.
 
 ### Changing what is generated
 
