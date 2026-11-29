@@ -25,12 +25,12 @@ const grammarError = () =>
   );
 
 function fakeClient(steps: (() => unknown)[]) {
-  const calls: { system: string; format: boolean }[] = [];
+  const calls: { system: string; format: boolean; fallbacks?: unknown; betas?: unknown }[] = [];
   const client = {
     beta: {
       messages: {
-        stream: (params: { system: string; output_config: { format?: unknown } }) => {
-          calls.push({ system: params.system, format: !!params.output_config.format });
+        stream: (params: { system: string; output_config: { format?: unknown }; fallbacks?: unknown; betas?: unknown }) => {
+          calls.push({ system: params.system, format: !!params.output_config.format, fallbacks: params.fallbacks, betas: params.betas });
           const step = steps[Math.min(calls.length - 1, steps.length - 1)]!;
           return { finalMessage: async () => step() };
         },
@@ -69,6 +69,17 @@ describe('anthropicModel', () => {
 
     await model('SYSTEM', 'USER');
     expect(calls.map((c) => c.format)).toEqual([true, false, false]);
+  });
+
+  it('asks for server-side refusal fallbacks only on models that support them', async () => {
+    const opus = fakeClient([() => ({ ...textMessage(''), parsed_output: story })]);
+    await anthropicModel('claude-opus-5-5', opus.client)('S', 'U');
+    expect(opus.calls[0]).toMatchObject({ fallbacks: 'default', betas: ['server-side-fallback-2026-07-01'] });
+
+    const haiku = fakeClient([() => ({ ...textMessage(''), parsed_output: story })]);
+    await anthropicModel('claude-haiku-5-5', haiku.client)('S', 'U');
+    expect(haiku.calls[0]!.fallbacks).toBeUndefined();
+    expect(haiku.calls[0]!.betas).toBeUndefined();
   });
 
   it('returns structured output when the schema is accepted', async () => {

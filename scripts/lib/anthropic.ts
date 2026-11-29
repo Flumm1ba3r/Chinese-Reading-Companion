@@ -11,6 +11,14 @@ export type ModelResult =
 
 export type StoryModel = (system: string, user: string) => Promise<ModelResult>;
 
+/**
+ * Server-side refusal fallbacks are not available for Haiku models (Claude Haiku 5.5 has none), so the
+ * parameter is only sent to the models that support it.
+ */
+export function supportsServerFallback(model: string): boolean {
+  return !/^claude-haiku/i.test(model);
+}
+
 /** Matches the API's answer when a structured-output schema cannot be compiled. */
 export function isSchemaRejection(error: unknown): boolean {
   return error instanceof Anthropic.BadRequestError && /grammar|schema/i.test(error.message);
@@ -53,8 +61,7 @@ export function anthropicModel(model: string, client = new Anthropic({ maxRetrie
       .stream({
         model,
         max_tokens: 64000,
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
+        ...(supportsServerFallback(model) ? { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const } : {}),
         output_config: structured ? { effort: 'high', format: betaZodOutputFormat(GeneratedStorySchema) } : { effort: 'high' },
         system: structured ? system : system + JSON_INSTRUCTIONS,
         messages: [{ role: 'user', content: user }],
