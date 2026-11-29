@@ -1,4 +1,4 @@
-import { nextStory } from '../content/api';
+import { listedStories, nextStory } from '../content/api';
 import { NewStoryButton } from '../components/NewStoryButton';
 import { useManifest } from '../content/hooks';
 import { EmptyState, ErrorMessage, Loading, PageTitle } from '../components/Status';
@@ -68,7 +68,7 @@ export function TodayPage() {
             );
           }
           const waiting = manifest.data.stories.filter((s) => s.id !== featured.id && !s.isFixture && !completed.has(s.id));
-          const recent = manifest.data.stories.filter((s) => s.id !== featured.id && !waiting.includes(s)).slice(0, 3);
+          const recent = listedStories(manifest.data).filter((s) => s.id !== featured.id && !waiting.includes(s)).slice(0, 3);
           return (
             <div className="space-y-8">
               <section aria-labelledby="today-heading">

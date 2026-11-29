@@ -69,6 +69,15 @@ export async function loadPaths(fetcher: typeof fetch = fetch): Promise<Learning
   return (await fetchJson('paths.json', PathsFileSchema, fetcher)).paths;
 }
 
+/**
+ * Stories to list in the app. The hand-written sample is only listed until the first generated story
+ * exists; its file stays published, so links to it (e.g. from saved words) keep working.
+ */
+export function listedStories(manifest: Manifest): ManifestEntry[] {
+  const generated = manifest.stories.filter((s) => !s.isFixture);
+  return generated.length > 0 ? generated : manifest.stories;
+}
+
 /** The story to feature on Today: the newest generated story, or the newest sample if none exist yet. */
 export function latestStory(manifest: Manifest): ManifestEntry | undefined {
   return manifest.stories.find((s) => !s.isFixture) ?? manifest.stories[0];
@@ -84,7 +93,7 @@ export function nextStory(manifest: Manifest, completed: ReadonlySet<string>): {
 }
 
 export function storiesInPath(manifest: Manifest, pathId: string): ManifestEntry[] {
-  return manifest.stories
+  return listedStories(manifest)
     .filter((s) => s.pathId === pathId)
     .sort((a, b) => (a.pathStep ?? Infinity) - (b.pathStep ?? Infinity) || a.date.localeCompare(b.date));
 }
