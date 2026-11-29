@@ -1,0 +1,1418 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-29-food",
+  "date": "2026-11-29",
+  "title": "辣的鸡蛋饼",
+  "titlePinyin": "là de jī dàn bǐng",
+  "titleEnglish": "The Spicy Egg Pancake",
+  "topic": "food",
+  "pathId": "at-the-restaurant",
+  "pathStep": 1,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "小林每天早上七点半在公司门口的早餐摊买早饭。",
+      "english": "Every morning at seven thirty, Xiao Lin buys breakfast from a stall at the entrance to his company.",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (name)"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měi tiān",
+          "gloss": "every day"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "七点半",
+          "pinyin": "qī diǎn bàn",
+          "gloss": "seven thirty"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company"
+        },
+        {
+          "text": "门口",
+          "pinyin": "mén kǒu",
+          "gloss": "entrance"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "早餐",
+          "pinyin": "zǎo cān",
+          "gloss": "breakfast",
+          "vocab": "早餐"
+        },
+        {
+          "text": "摊",
+          "pinyin": "tān",
+          "gloss": "stall"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "to buy"
+        },
+        {
+          "text": "早饭",
+          "pinyin": "zǎo fàn",
+          "gloss": "breakfast (meal)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "今天摊位前排了很长的队，他很着急，因为八点要开会。",
+      "english": "Today the queue in front of the stall was very long, and he was anxious because he had a meeting at eight.",
+      "tokens": [
+        {
+          "text": "今天",
+          "pinyin": "jīn tiān",
+          "gloss": "today"
+        },
+        {
+          "text": "摊位",
+          "pinyin": "tān wèi",
+          "gloss": "stall spot"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "gloss": "in front of"
+        },
+        {
+          "text": "排",
+          "pinyin": "pái",
+          "gloss": "to line up"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "长",
+          "pinyin": "cháng",
+          "gloss": "long"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "队",
+          "pinyin": "duì",
+          "gloss": "line (of people)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "八点",
+          "pinyin": "bā diǎn",
+          "gloss": "eight o'clock"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "to have to"
+        },
+        {
+          "text": "开会",
+          "pinyin": "kāi huì",
+          "gloss": "to have a meeting"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "摊子上的热气很大，王姐的动作很快。",
+      "english": "Steam rose from the stall, and Auntie Wang worked fast.",
+      "tokens": [
+        {
+          "text": "摊子",
+          "pinyin": "tān zi",
+          "gloss": "stall"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "on (the stall)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "热气",
+          "pinyin": "rè qì",
+          "gloss": "steam"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "gloss": "big, strong"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "王姐",
+          "pinyin": "Wáng Jiě",
+          "gloss": "Auntie Wang"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "动作",
+          "pinyin": "dòng zuò",
+          "gloss": "movements"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "快",
+          "pinyin": "kuài",
+          "gloss": "fast"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "轮到他的时候，王姐一边装鸡蛋饼，一边问：“要辣椒吗？”",
+      "english": "When it was his turn, Auntie Wang filled the pancake and asked at the same time, “Do you want chili?”",
+      "tokens": [
+        {
+          "text": "轮到",
+          "pinyin": "lún dào",
+          "gloss": "to be one's turn"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "时候",
+          "pinyin": "shí hou",
+          "gloss": "time, when"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "王姐",
+          "pinyin": "Wáng Jiě",
+          "gloss": "Auntie Wang"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "装",
+          "pinyin": "zhuāng",
+          "gloss": "to fill in"
+        },
+        {
+          "text": "鸡蛋饼",
+          "pinyin": "jī dàn bǐng",
+          "gloss": "egg pancake"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "to want"
+        },
+        {
+          "text": "辣椒",
+          "pinyin": "là jiāo",
+          "gloss": "chili",
+          "vocab": "辣椒"
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "gloss": "(question particle)"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小林低头看表，随口说：“随便，快点！”",
+      "english": "Xiao Lin lowered his head to check his watch and said without thinking, “Whatever, hurry up!”",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (name)"
+        },
+        {
+          "text": "低头",
+          "pinyin": "dī tóu",
+          "gloss": "to lower one's head"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to look at"
+        },
+        {
+          "text": "表",
+          "pinyin": "biǎo",
+          "gloss": "watch"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "随口",
+          "pinyin": "suí kǒu",
+          "gloss": "without thinking"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "随便",
+          "pinyin": "suí biàn",
+          "gloss": "whatever",
+          "vocab": "随便"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "快点",
+          "pinyin": "kuài diǎn",
+          "gloss": "hurry up"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "王姐笑了笑，就多放了很多辣椒酱。",
+      "english": "Auntie Wang laughed and put in a lot of chili sauce.",
+      "tokens": [
+        {
+          "text": "王姐",
+          "pinyin": "Wáng Jiě",
+          "gloss": "Auntie Wang"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to smile"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to smile"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "more"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "to put in"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "a lot of"
+        },
+        {
+          "text": "辣椒酱",
+          "pinyin": "là jiāo jiàng",
+          "gloss": "chili sauce",
+          "vocab": "辣椒"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "他咬了一口，辣得眼泪都要出来了。",
+      "english": "He took a bite, and it was so spicy that tears almost came out.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "咬",
+          "pinyin": "yǎo",
+          "gloss": "to bite"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "一口",
+          "pinyin": "yī kǒu",
+          "gloss": "one bite",
+          "pinyinNote": "一 is read yì here because the next syllable is third tone."
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy"
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "gloss": "(so... that)"
+        },
+        {
+          "text": "眼泪",
+          "pinyin": "yǎn lèi",
+          "gloss": "tears"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "even"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "almost"
+        },
+        {
+          "text": "出来",
+          "pinyin": "chū lai",
+          "gloss": "come out"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "虽然鸡蛋饼很香，但是太辣了，他只好一边喝豆浆，一边往公司跑。",
+      "english": "The pancake was delicious, but it was too spicy, so he had no choice but to drink soy milk while running to the office.",
+      "tokens": [
+        {
+          "text": "虽然",
+          "pinyin": "suī rán",
+          "gloss": "although"
+        },
+        {
+          "text": "鸡蛋饼",
+          "pinyin": "jī dàn bǐng",
+          "gloss": "egg pancake"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "香",
+          "pinyin": "xiāng",
+          "gloss": "delicious"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "只好",
+          "pinyin": "zhǐ hǎo",
+          "gloss": "have no choice but to",
+          "vocab": "只好"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "喝",
+          "pinyin": "hē",
+          "gloss": "to drink"
+        },
+        {
+          "text": "豆浆",
+          "pinyin": "dòu jiāng",
+          "gloss": "soy milk"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "往",
+          "pinyin": "wǎng",
+          "gloss": "toward"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company"
+        },
+        {
+          "text": "跑",
+          "pinyin": "pǎo",
+          "gloss": "to run"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "第二天早上，因为昨天太辣了，所以小林排队时就想好了要说什么。",
+      "english": "The next morning, because the pancake had been so spicy the day before, Xiao Lin had already decided what to say while he waited in line.",
+      "tokens": [
+        {
+          "text": "第二天",
+          "pinyin": "dì èr tiān",
+          "gloss": "the next day"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "昨天",
+          "pinyin": "zuó tiān",
+          "gloss": "yesterday"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "所以",
+          "pinyin": "suǒ yǐ",
+          "gloss": "so"
+        },
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (name)"
+        },
+        {
+          "text": "排队",
+          "pinyin": "pái duì",
+          "gloss": "to queue",
+          "vocab": "排队"
+        },
+        {
+          "text": "时",
+          "pinyin": "shí",
+          "gloss": "when"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "already"
+        },
+        {
+          "text": "想好",
+          "pinyin": "xiǎng hǎo",
+          "gloss": "to decide in advance"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "to want to"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shén me",
+          "gloss": "what"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "轮到他，他说：“我要一个鸡蛋饼，不要辣椒，谢谢。”",
+      "english": "When it was his turn, he said, “I want one egg pancake, no chili, thank you.”",
+      "tokens": [
+        {
+          "text": "轮到",
+          "pinyin": "lún dào",
+          "gloss": "to be one's turn"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "to want"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "鸡蛋饼",
+          "pinyin": "jī dàn bǐng",
+          "gloss": "egg pancake"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "不要",
+          "pinyin": "bù yào",
+          "gloss": "no",
+          "pinyinNote": "不 is read bú here because the next syllable is fourth tone."
+        },
+        {
+          "text": "辣椒",
+          "pinyin": "là jiāo",
+          "gloss": "chili",
+          "vocab": "辣椒"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "谢谢",
+          "pinyin": "xiè xie",
+          "gloss": "thank you"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "王姐笑着说：“好，给你少放一点。”",
+      "english": "Auntie Wang smiled and said, “Okay, I'll put in a little less for you.”",
+      "tokens": [
+        {
+          "text": "王姐",
+          "pinyin": "Wáng Jiě",
+          "gloss": "Auntie Wang"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to smile"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(continuous particle)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "okay"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "for"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "少",
+          "pinyin": "shǎo",
+          "gloss": "less"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "to put in"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a little",
+          "pinyinNote": "一 is read yì here because the next syllable is third tone."
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小林付了钱，八点前走进了办公室。",
+      "english": "Xiao Lin paid and reached the office before eight.",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (name)"
+        },
+        {
+          "text": "付",
+          "pinyin": "fù",
+          "gloss": "to pay"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "八点",
+          "pinyin": "bā diǎn",
+          "gloss": "eight o'clock"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "gloss": "before"
+        },
+        {
+          "text": "走进",
+          "pinyin": "zǒu jìn",
+          "gloss": "to walk into"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "办公室",
+          "pinyin": "bàn gōng shì",
+          "gloss": "office"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他心里想：以后点东西一定要说清楚。",
+      "english": "He thought to himself: from now on, when ordering food, I must say things clearly.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "心里",
+          "pinyin": "xīn li",
+          "gloss": "in his mind"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to think"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "to order"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōng xi",
+          "gloss": "food"
+        },
+        {
+          "text": "一定",
+          "pinyin": "yī dìng",
+          "gloss": "must",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "must"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "清楚",
+          "pinyin": "qīng chu",
+          "gloss": "clearly",
+          "vocab": "清楚"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Every morning at seven thirty, Xiao Lin buys breakfast from a stall at the entrance to his company. Today the queue in front of the stall was very long, and he was anxious because he had a meeting at eight.\n\nSteam rose from the stall, and Auntie Wang worked fast. When it was his turn, Auntie Wang filled the pancake and asked at the same time, “Do you want chili?” Xiao Lin lowered his head to check his watch and said without thinking, “Whatever, hurry up!” Auntie Wang laughed and put in a lot of chili sauce.\n\nHe took a bite, and it was so spicy that tears almost came out. The pancake was delicious, but it was too spicy, so he had no choice but to drink soy milk while running to the office.\n\nThe next morning, because the pancake had been so spicy the day before, Xiao Lin had already decided what to say while he waited in line. When it was his turn, he said, “I want one egg pancake, no chili, thank you.” Auntie Wang smiled and said, “Okay, I'll put in a little less for you.” Xiao Lin paid and reached the office before eight. He thought to himself: from now on, when ordering food, I must say things clearly.",
+  "vocabulary": [
+    {
+      "word": "早餐",
+      "pinyin": "zǎo cān",
+      "meaning": "breakfast",
+      "partOfSpeech": "noun",
+      "contextMeaning": "the breakfast he buys from the stall before work",
+      "hskLevel": null,
+      "hskSource": "none",
+      "introduction": "new",
+      "example": {
+        "chinese": "我每天早上吃早餐。",
+        "pinyin": "wǒ měi tiān zǎo shang chī zǎo cān",
+        "english": "I eat breakfast every morning."
+      },
+      "characterBreakdown": [
+        {
+          "character": "早",
+          "meaning": "early; morning"
+        },
+        {
+          "character": "餐",
+          "meaning": "meal"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "to be anxious, to worry",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "anxious because he might be late for a meeting",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "别着急，我们还有时间。",
+        "pinyin": "bié zháo jí, wǒ men hái yǒu shí jiān",
+        "english": "Don't worry, we still have time."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch; to catch (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious; urgent"
+        }
+      ]
+    },
+    {
+      "word": "辣椒",
+      "pinyin": "là jiāo",
+      "meaning": "chili pepper",
+      "partOfSpeech": "noun",
+      "contextMeaning": "the chili he did not want on his pancake",
+      "hskLevel": 5,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "这个菜里有辣椒。",
+        "pinyin": "zhè ge cài lǐ yǒu là jiāo",
+        "english": "There is chili in this dish."
+      },
+      "characterBreakdown": [
+        {
+          "character": "辣",
+          "meaning": "spicy; hot"
+        },
+        {
+          "character": "椒",
+          "meaning": "pepper"
+        }
+      ]
+    },
+    {
+      "word": "随便",
+      "pinyin": "suí biàn",
+      "meaning": "as you like; casual; whatever",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "the careless answer he gave without thinking",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "你选吧，我随便。",
+        "pinyin": "nǐ xuǎn ba, wǒ suí biàn",
+        "english": "You choose, I don't mind."
+      },
+      "characterBreakdown": [
+        {
+          "character": "随",
+          "meaning": "to follow"
+        },
+        {
+          "character": "便",
+          "meaning": "convenient; casual"
+        }
+      ]
+    },
+    {
+      "word": "只好",
+      "pinyin": "zhǐ hǎo",
+      "meaning": "to have no choice but to",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "he had no choice but to drink his soy milk while running",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "公交车坏了，我只好走路去上班。",
+        "pinyin": "gōng jiāo chē huài le, wǒ zhǐ hǎo zǒu lù qù shàng bān",
+        "english": "The bus broke down, so I had no choice but to walk to work."
+      },
+      "characterBreakdown": [
+        {
+          "character": "只",
+          "meaning": "only"
+        },
+        {
+          "character": "好",
+          "meaning": "good (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "排队",
+      "pinyin": "pái duì",
+      "meaning": "to queue up, to stand in line",
+      "partOfSpeech": "verb",
+      "contextMeaning": "waiting in line at the stall the next morning",
+      "hskLevel": 5,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "请大家在门口排队。",
+        "pinyin": "qǐng dà jiā zài mén kǒu pái duì",
+        "english": "Please everyone line up at the entrance."
+      },
+      "characterBreakdown": [
+        {
+          "character": "排",
+          "meaning": "to arrange; to line up"
+        },
+        {
+          "character": "队",
+          "meaning": "team; line of people"
+        }
+      ]
+    },
+    {
+      "word": "清楚",
+      "pinyin": "qīng chu",
+      "meaning": "clear, clearly understood",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "saying exactly what you want so the owner understands",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他的名字写得很清楚。",
+        "pinyin": "tā de míng zi xiě de hěn qīng chu",
+        "english": "His name is written very clearly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "清",
+          "meaning": "clear"
+        },
+        {
+          "character": "楚",
+          "meaning": "clear; distinct"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "早",
+      "pinyin": [
+        "zǎo"
+      ],
+      "meanings": [
+        "early; morning"
+      ],
+      "commonWords": [
+        {
+          "word": "早上",
+          "pinyin": "zǎo shang",
+          "meaning": "morning"
+        },
+        {
+          "word": "早饭",
+          "pinyin": "zǎo fàn",
+          "meaning": "breakfast"
+        },
+        {
+          "word": "早就",
+          "pinyin": "zǎo jiù",
+          "meaning": "already, long ago"
+        }
+      ]
+    },
+    {
+      "character": "辣",
+      "pinyin": [
+        "là"
+      ],
+      "meanings": [
+        "spicy; hot (taste)"
+      ],
+      "commonWords": [
+        {
+          "word": "辣椒",
+          "pinyin": "là jiāo",
+          "meaning": "chili pepper"
+        },
+        {
+          "word": "辣椒酱",
+          "pinyin": "là jiāo jiàng",
+          "meaning": "chili sauce"
+        },
+        {
+          "word": "很辣",
+          "pinyin": "hěn là",
+          "meaning": "very spicy"
+        }
+      ]
+    },
+    {
+      "character": "排",
+      "pinyin": [
+        "pái"
+      ],
+      "meanings": [
+        "to arrange in order; to line up",
+        "row, line"
+      ],
+      "commonWords": [
+        {
+          "word": "排队",
+          "pinyin": "pái duì",
+          "meaning": "to queue up"
+        },
+        {
+          "word": "安排",
+          "pinyin": "ān pái",
+          "meaning": "to arrange"
+        },
+        {
+          "word": "排名",
+          "pinyin": "pái míng",
+          "meaning": "ranking"
+        }
+      ]
+    },
+    {
+      "character": "着",
+      "pinyin": [
+        "zháo",
+        "zhe"
+      ],
+      "meanings": [
+        "to touch; to catch (as in 着火)",
+        "particle showing a continuing state"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "anxious"
+        },
+        {
+          "word": "看着",
+          "pinyin": "kàn zhe",
+          "meaning": "looking at"
+        },
+        {
+          "word": "穿着",
+          "pinyin": "chuān zhe",
+          "meaning": "wearing"
+        }
+      ]
+    },
+    {
+      "character": "清",
+      "pinyin": [
+        "qīng"
+      ],
+      "meanings": [
+        "clear; clean"
+      ],
+      "commonWords": [
+        {
+          "word": "清楚",
+          "pinyin": "qīng chu",
+          "meaning": "clear"
+        },
+        {
+          "word": "清早",
+          "pinyin": "qīng zǎo",
+          "meaning": "early morning"
+        },
+        {
+          "word": "清水",
+          "pinyin": "qīng shuǐ",
+          "meaning": "plain water"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "一边 + verb phrase, 一边 + verb phrase shows that two actions happen at the same time. If there is a subject, it comes before the first 一边.",
+      "usage": "Use it for two activities one person does together. Put 一边 before each verb phrase.",
+      "storyExample": {
+        "chinese": "王姐一边装鸡蛋饼，一边问",
+        "pinyin": "Wáng Jiě yī biān zhuāng jī dàn bǐng, yī biān wèn",
+        "english": "Auntie Wang fills the egg pancakes and asks at the same time."
+      },
+      "extraExample": {
+        "chinese": "我一边听音乐，一边做饭。",
+        "pinyin": "wǒ yī biān tīng yīn yuè, yī biān zuò fàn",
+        "english": "I listen to music while I cook."
+      }
+    },
+    {
+      "pattern": "虽然…但是…",
+      "name": "Although… but…",
+      "explanation": "虽然 introduces a fact you admit, and 但是 introduces the contrasting point in the second clause. Together they mean 'although… but…'.",
+      "usage": "The subject may come right after 虽然, as in both examples (鸡蛋饼 and 天气). 但是 begins the main point of the second clause.",
+      "storyExample": {
+        "chinese": "虽然鸡蛋饼很香，但是太辣了",
+        "pinyin": "suī rán jī dàn bǐng hěn xiāng, dàn shì tài là le",
+        "english": "The egg pancake was delicious, but it was too spicy."
+      },
+      "extraExample": {
+        "chinese": "虽然天气很冷，但是我很高兴。",
+        "pinyin": "suī rán tiān qì hěn lěng, dàn shì wǒ hěn gāo xìng",
+        "english": "Although the weather is cold, I am very happy."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小林为什么着急？",
+      "questionEnglish": "Why was Xiao Lin anxious?",
+      "options": [
+        "他没有钱",
+        "他八点要开会",
+        "他不喜欢吃早饭"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "In paragraph 1 the queue at the stall is very long, and Xiao Lin has a meeting at eight o'clock, so he is anxious."
+    },
+    {
+      "question": "王姐问他要辣椒吗的时候，他怎么说？",
+      "questionEnglish": "When Auntie Wang asked if he wanted chili, what did he say?",
+      "options": [
+        "他说：“不要辣椒。”",
+        "他说：“要很多辣椒。”",
+        "他说：“随便，快点！”"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "In paragraph 2 he answers without thinking, 'Whatever, hurry up!', so Auntie Wang puts in a lot of chili sauce."
+    },
+    {
+      "question": "小林最后学到了什么？",
+      "questionEnglish": "What did Xiao Lin learn in the end?",
+      "options": [
+        "点东西一定要说清楚",
+        "早饭一定要吃很辣的",
+        "排队的时候不要说话"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "After the spicy pancake, he tells the owner clearly what he wants the next day and decides that from now on he must say things clearly when ordering food."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "3",
+    "scenario": "buying breakfast from a street stall before work",
+    "generatedAt": "2026-11-29T12:59:54.090Z",
+    "warnings": [
+      "pinyin tone differs for \"出来\": story \"chū lai\", pinyin-pro \"chū lái\""
+    ]
+  }
+}

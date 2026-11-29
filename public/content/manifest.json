@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T00:00:00Z",
+  "updatedAt": "2026-11-29T12:59:54.090Z",
   "stories": [
+    {
+      "id": "2026-11-29-food",
+      "date": "2026-11-29",
+      "file": "stories/2026-11-29-food.json",
+      "title": "辣的鸡蛋饼",
+      "titleEnglish": "The Spicy Egg Pancake",
+      "topic": "food",
+      "pathId": "at-the-restaurant",
+      "pathStep": 1,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 232,
+      "generatedAt": "2026-11-29T12:59:54.090Z"
+    },
     {
       "id": "sample-first-sichuan-meal",
       "date": "2026-11-28",
