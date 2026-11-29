@@ -12,7 +12,7 @@ export function SampleBadge() {
   return (
     <span
       className="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-900/40 dark:text-amber-100"
-      title="Hand-written sample for development, not a generated daily story"
+      title="Hand-written sample for development, not a generated story"
     >
       Sample
     </span>

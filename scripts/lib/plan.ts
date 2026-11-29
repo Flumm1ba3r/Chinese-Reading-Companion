@@ -47,7 +47,10 @@ export function planStory({
   paths: LearningPath[];
   topicOverride?: TopicId;
 }): StoryPlan {
-  const earlier = existing.filter((s) => s.date < date).sort((a, b) => b.date.localeCompare(a.date));
+  // Everything published up to this date, newest first (several stories can share a date).
+  const earlier = existing
+    .filter((s) => s.date <= date)
+    .sort((a, b) => b.date.localeCompare(a.date) || b.generationMetadata.generatedAt.localeCompare(a.generationMetadata.generatedAt));
   const topic = topicOverride ?? chooseTopic(date, earlier.map((s) => s.topic), config.preferredTopics);
   const path = paths.find((p) => p.topics.includes(topic));
   const pathStories = path ? earlier.filter((s) => s.pathId === path.id).sort((a, b) => (a.pathStep ?? 0) - (b.pathStep ?? 0)) : [];

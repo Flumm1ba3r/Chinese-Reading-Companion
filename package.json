@@ -16,7 +16,7 @@
     "validate:content": "tsx scripts/validate-content.ts",
     "update:manifest": "tsx scripts/update-manifest.ts",
     "build:hsk-data": "tsx scripts/build-hsk-data.ts",
-    "generate": "tsx scripts/generate-daily-story.ts",
+    "generate": "tsx scripts/generate-story.ts",
     "build:characters": "tsx scripts/build-character-dictionary.ts"
   },
   "dependencies": {

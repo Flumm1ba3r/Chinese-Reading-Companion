@@ -29,13 +29,18 @@ export function manifestEntry(story: Story): ManifestEntry {
     estimatedReadingMinutes: story.estimatedReadingMinutes,
     characterCount: countHan(storyText(story)),
     ...(story.isFixture ? { isFixture: true } : {}),
+    generatedAt: story.generationMetadata.generatedAt,
   };
 }
 
-/** Newest first; fixtures after real stories of the same date. */
+/** Newest first (by date, then creation time); fixtures after real stories of the same date. */
 export function sortEntries(entries: ManifestEntry[]): ManifestEntry[] {
   return [...entries].sort(
-    (a, b) => b.date.localeCompare(a.date) || Number(a.isFixture ?? false) - Number(b.isFixture ?? false) || a.id.localeCompare(b.id),
+    (a, b) =>
+      b.date.localeCompare(a.date) ||
+      Number(a.isFixture ?? false) - Number(b.isFixture ?? false) ||
+      (b.generatedAt ?? '').localeCompare(a.generatedAt ?? '') ||
+      a.id.localeCompare(b.id),
   );
 }
 

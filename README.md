@@ -1,6 +1,6 @@
 # Chinese Reading Companion
 
-A mobile-first web app for learning to read Mandarin Chinese, starting around HSK 3. Each day it offers a short story (150–250 characters) with pinyin, an English translation, tappable words and characters, grammar notes and a short quiz. Saved words are reviewed with spaced repetition.
+A mobile-first web app for learning to read Mandarin Chinese, starting around HSK 3. Whenever you want, it gives you a new short story (150–250 characters) with pinyin, an English translation, tappable words and characters, grammar notes and a short quiz. Saved words are reviewed with spaced repetition.
 
 Live site: `https://flumm1ba3r.github.io/Chinese-Reading-Companion/`
 
@@ -10,9 +10,8 @@ Everything is built; these one-time steps make it live. Details for each are fur
 
 1. **Turn on GitHub Pages:** Settings → Pages → Build and deployment → Source: **GitHub Actions**. Then run Actions → *Deploy to GitHub Pages* → *Run workflow* (or push any change).
 2. **Add the API key:** Settings → Secrets and variables → Actions → New repository secret `ANTHROPIC_API_KEY`.
-3. **Test generation:** Actions → *Generate daily story* → *Run workflow* with **dry run** ticked, and read the result in the run summary. Then run it once without dry run.
-4. **Schedule it:** create the cron-job.org job with a fine-grained token ([Daily story generation → Setup](#setup)).
-5. **Optional:** set your time zone and level in `config/generation.json`.
+3. **Test generation:** Actions → *Generate new story* → *Run workflow* with **dry run** ticked, and read the result in the run summary. Then use the app's **Generate a new story** button for real stories.
+4. **Optional:** set your time zone and level in `config/generation.json`.
 
 Until the first story is generated, the app shows a hand-written sample story labelled "Sample".
 
@@ -27,8 +26,8 @@ Until the first story is generated, the app shows a hand-written sample story la
 ## How it works
 
 ```text
-cron-job.org ──POST──▶ GitHub Actions: generate story ──▶ commits public/content/stories/*.json
-                         (ANTHROPIC_API_KEY secret)        └─▶ deploys to GitHub Pages
+"Generate a new story" ──▶ GitHub: Run workflow ──▶ generate story ──▶ commits public/content/stories/*.json
+   (button in the app)       (you, signed in)    (ANTHROPIC_API_KEY)   └─▶ deploys to GitHub Pages
                                                                      │
 Browser ◀────────────── static app + JSON content ◀──────────────────┘
    └── learning progress stays in the browser (IndexedDB), never in the repository
@@ -50,7 +49,7 @@ src/
 scripts/           generation, validation, manifest and HSK-list scripts
 config/            generation settings
 public/content/    published stories, manifest and learning paths
-.github/workflows/ ci.yml, deploy.yml, generate-daily-story.yml
+.github/workflows/ ci.yml, deploy.yml, generate-story.yml
 ```
 
 ## Your learning data
@@ -69,33 +68,30 @@ Saved words are scheduled with **FSRS** (Free Spaced Repetition Scheduler) throu
 
 After each story you rate its difficulty. Ratings move a *suggested* level in small steps (Very easy +0.2, Easy +0.1, Normal 0, Hard −0.1, Very hard −0.3, on a scale where 1.0 is one HSK level). Only the last five ratings since the target was set count, and the suggestion never moves more than 0.5 from the target. Your target level changes only when you accept a suggestion on the Progress screen, and you can reset the suggestion or turn suggestions off in Settings.
 
-## Daily story generation
+## Generating stories
 
-`.github/workflows/generate-daily-story.yml` runs `scripts/generate-daily-story.ts`, which:
+Stories are made on demand, so none is lost on days you don't read: every story stays available under Explore and in its learning path, and the Today screen suggests your newest unread story and lists the other unread ones.
 
-1. Works out the date (today in the time zone from `config/generation.json`, or the date you give).
-2. Stops without changes if that date already has a story (unless *regenerate* is set).
-3. Picks a topic: it rotates through the topics (or your `preferredTopics`), avoiding the last few used, and continues the matching learning path.
-4. Asks Claude (default model `claude-opus-5-5`, changeable with the repository variable `CLAUDE_MODEL`) for the story using a structured-output JSON schema, with the level guidance, recent stories to avoid, and earlier target words. If the API cannot compile the schema, the run switches to asking for the same JSON in the prompt; the reply is then checked against the same schema and rules.
-5. Validates the result: the story schema, token segmentation (tokens must rebuild each sentence exactly), one pinyin syllable per character, 150–250 characters, no digits or Latin letters, vocabulary present in the text, three well-formed questions. HSK levels are taken from the word list, never from the model. Pinyin that disagrees with `pinyin-pro` is marked as uncertain in the app.
-6. Retries up to three times, telling the model what was wrong, and fails without publishing anything if no attempt passes.
-7. Writes `public/content/stories/<date>-<topic>.json`, updates `manifest.json` and the character dictionary, commits only if something changed, and deploys to GitHub Pages in the same run.
+**To get a new story:** press **Generate a new story** on the Today screen. It opens the workflow page on GitHub; press **Run workflow** there (you can choose a topic, or leave it on automatic). About 3–5 minutes later the app shows "Your new story is ready" with a link; it checks for the story by itself while the page is open. You can generate as many stories as you like, several per day included.
+
+*Why the extra step on GitHub?* The website is static and public, so it cannot hold a GitHub token or the Anthropic key: anyone could read them from the page. Starting the workflow therefore happens on GitHub, where you are signed in. The app never calls the Anthropic API and has no endpoint that can start a generation.
+
+### What a run does
+
+`.github/workflows/generate-story.yml` runs `scripts/generate-story.ts`, which:
+
+1. Dates the story today (in the time zone from `config/generation.json`).
+2. Picks a topic (unless you chose one): it rotates through the topics (or your `preferredTopics`), avoiding the last few used, and continues the matching learning path.
+3. Asks Claude (default model `claude-opus-5-5`, changeable with the repository variable `CLAUDE_MODEL`) for the story using a structured-output JSON schema, with the level guidance, recent stories to avoid, and earlier target words. If the API cannot compile the schema, the run switches to asking for the same JSON in the prompt; the reply is then checked against the same schema and rules.
+4. Validates the result: the story schema, token segmentation (tokens must rebuild each sentence exactly), one pinyin syllable per character, 150–250 characters, no digits or Latin letters, vocabulary present in the text, three well-formed questions. HSK levels are taken from the word list, never from the model. Pinyin that disagrees with `pinyin-pro` or the HSK list is marked as uncertain in the app.
+5. Retries up to three times, telling the model what was wrong, and fails without publishing anything if no attempt passes.
+6. Writes `public/content/stories/<date>-<topic>.json` (with `-2`, `-3` … for further stories on the same topic that day), updates `manifest.json` and the character dictionary, commits, and deploys to GitHub Pages in the same run.
 
 ### Setup
 
 1. **API key:** Settings → Secrets and variables → Actions → *New repository secret* named `ANTHROPIC_API_KEY`. It is passed only to the generation step and never reaches the website, the repository or the logs.
 2. **Optional model:** a repository *variable* (not secret) `CLAUDE_MODEL`, e.g. `claude-sonnet-5-5` for lower cost.
-3. **Test it:** Actions → *Generate daily story* → *Run workflow* with **dry run** ticked. The generated story and any warnings appear in the run summary; nothing is published. Then run it once without dry run and check the site.
-4. **Schedule with cron-job.org** (the same pattern as the owner's other app):
-   1. Create a fine-grained personal access token at https://github.com/settings/personal-access-tokens/new with **Repository access: only this repository** and the single permission **Actions: Read and write**. Give it an expiry date and note it in your calendar.
-   2. At https://cron-job.org create a job that runs once a day (pick a time shortly after midnight in the time zone set in `config/generation.json`) and sends:
-      - `POST https://api.github.com/repos/Flumm1ba3r/Chinese-Reading-Companion/actions/workflows/generate-daily-story.yml/dispatches`
-      - body `{"ref":"main"}`
-      - headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
-
-      Keep the token only in cron-job.org's request headers. A test run should return **204**.
-   3. Renew the token before it expires (create a new one, update the header in cron-job.org, then delete the old token). If daily stories stop appearing, an expired token is the most likely cause.
-5. **Fallback:** the workflow also has a GitHub schedule at 05:41 UTC. Because an existing date is skipped, it only does something when the cron-job.org run did not happen. GitHub pauses schedules in repositories without activity for 60 days; the daily commits prevent that.
+3. **Test it:** Actions → *Generate new story* → *Run workflow* with **dry run** ticked. The generated story and any warnings appear in the run summary; nothing is published.
 
 ### Changing what is generated
 
@@ -103,9 +99,7 @@ Edit `config/generation.json` on GitHub:
 
 - `targetLevel` – level of new stories, 1.0–6.0 (e.g. `3.2`). The app's Progress screen suggests a level from your ratings and links to this file; it cannot change it by itself, because the website has no write access to the repository.
 - `preferredTopics` – e.g. `["food", "travel"]`; empty means all topics in rotation. Topic ids: `food`, `shopping`, `travel`, `work-study`, `family-friends`, `health-routine`, `hobbies`, `culture-social`, `problem-solving`.
-- `timeZone` – IANA name such as `Europe/Berlin`; decides which date "today" is.
-
-Choosing an existing story or topic happens in the app (Explore, Paths). *Requesting* a new story is only possible through the workflow (Actions → Run workflow, with an optional date and topic); the app never calls the Anthropic API and has no endpoint that can start a generation.
+- `timeZone` – IANA name such as `Europe/Berlin`; decides which date a new story gets.
 
 ### Running it locally
 
@@ -113,7 +107,7 @@ Choosing an existing story or topic happens in the app (Explore, Paths). *Reques
 ANTHROPIC_API_KEY=… npm run generate -- --dry-run --out generated/test.json
 ```
 
-Options: `--date YYYY-MM-DD`, `--topic <id>`, `--regenerate`, `--dry-run --out <file>`. Never commit a key; `generated/` is git-ignored.
+Options: `--topic <id>`, `--dry-run --out <file>` (and `--date YYYY-MM-DD` for testing). Never commit a key; `generated/` is git-ignored.
 
 ### HSK word list
 
@@ -165,7 +159,7 @@ Then open the URL it prints (ends in `/Chinese-Reading-Companion/`).
 | `npm run typecheck` | TypeScript checks |
 | `npm run validate:content` | Validate stories, manifest and paths |
 | `npm run update:manifest` | Rebuild `manifest.json` from the story files |
-| `npm run generate` | Generate a story (needs `ANTHROPIC_API_KEY`; see *Daily story generation*) |
+| `npm run generate` | Generate a story (needs `ANTHROPIC_API_KEY`; see *Generating stories*) |
 | `npm run build:hsk-data` | Rebuild the HSK word list from the pinned dataset |
 | `npm run build:characters` | Rebuild the character dictionary |
 | `npm run build` | Production build into `dist/` |
@@ -192,8 +186,8 @@ URLs use `#/…` routes (for example `#/story/<id>`) so every screen can be refr
 ## Security and privacy
 
 - The Anthropic key exists only as a GitHub Actions secret, passed to the single generation step. The website contains no keys or tokens (the build is checked for them), and it never calls the Anthropic API.
-- The cron-job.org token is a fine-grained token limited to this repository with only *Actions: Read and write*. It can start workflows but cannot change code or read secrets, and it is stored only in cron-job.org.
-- There is no server and no public endpoint that accepts generation requests or prompts. Workflow inputs are validated (date format, a fixed list of topics) and passed to the script as environment variables.
+- Stories are started from GitHub's own workflow page by the signed-in owner; no GitHub token exists outside GitHub.
+- There is no server and no public endpoint that accepts generation requests or prompts. Workflow inputs are validated (a fixed list of topics) and passed to the script as environment variables.
 - Workflows have read-only permissions by default; only the generation job can write repository contents, and only the deploy job can publish Pages.
 - Personal learning data never leaves the browser except in backup files you export yourself.
 
@@ -202,9 +196,9 @@ URLs use `#/…` routes (for example `#/story/<id>`) so every screen can be refr
 | Symptom | Likely cause and fix |
 | --- | --- |
 | Deploy fails with "Ensure GitHub Pages has been enabled" | Pages is not switched on: Settings → Pages → Source: GitHub Actions, then re-run the deploy. |
-| No new story today | Check Actions → *Generate daily story*. No run at all: the cron-job.org token expired or the job is disabled (its history shows the HTTP status; 401/403 = token problem). The 05:41 UTC fallback still runs. |
+| "Waiting for your new story" never finishes | Check Actions → *Generate new story*: if there is no run, *Run workflow* was not pressed on GitHub; if the run failed, its log says why. The app stops waiting after 20 minutes. |
 | Generation run fails with "ANTHROPIC_API_KEY is not set" or "the API key was rejected" | Add or replace the repository secret. |
-| Generation fails with "The compiled grammar is too large" | Fixed: the schema was simplified, and the run now switches to JSON in the prompt if the API still rejects it. |
+| Generation fails with "The compiled grammar is too large" | Fixed: the schema was simplified, and the run switches to JSON in the prompt if the API still rejects it. |
 | Generation fails after three attempts | The run log lists what each attempt got wrong. Run it again; if it keeps failing, try another topic or check the model variable. Nothing is published from a failed run. |
 | Story shows "This content is damaged" | A story file does not match the format. Run `npm run validate:content` to see which and why. |
 | The site shows an old version | Reload; content is revalidated on every visit. A deploy takes a minute or two after a run. |

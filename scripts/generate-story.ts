@@ -1,12 +1,12 @@
 /**
- * Generates, validates and publishes the story for one date.
+ * Generates, validates and publishes one new story. Every run adds a story (there is no once-a-day limit),
+ * dated today in the configured time zone.
  *
- *   npm run generate -- [--date YYYY-MM-DD] [--topic <id>] [--regenerate] [--dry-run --out <file>]
+ *   npm run generate -- [--topic <id>] [--dry-run --out <file>]
  *
  * Needs ANTHROPIC_API_KEY in the environment (GitHub Actions secret). Optional CLAUDE_MODEL picks the model.
- * Exits 0 without changes when the date already has a story, unless --regenerate is given.
  */
-import { mkdir, rm, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
@@ -23,16 +23,22 @@ import { SYSTEM_PROMPT, userPrompt } from './lib/prompt';
 export const MAX_ATTEMPTS = 3;
 
 export interface GenerateOptions {
+  /** For tests and local use; the workflow always uses today. */
   date?: string;
   topic?: TopicId;
-  regenerate?: boolean;
   dryRunOut?: string;
   model: StoryModel;
   now?: Date;
   contentDir?: string;
 }
 
-export type GenerateOutcome = { status: 'skipped'; reason: string } | { status: 'written'; file: string; id: string } | { status: 'failed'; reason: string };
+export type GenerateOutcome = { status: 'written'; file: string; id: string } | { status: 'failed'; reason: string };
+
+/** "2026-11-29-food", then "2026-11-29-food-2", "-3" … when several stories share a date and topic. */
+export function uniqueId(base: string, taken: Set<string>): string {
+  if (!taken.has(base)) return base;
+  for (let n = 2; ; n++) if (!taken.has(`${base}-${n}`)) return `${base}-${n}`;
+}
 
 function isRealDate(date: string): boolean {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
@@ -52,13 +58,9 @@ export async function generate(options: GenerateOptions): Promise<GenerateOutcom
   const broken = loaded.filter((l) => !l.story);
   if (broken.length > 0) return { status: 'failed', reason: `existing story files are invalid: ${broken.map((b) => b.file).join(', ')}` };
   const generated = loaded.flatMap((l) => (l.story && !l.story.isFixture ? [l.story] : []));
-  const sameDate = generated.filter((s) => s.date === date);
-  if (sameDate.length > 0 && !options.regenerate) {
-    return { status: 'skipped', reason: `a story for ${date} already exists (${sameDate.map((s) => s.id).join(', ')})` };
-  }
 
   const paths = PathsFileSchema.parse(await readJson(path.join(contentDir, 'paths.json'))).paths;
-  const plan = planStory({ date, config, existing: generated.filter((s) => s.date !== date), paths, topicOverride: options.topic });
+  const plan = planStory({ date, config, existing: generated, paths, topicOverride: options.topic });
   console.log(`Planning ${date}: topic ${plan.topic}, level ${plan.targetLevel}${plan.path ? `, path ${plan.path.id} step ${plan.path.step}` : ''}`);
 
   let problems: string[] = [];
@@ -80,6 +82,7 @@ export async function generate(options: GenerateOptions): Promise<GenerateOutcom
     }
 
     const story = assembled.story;
+    story.id = uniqueId(story.id, new Set(loaded.map((l) => l.file.replace(/\.json$/, ''))));
     if (options.dryRunOut) {
       await mkdir(path.dirname(options.dryRunOut), { recursive: true });
       await writeFile(options.dryRunOut, JSON.stringify(story, null, 2) + '\n');
@@ -87,10 +90,9 @@ export async function generate(options: GenerateOptions): Promise<GenerateOutcom
       return { status: 'written', file: options.dryRunOut, id: story.id };
     }
 
-    for (const old of sameDate) await rm(path.join(storiesDir, `${old.id}.json`));
     const file = path.join(storiesDir, `${story.id}.json`);
     await writeJson(file, story);
-    const all = [...loaded.flatMap((l) => (l.story && !sameDate.includes(l.story) ? [l.story] : [])), story];
+    const all = [...loaded.flatMap((l) => (l.story ? [l.story] : [])), story];
     await writeJson(path.join(contentDir, 'manifest.json'), buildManifest(all));
     // Make sure every character of the new story can be looked up in the app.
     await writeCharacterDictionary(all, path.join(contentDir, 'characters.json'));
@@ -105,7 +107,6 @@ async function main() {
     options: {
       date: { type: 'string' },
       topic: { type: 'string' },
-      regenerate: { type: 'boolean', default: false },
       'dry-run': { type: 'boolean', default: false },
       out: { type: 'string' },
     },
@@ -124,11 +125,9 @@ async function main() {
   const outcome = await generate({
     date,
     topic: topic as TopicId | undefined,
-    regenerate: values.regenerate,
     dryRunOut: values['dry-run'] ? (values.out ?? 'generated/dry-run-story.json') : undefined,
     model: anthropicModel(modelId),
   });
-  if (outcome.status === 'skipped') console.log(`Nothing to do: ${outcome.reason}`);
   if (outcome.status === 'failed') {
     console.error(`Generation failed: ${outcome.reason}`);
     process.exit(1);

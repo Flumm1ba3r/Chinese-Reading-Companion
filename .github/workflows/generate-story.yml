@@ -1,16 +1,10 @@
-name: Generate daily story
+name: Generate new story
 
-# Normally started once a day by cron-job.org through the workflow-dispatch API (see README, "Daily
-# generation"). The GitHub schedule below is only a fallback: a date that already has a story is
-# skipped, so a second run on the same day changes nothing.
+# Started on demand: the app's "Generate a new story" button opens this workflow's page on GitHub,
+# where "Run workflow" starts it. Each run adds one new story; there is no schedule and no daily limit.
 on:
   workflow_dispatch:
     inputs:
-      date:
-        description: Date to generate (YYYY-MM-DD). Empty = today in the time zone from config/generation.json.
-        type: string
-        required: false
-        default: ''
       topic:
         description: Topic (empty = automatic rotation)
         type: choice
@@ -27,16 +21,10 @@ on:
           - hobbies
           - culture-social
           - problem-solving
-      regenerate:
-        description: Replace the existing story for this date
-        type: boolean
-        default: false
       dry_run:
         description: Test run - generate and validate, show the result in the run summary, publish nothing
         type: boolean
         default: false
-  schedule:
-    - cron: '41 5 * * *' # fallback, 05:41 UTC
 
 permissions:
   contents: read
@@ -57,7 +45,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          # Always the latest default branch, so a queued run sees a story committed by the run before it.
+          # Always the latest default branch, so a queued run builds on the story committed by the run before it.
           ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
@@ -72,15 +60,11 @@ jobs:
           # Optional repository variable to choose the model (default claude-opus-5-5).
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           # Inputs are passed as environment variables, never pasted into the shell command.
-          INPUT_DATE: ${{ inputs.date }}
           INPUT_TOPIC: ${{ inputs.topic }}
-          INPUT_REGENERATE: ${{ inputs.regenerate }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
         run: |
           args=()
-          [ -n "$INPUT_DATE" ] && args+=(--date "$INPUT_DATE")
           [ -n "$INPUT_TOPIC" ] && args+=(--topic "$INPUT_TOPIC")
-          [ "$INPUT_REGENERATE" = "true" ] && args+=(--regenerate)
           [ "$INPUT_DRY_RUN" = "true" ] && args+=(--dry-run --out generated/dry-run-story.json)
           npm run generate -- "${args[@]}"
 
@@ -117,7 +101,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Add daily story ($(git diff --cached --name-only -- public/content/stories | xargs -n1 basename | tr '\n' ' '))"
+          git commit -m "Add story ($(git diff --cached --name-only -- public/content/stories | xargs -n1 basename | tr '\n' ' '))"
           for attempt in 1 2 3; do
             if git push origin HEAD:${{ github.event.repository.default_branch }}; then break; fi
             [ "$attempt" = 3 ] && exit 1

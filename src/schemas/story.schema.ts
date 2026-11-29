@@ -169,6 +169,8 @@ export const ManifestEntrySchema = z.object({
   estimatedReadingMinutes: z.int().min(1),
   characterCount: z.int().min(0),
   isFixture: z.boolean().optional(),
+  /** When the story was created; orders several stories of the same date. */
+  generatedAt: z.iso.datetime().optional(),
 });
 export type ManifestEntry = z.infer<typeof ManifestEntrySchema>;
 
