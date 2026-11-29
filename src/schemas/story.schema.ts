@@ -192,3 +192,18 @@ export const PathsFileSchema = z.object({
   schemaVersion: z.literal(1),
   paths: z.array(LearningPathSchema),
 });
+
+/**
+ * Character dictionary (public/content/characters.json), derived from CC-CEDICT. Used to explain any
+ * character in a story, including ones the story itself has no entry for.
+ */
+export const CharacterDictionarySchema = z.object({
+  schemaVersion: z.literal(1),
+  source: z.string(),
+  license: z.string(),
+  characters: z.record(
+    z.string(),
+    z.array(z.object({ pinyin: z.string().min(1), meanings: z.array(z.string().min(1)).min(1) })).min(1),
+  ),
+});
+export type CharacterDictionary = z.infer<typeof CharacterDictionarySchema>;

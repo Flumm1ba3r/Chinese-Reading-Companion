@@ -24,13 +24,13 @@ function asGenerated(story: Story = sampleStory()): GeneratedStory {
       chinese: s.chinese,
       english: s.english,
       paragraphEnd: !!s.paragraphEnd,
-      tokens: s.tokens.map((t) => ({ text: t.text, pinyin: t.pinyin ?? '', gloss: t.gloss ?? null, vocab: t.vocab ?? null, pinyinNote: t.pinyinNote ?? null })),
+      tokens: s.tokens.map((t) => ({ text: t.text, pinyin: t.pinyin ?? '', gloss: t.gloss ?? '', vocab: t.vocab ?? '', pinyinNote: t.pinyinNote ?? '' })),
     })),
     vocabulary: story.vocabulary.map((v) => ({
       word: v.word,
       pinyin: v.pinyin,
       meaning: v.meaning,
-      partOfSpeech: v.partOfSpeech ?? null,
+      partOfSpeech: v.partOfSpeech ?? '',
       contextMeaning: v.contextMeaning,
       example: v.example,
       characterBreakdown: v.characterBreakdown ?? [],
@@ -125,7 +125,7 @@ describe('assembling a generated story', () => {
 
     const digits = asGenerated();
     digits.sentences[0]!.chinese = '小林来北京工作已经3个月了。';
-    digits.sentences[0]!.tokens[5] = { text: '3', pinyin: '', gloss: 'three', vocab: null, pinyinNote: null };
+    digits.sentences[0]!.tokens[5] = { text: '3', pinyin: '', gloss: 'three', vocab: '', pinyinNote: '' };
     expect(assembleStory(digits, plan, meta).errors).toContain('story contains digits or Latin letters');
 
     const answers = asGenerated();
@@ -163,6 +163,8 @@ describe('generate', () => {
     const manifest = JSON.parse(await readFile(path.join(dir, 'manifest.json'), 'utf8'));
     expect(manifest.stories[0]).toMatchObject({ id: '2026-12-02-food', file: 'stories/2026-12-02-food.json' });
     expect(manifest.stories.map((s: { id: string }) => s.id)).toContain('sample-first-sichuan-meal');
+    const dictionary = JSON.parse(await readFile(path.join(dir, 'characters.json'), 'utf8'));
+    expect(dictionary.characters['林'][0].pinyin).toBe('lín');
   });
 
   it('skips a date that already has a story unless asked to regenerate', async () => {

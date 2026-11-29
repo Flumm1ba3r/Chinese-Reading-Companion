@@ -30,9 +30,9 @@ export function assembleStory(
     tokens: s.tokens.map((t): Token => ({
       text: t.text,
       ...(t.pinyin.trim() ? { pinyin: t.pinyin.trim().replace(/\s+/g, ' ') } : {}),
-      ...(t.gloss ? { gloss: t.gloss } : {}),
-      ...(t.vocab ? { vocab: t.vocab } : {}),
-      ...(t.pinyinNote ? { pinyinNote: t.pinyinNote } : {}),
+      ...(t.gloss.trim() ? { gloss: t.gloss.trim() } : {}),
+      ...(t.vocab.trim() ? { vocab: t.vocab.trim() } : {}),
+      ...(t.pinyinNote.trim() ? { pinyinNote: t.pinyinNote.trim() } : {}),
     })),
   }));
   // The last sentence always ends a paragraph.
@@ -52,7 +52,7 @@ export function assembleStory(
       word: v.word,
       pinyin: v.pinyin,
       meaning: v.meaning,
-      ...(v.partOfSpeech ? { partOfSpeech: v.partOfSpeech } : {}),
+      ...(v.partOfSpeech.trim() ? { partOfSpeech: v.partOfSpeech.trim() } : {}),
       contextMeaning: v.contextMeaning,
       // HSK levels come from the word list, never from the model.
       hskLevel: hsk?.level ?? null,

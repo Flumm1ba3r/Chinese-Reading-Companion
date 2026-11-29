@@ -1,5 +1,7 @@
 import type { z } from 'zod';
 import {
+  CharacterDictionarySchema,
+  type CharacterDictionary,
   ManifestSchema,
   PathsFileSchema,
   StorySchema,
@@ -76,4 +78,9 @@ export function storiesInPath(manifest: Manifest, pathId: string): ManifestEntry
   return manifest.stories
     .filter((s) => s.pathId === pathId)
     .sort((a, b) => (a.pathStep ?? Infinity) - (b.pathStep ?? Infinity) || a.date.localeCompare(b.date));
+}
+
+/** CC-CEDICT character dictionary, loaded only when a character without a story entry is opened. */
+export function loadCharacterDictionary(fetcher: typeof fetch = fetch): Promise<CharacterDictionary> {
+  return fetchJson('characters.json', CharacterDictionarySchema, fetcher);
 }

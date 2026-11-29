@@ -4,6 +4,9 @@
  */
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
+import { CharacterDictionarySchema } from '../src/schemas/story.schema';
+import { storyText } from '../src/schemas/story.checks';
+import { lookupCharacter } from './lib/character-dictionary';
 import {
   buildManifest,
   CONTENT_DIR,
@@ -47,6 +50,24 @@ if (paths.success) {
     if (s.pathId && !pathIds.has(s.pathId)) {
       errors++;
       console.log(`ERROR ${s.id}: unknown pathId "${s.pathId}"`);
+    }
+  }
+}
+
+const dictionary = CharacterDictionarySchema.safeParse(await readJson(path.join(CONTENT_DIR, 'characters.json')).catch(() => null));
+if (!dictionary.success) {
+  errors++;
+  console.log('ERROR characters.json is missing or invalid: run npm run build:characters');
+} else {
+  for (const s of stories) {
+    const missing = [...new Set(storyText(s).match(/\p{Script=Han}/gu) ?? [])].filter((c) => !dictionary.data.characters[c]);
+    for (const c of missing) {
+      if (lookupCharacter(c)) {
+        errors++;
+        console.log(`ERROR ${s.id}: character ${c} is missing from characters.json: run npm run build:characters`);
+      } else {
+        console.log(`note  ${s.id}: CC-CEDICT has no entry for ${c}`);
+      }
     }
   }
 }
