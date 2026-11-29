@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
-import cedict from 'cedict-json';
+import { cedictEntries } from './cedict';
 import type { CharacterDictionary, Story } from '../../src/schemas/story.schema';
 import { isHan, storyText } from '../../src/schemas/story.checks';
 import { CONTENT_DIR, writeJson } from './content';
@@ -18,23 +18,9 @@ export function cleanMeaning(meaning: string): string {
   return meaning.replace(/(?:[^\s|[\]()"]+\|)?([^\s|[\]()"]+)\[([^\]]+)\]/g, (_m, simplified: string, py: string) => `${simplified} (${numberedToMarks(py)})`);
 }
 
-let index: Map<string, { pinyin: string; english: string[] }[]> | null = null;
-function singleCharEntries() {
-  if (!index) {
-    index = new Map();
-    for (const e of cedict) {
-      if ([...e.simplified].length !== 1) continue;
-      const list = index.get(e.simplified) ?? [];
-      list.push({ pinyin: e.pinyin, english: e.english });
-      index.set(e.simplified, list);
-    }
-  }
-  return index;
-}
-
 export function lookupCharacter(char: string): CharacterDictionary['characters'][string] | undefined {
-  const entries = singleCharEntries().get(char);
-  if (!entries) return undefined;
+  const entries = cedictEntries(char).map((e) => ({ pinyin: e.numbered, english: e.english }));
+  if (entries.length === 0) return undefined;
   const readings = new Map<string, string[]>();
   // Common (lower-case) readings first; capitalised entries are names and places.
   const ordered = [...entries].sort((a, b) => Number(/^[A-Z]/.test(a.pinyin)) - Number(/^[A-Z]/.test(b.pinyin)));

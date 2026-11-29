@@ -148,6 +148,15 @@ describe('assembling a generated story', () => {
     expect(assembleStory(asGenerated(), plan, meta).story?.vocabulary.some((v) => v.pinyinUncertain)).toBe(false);
   });
 
+  it('restores 一 in vocabulary before comparing it with the HSK list', () => {
+    const g = asGenerated();
+    g.vocabulary.find((v) => v.word === '一边')!.pinyin = 'yì biān';
+    const { story, warnings } = assembleStory(g, plan, meta);
+    expect(story?.vocabulary.find((v) => v.word === '一边')).toMatchObject({ pinyin: 'yī biān' });
+    expect(story?.vocabulary.find((v) => v.word === '一边')?.pinyinUncertain).toBeUndefined();
+    expect(warnings.some((w) => w.includes('"一边"'))).toBe(false);
+  });
+
   it('marks readings that disagree with pinyin-pro as uncertain', () => {
     const g = asGenerated();
     const token = g.sentences[0]!.tokens.find((t) => t.text === '北京')!;

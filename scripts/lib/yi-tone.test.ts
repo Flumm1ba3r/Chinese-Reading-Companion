@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Story } from '../../src/schemas/story.schema';
 import { sampleStory } from '../../src/test/fixtures';
 import { normaliseYiTones } from './yi-tone';
-import { onlyNeutralDifferences, pinyinWarnings } from './content';
+import { pinyinWarnings } from './content';
 
 function storyWith(tokens: Story['sentences'][number]['tokens'], vocabulary: Story['vocabulary'] = []): Story {
   return { ...sampleStory(), sentences: [{ chinese: tokens.map((t) => t.text).join(''), english: 'x', tokens }], vocabulary };
@@ -50,16 +50,22 @@ describe('normaliseYiTones', () => {
 });
 
 describe('neutral-tone warnings', () => {
-  it('ignores differences where the story uses a neutral tone', () => {
-    expect(onlyNeutralDifferences('wǎn shang', 'wǎn shàng')).toBe(true);
-    expect(onlyNeutralDifferences('duì bu qǐ', 'duì bù qǐ')).toBe(true);
-    expect(onlyNeutralDifferences('wǎn shāng', 'wǎn shàng')).toBe(false);
+  it('stays quiet for neutral tones listed in CC-CEDICT', () => {
+    const quiet = storyWith([
+      { text: '晚上', pinyin: 'wǎn shang' },
+      { text: '消息', pinyin: 'xiāo xi' },
+      { text: '对不起', pinyin: 'duì bu qǐ' },
+    ]);
+    expect(pinyinWarnings(quiet)).toEqual([]);
   });
 
-  it('still warns about a real tone disagreement', () => {
-    const quiet = storyWith([{ text: '晚上', pinyin: 'wǎn shang' }, { text: '知道', pinyin: 'zhī dao' }]);
-    expect(pinyinWarnings(quiet)).toEqual([]);
-    const wrong = storyWith([{ text: '晚上', pinyin: 'wǎn shāng' }]);
-    expect(pinyinWarnings(wrong)).toHaveLength(1);
+  it('keeps a warning when the neutral tone is not the dictionary form', () => {
+    // CC-CEDICT lists 知道 as zhī dào; the spoken neutral tone is common but is reported for a person to judge.
+    expect(pinyinWarnings(storyWith([{ text: '知道', pinyin: 'zhī dao' }]))).toHaveLength(1);
+  });
+
+  it('still warns when a tone mark is missing or wrong', () => {
+    expect(pinyinWarnings(storyWith([{ text: '商量', pinyin: 'shang liang' }]))).toHaveLength(1);
+    expect(pinyinWarnings(storyWith([{ text: '晚上', pinyin: 'wǎn shāng' }]))).toHaveLength(1);
   });
 });

@@ -35,14 +35,17 @@ export function normaliseYiTones(story: Story): number {
       token.pinyinNote = token.pinyinNote ? `${token.pinyinNote} ${notes.join(' ')}` : notes.join(' ');
     });
   }
-  for (const v of story.vocabulary) {
-    if (v.word.includes('一')) {
-      const parts = syllables(v.pinyin);
-      const chars = [...v.word];
-      if (parts.length === chars.length) v.pinyin = parts.map((p, i) => (chars[i] === '一' && YI_SPOKEN.test(p) ? 'yī' : p)).join(' ');
-    }
-  }
+  for (const v of story.vocabulary) v.pinyin = restoreYi(v.word, v.pinyin);
   return changed;
+}
+
+/** The pinyin of a word with the dictionary tone of 一 restored (一边 "yì biān" → "yī biān"). */
+export function restoreYi(word: string, pinyin: string): string {
+  if (!word.includes('一')) return pinyin;
+  const parts = syllables(pinyin);
+  const chars = [...word];
+  if (parts.length !== chars.length) return pinyin;
+  return parts.map((p, i) => (chars[i] === '一' && YI_SPOKEN.test(p) ? 'yī' : p)).join(' ');
 }
 
 function nextSyllable(tokens: Token[], tokenIndex: number, charIndex: number): { char: string; syllable: string } | undefined {
