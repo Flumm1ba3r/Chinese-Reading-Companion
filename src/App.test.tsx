@@ -72,6 +72,14 @@ describe('App', () => {
     expect(window.location.hash).toBe('#/explore');
   });
 
+  it('hides the sample once a generated story is published, but still opens it by link', async () => {
+    const m = JSON.parse(JSON.stringify((await import('./test/fixtures')).manifest()));
+    m.stories.unshift({ ...m.stories[0], id: 'real-story', file: 'stories/real-story.json', title: '真故事', isFixture: undefined });
+    renderAt('#/explore', contentFetch({ 'manifest.json': () => new Response(JSON.stringify(m)) }));
+    expect(await screen.findByText('真故事')).toBeInTheDocument();
+    expect(screen.queryByText('有一点辣')).not.toBeInTheDocument();
+  });
+
   it('lists learning paths with their story counts', async () => {
     renderAt('#/paths');
     expect(await screen.findByText('At the restaurant')).toBeInTheDocument();

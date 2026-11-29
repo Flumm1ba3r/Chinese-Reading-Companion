@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useManifest } from '../content/hooks';
+import { listedStories } from '../content/api';
 import { EmptyState, ErrorMessage, Loading, PageTitle } from '../components/Status';
 import { StoryCard } from '../components/StoryCard';
 import { TOPICS, type TopicId } from '../schemas/topics';
@@ -15,8 +16,9 @@ export function ExplorePage() {
       {manifest.status === 'error' && <ErrorMessage error={manifest.error} onRetry={manifest.retry} />}
       {manifest.status === 'ready' &&
         (() => {
-          const available = new Set(manifest.data.stories.map((s) => s.topic));
-          const stories = manifest.data.stories.filter((s) => topic === 'all' || s.topic === topic);
+          const listed = listedStories(manifest.data);
+          const available = new Set(listed.map((s) => s.topic));
+          const stories = listed.filter((s) => topic === 'all' || s.topic === topic);
           return (
             <>
               <div role="group" aria-label="Filter by topic" className="mb-5 flex flex-wrap gap-2">

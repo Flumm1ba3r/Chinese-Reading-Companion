@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ContentError, contentUrl, latestStory, loadManifest, loadPaths, loadStory, storiesInPath } from './api';
+import { ContentError, contentUrl, latestStory, listedStories, loadManifest, loadPaths, loadStory, storiesInPath } from './api';
 import { contentFetch, manifest } from '../test/fixtures';
 import type { ManifestEntry } from '../schemas/story.schema';
 
@@ -62,6 +62,16 @@ describe('content loading', () => {
     expect(latestStory(m)?.id).toBe('real');
     expect(latestStory({ ...m, stories: [m.stories[0]!] })?.id).toBe('sample');
     expect(latestStory({ ...m, stories: [] })).toBeUndefined();
+  });
+
+  it('lists the sample only until a generated story exists, also in paths', () => {
+    const sample = entry({ id: 'sample', isFixture: true, pathId: 'p', pathStep: 1 });
+    const onlySample = { schemaVersion: 1 as const, updatedAt: '2026-01-02T00:00:00Z', stories: [sample] };
+    expect(listedStories(onlySample).map((s) => s.id)).toEqual(['sample']);
+    expect(storiesInPath(onlySample, 'p').map((s) => s.id)).toEqual(['sample']);
+    const both = { ...onlySample, stories: [entry({ id: 'real', pathId: 'p', pathStep: 1 }), sample] };
+    expect(listedStories(both).map((s) => s.id)).toEqual(['real']);
+    expect(storiesInPath(both, 'p').map((s) => s.id)).toEqual(['real']);
   });
 
   it('orders path stories by step', () => {
