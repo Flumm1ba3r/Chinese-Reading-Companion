@@ -207,7 +207,14 @@ export const CharacterDictionarySchema = z.object({
   license: z.string(),
   characters: z.record(
     z.string(),
-    z.array(z.object({ pinyin: z.string().min(1), meanings: z.array(z.string().min(1)).min(1) })).min(1),
+    z.array(
+      z.object({
+        pinyin: z.string().min(1),
+        meanings: z.array(z.string().min(1)).min(1),
+        /** Measure words (classifiers) used with the character as a noun, e.g. 饼 → 张 (zhāng). */
+        measureWords: z.array(z.string().min(1)).optional(),
+      }),
+    ).min(1),
   ),
 });
 export type CharacterDictionary = z.infer<typeof CharacterDictionarySchema>;
