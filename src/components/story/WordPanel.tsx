@@ -75,10 +75,14 @@ function CharacterView({ story, token, char, syllable }: { story: Story; token: 
     <>
       {multiChar && (
         <Section title={`In ${token.text}`}>
-          <p>
-            {syllable && <span className="mr-2 text-stone-600 dark:text-stone-400">{syllable}</span>}
-            {role ? role.meaning : <span className="text-stone-600 dark:text-stone-400">No breakdown for this word.</span>}
-          </p>
+          {role ? (
+            <p>
+              {syllable && <span className="mr-2 text-stone-600 dark:text-stone-400">{syllable}</span>}
+              {role.meaning}
+            </p>
+          ) : (
+            syllable && <p className="text-stone-600 dark:text-stone-400">Read {syllable} here.</p>
+          )}
         </Section>
       )}
       {entry ? (
@@ -150,6 +154,11 @@ function DictionaryEntry({ char, syllable }: { char: string; syllable?: string }
                 <span className="ml-2 text-xs text-accent-700 dark:text-accent-100">reading used here</span>
               )}
               <span className="block text-sm">{r.meanings.join('; ')}</span>
+              {r.measureWords && (
+                <span className="block text-xs text-stone-600 dark:text-stone-400">
+                  Measure word{r.measureWords.length > 1 ? 's' : ''}: <span lang="zh-CN" className="hanzi">{r.measureWords.join(', ')}</span>
+                </span>
+              )}
             </li>
           ))}
         </ul>

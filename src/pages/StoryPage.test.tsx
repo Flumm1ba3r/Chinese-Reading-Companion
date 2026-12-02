@@ -98,6 +98,20 @@ describe('story reading', () => {
     expect(screen.getByRole('note')).toHaveTextContent('differs from the HSK word list (list: jǐn zhāng)');
   });
 
+  it('explains words in the title too', async () => {
+    const user = await openStory();
+    const title = screen.getByRole('heading', { level: 1, name: '有一点辣' });
+    await user.click(within(title).getByRole('button', { name: '辣, là' }));
+    expect(screen.getByRole('dialog')).toHaveTextContent('spicy; hot (taste)');
+  });
+
+  it('shows measure words from the dictionary separately', async () => {
+    const user = await openStory();
+    await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '米饭, mǐ fàn' })[0]!);
+    await user.click(screen.getByRole('button', { name: 'Character 饭, fàn' }));
+    expect(await screen.findByText(/Measure words?:/)).toHaveTextContent('碗 (wǎn)');
+  });
+
   it('shows a quick gloss for words that are not target vocabulary', async () => {
     const user = await openStory();
     await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '北京, Běi jīng' })[0]!);

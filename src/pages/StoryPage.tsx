@@ -1,6 +1,7 @@
 import { useCallback, useState } from 'react';
 import { useLearningData, type NewWord, type StoryRef } from '../data/LearningDataContext';
 import { WordActions } from '../components/story/WordActions';
+import { StoryTitle } from '../components/story/StoryTitle';
 import { hskLabel } from '../components/story/WordPanel';
 import { useManifest, useStory } from '../content/hooks';
 import { ErrorMessage, Loading } from '../components/Status';
@@ -113,9 +114,7 @@ export function StoryPage({ id }: { id: string }) {
         <Icon name="back" className="size-4" /> Back
       </a>
       <header className="mb-5">
-        <h1 lang="zh-CN" className="hanzi text-3xl font-semibold">
-          {s.title}
-        </h1>
+        <StoryTitle story={s} onSelect={(token) => setSelection({ token, sentenceEnglish: s.titleEnglish, sentence: s.title })} />
         <p className="mt-1 text-stone-600 dark:text-stone-400">
           {s.titlePinyin} · {s.titleEnglish} · {formatDate(s.date)}
         </p>
