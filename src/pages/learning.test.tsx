@@ -51,6 +51,22 @@ describe('learning data', () => {
     });
   });
 
+  it('saves a single character from a word breakdown as its own card', async () => {
+    const { user } = await renderAt(STORY);
+    await screen.findByRole('heading', { level: 1, name: '有一点辣' });
+    await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '米饭, mǐ fàn' })[0]!);
+    await user.click(screen.getByRole('button', { name: 'Character 饭, fàn' }));
+    await user.click(await within(screen.getByRole('dialog')).findByRole('button', { name: 'Save character' }));
+    await within(screen.getByRole('dialog')).findByText(/In your review list/);
+    await waitFor(async () => {
+      const store = await LearningStore.open();
+      const data = await store.loadAll();
+      store.close();
+      expect(data.words.map((w) => w.id)).toEqual(['饭|fàn']);
+      expect(data.words[0]!.meaning).toMatch(/rice|meal/);
+    });
+  });
+
   it('marks a word as known and removes it after confirmation', async () => {
     const { user } = await renderAt(STORY);
     await saveWordFromStory(user, '紧张, jǐn zhāng');

@@ -23,11 +23,16 @@ const VIEWS = ['chinese', 'pinyin', 'english', 'learning'] as const;
 type Selection = { token: Token; sentenceEnglish: string; sentence?: string; ref?: TokenRef };
 
 /** What gets saved to the learner's collection for a tapped word. */
+function selectionSource(story: Story, selection: Selection): NewWord['source'] {
+  const vocab = story.vocabulary.find((v) => v.word === selection.token.vocab);
+  const sentence = selection.sentence ?? story.sentences.find((s) => s.chinese.includes(vocab?.word ?? selection.token.text))?.chinese ?? '';
+  return { storyId: story.id, storyTitle: story.title, sentence, sentenceEnglish: selection.sentenceEnglish };
+}
+
 export function wordToSave(story: Story, selection: Selection): NewWord | null {
   const { token } = selection;
   const vocab = story.vocabulary.find((v) => v.word === token.vocab);
-  const sentence = selection.sentence ?? story.sentences.find((s) => s.chinese.includes(vocab?.word ?? token.text))?.chinese ?? '';
-  const source = { storyId: story.id, storyTitle: story.title, sentence, sentenceEnglish: selection.sentenceEnglish };
+  const source = selectionSource(story, selection);
   if (vocab) {
     return {
       word: vocab.word,
@@ -191,6 +196,9 @@ export function StoryPage({ id }: { id: string }) {
           sentenceEnglish={selection.sentenceEnglish}
           onClose={closePanel}
           actions={toSave ? <WordActions word={toSave} /> : undefined}
+          characterActions={(c) => (
+            <WordActions kind="character" word={{ word: c.char, pinyin: c.pinyin, meaning: c.meaning, source: selectionSource(s, selection) }} />
+          )}
         />
       )}
     </article>

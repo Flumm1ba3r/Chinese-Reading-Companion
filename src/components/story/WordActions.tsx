@@ -8,7 +8,7 @@ const primary = `${button} border-accent-600 bg-accent-600 text-white hover:bg-a
 const secondary = `${button} border-stone-300 hover:bg-stone-100 dark:border-stone-700 dark:hover:bg-stone-800`;
 
 /** Save / known / review controls for a word, shown at the bottom of the word panel. */
-export function WordActions({ word }: { word: NewWord }) {
+export function WordActions({ word, kind = 'word' }: { word: NewWord; kind?: 'word' | 'character' }) {
   const { data, saveWord, setWordStatus } = useLearningData();
   const saved = data.words.find((w) => w.id === wordId(word.word, word.pinyin));
 
@@ -16,7 +16,7 @@ export function WordActions({ word }: { word: NewWord }) {
     return (
       <div className="flex flex-wrap gap-2">
         <button type="button" className={primary} onClick={() => void saveWord(word, 'learning')}>
-          Save word
+          Save {kind}
         </button>
         <button type="button" className={secondary} onClick={() => void saveWord(word, 'known')}>
           I know this
