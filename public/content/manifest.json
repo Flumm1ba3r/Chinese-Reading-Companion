@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T12:59:54.090Z",
+  "updatedAt": "2026-12-04T02:46:12.718Z",
   "stories": [
+    {
+      "id": "2026-12-04-culture-social",
+      "date": "2026-12-04",
+      "file": "stories/2026-12-04-culture-social.json",
+      "title": "龙舟赛",
+      "titleEnglish": "The Dragon Boat Race",
+      "topic": "culture-social",
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 230,
+      "generatedAt": "2026-12-04T02:46:12.718Z"
+    },
     {
       "id": "2026-11-29-food",
       "date": "2026-11-29",
