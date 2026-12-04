@@ -11,7 +11,7 @@ import type { GeneratedStory } from './generation-schema';
 import { lookupHsk } from './hsk';
 import { chooseTopic, planStory } from './plan';
 import { chooseScenario, SCENARIOS } from './scenarios';
-import { levelGuidance, userPrompt } from './prompt';
+import { levelGuidance, PROMPT_VERSION, userPrompt } from './prompt';
 
 /** The sample story in the shape the model returns. */
 function asGenerated(story: Story = sampleStory()): GeneratedStory {
@@ -142,7 +142,7 @@ describe('assembling a generated story', () => {
     expect(story?.id).toBe('2026-12-02-food');
     const zuihou = story?.vocabulary.find((v) => v.word === '最后');
     expect(zuihou).toMatchObject({ hskLevel: lookupHsk('最后')!.level, hskSource: 'list', introduction: 'new' });
-    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: '3', scenario: plan.scenario });
+    expect(story?.generationMetadata).toMatchObject({ source: 'generated', model: 'test-model', promptVersion: PROMPT_VERSION, scenario: plan.scenario });
     expect(story?.isFixture).toBeUndefined();
   });
 
@@ -275,6 +275,21 @@ describe('generate', () => {
     const model = fakeModel(ok);
     await generate({ date: '2026-12-02', topic: 'food', level: 4.5, dryRunOut: path.join(await tempContent(), '..', `dry-${Date.now()}-l.json`), model, contentDir: await tempContent() });
     expect(model.prompts[0]).toContain('Learner level: about HSK 4.5.');
+  });
+
+  it('asks for a rewrite when the title is above the level, and keeps the story on the last attempt', async () => {
+    const hard = { ...asGenerated(), title: '龙舟赛' };
+    const retry = fakeModel({ ok: true, story: hard, model: 'm' }, ok);
+    expect(await generate({ date: '2026-12-02', topic: 'food', model: retry, contentDir: await tempContent() })).toMatchObject({ status: 'written' });
+    expect(retry.prompts[1]).toContain('the title uses words above HSK 4: 龙舟');
+
+    const dir = await tempContent();
+    const always = fakeModel({ ok: true, story: hard, model: 'm' });
+    const outcome = await generate({ date: '2026-12-02', topic: 'food', model: always, contentDir: dir });
+    expect(always.prompts).toHaveLength(3);
+    expect(outcome).toMatchObject({ status: 'written' });
+    const saved = JSON.parse(await readFile((outcome as { file: string }).file, 'utf8'));
+    expect(saved.generationMetadata.warnings.some((w: string) => w.includes('龙舟'))).toBe(true);
   });
 
   it('rejects a level outside 1 to 6', async () => {
