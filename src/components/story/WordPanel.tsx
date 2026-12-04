@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { BottomSheet } from '../BottomSheet';
 import { isHan } from '../../schemas/story.checks';
-import type { Example, Story, Token, Vocabulary } from '../../schemas/story.schema';
+import type { CharacterDictionary, Example, Story, Token, Vocabulary } from '../../schemas/story.schema';
 import { pairCharacters, sandhiHints } from '../../domain/pinyin';
 import { useCharacterDictionary } from '../../content/hooks';
 
@@ -45,6 +45,35 @@ export function ExampleBlock({ example }: { example: Example }) {
       <p className="text-sm">{example.english}</p>
     </div>
   );
+}
+
+export interface CharacterToSave {
+  char: string;
+  pinyin: string;
+  meaning: string;
+}
+
+/**
+ * The dictionary reading and meanings of a character, for saving it as its own review card. The reading
+ * used in the word comes first; a neutral tone in the word (子 in 饺子, zi) falls back to the dictionary
+ * reading (zǐ).
+ */
+export function characterToSave(
+  story: Story,
+  token: Token,
+  char: string,
+  syllable: string | undefined,
+  dictionary: CharacterDictionary | undefined,
+): CharacterToSave | null {
+  const here = syllable?.toLowerCase();
+  const entry = story.characters.find((c) => c.character === char);
+  const readings = dictionary?.characters[char] ?? [];
+  const reading = readings.find((r) => r.pinyin.toLowerCase() === here) ?? readings[0];
+  const pinyin = entry?.pinyin.find((p) => p.toLowerCase() === here) ?? (readings.some((r) => r.pinyin.toLowerCase() === here) ? here : undefined) ?? entry?.pinyin[0] ?? reading?.pinyin ?? syllable;
+  if (!pinyin) return null;
+  const role = story.vocabulary.find((v) => v.word === token.vocab)?.characterBreakdown?.find((b) => b.character === char);
+  const meaning = entry ? entry.meanings.slice(0, 3).join('; ') : reading ? reading.meanings.slice(0, 3).join('; ') : (role?.meaning ?? '');
+  return { char, pinyin, meaning };
 }
 
 function PronunciationNotes({ token }: { token: Token }) {
@@ -255,6 +284,30 @@ function WordView({
   );
 }
 
+/**
+ * Save controls for a character the story has no entry for. Mounted only in the character view, so the
+ * dictionary is fetched only once a character is opened (the entry above needs it then anyway). Waits for it
+ * so the card gets its meaning; saves without one if it failed to load.
+ */
+function DictionaryCharacterActions({
+  story,
+  token,
+  char,
+  syllable,
+  render,
+}: {
+  story: Story;
+  token: Token;
+  char: string;
+  syllable?: string;
+  render: (character: CharacterToSave) => ReactNode;
+}) {
+  const dictionary = useCharacterDictionary();
+  if (dictionary.status === 'loading') return null;
+  const character = characterToSave(story, token, char, syllable, dictionary.status === 'ready' ? dictionary.data : undefined);
+  return character ? render(character) : null;
+}
+
 /** Explanation panel for a tapped word, with a drill-down into its characters. */
 export function WordPanel({
   story,
@@ -262,17 +315,29 @@ export function WordPanel({
   sentenceEnglish,
   onClose,
   actions,
+  characterActions,
 }: {
   story: Story;
   token: Token;
   sentenceEnglish: string;
   onClose: () => void;
   actions?: ReactNode;
+  /** Controls shown under a single character of a longer word, e.g. to save the character for review. */
+  characterActions?: (character: CharacterToSave) => ReactNode;
 }) {
   const chars = pairCharacters(token.text, token.pinyin);
   // A single-character word goes straight to its character details below the word details.
   const [charIndex, setCharIndex] = useState<number | null>(null);
   const selectedChar = charIndex === null ? null : chars[charIndex];
+  const footer =
+    selectedChar && characterActions ? (
+      story.characters.some((c) => c.character === selectedChar.char) ? (
+        // The story has its own entry for this character: no dictionary needed.
+        characterActions(characterToSave(story, token, selectedChar.char, selectedChar.syllable, undefined)!)
+      ) : (
+        <DictionaryCharacterActions story={story} token={token} char={selectedChar.char} syllable={selectedChar.syllable} render={characterActions} />
+      )
+    ) : undefined;
 
   const title = selectedChar ? (
     <div className="flex items-center gap-2">
@@ -302,7 +367,7 @@ export function WordPanel({
   );
 
   return (
-    <BottomSheet open title={title} onClose={onClose} footer={selectedChar ? undefined : actions}>
+    <BottomSheet open title={title} onClose={onClose} footer={selectedChar ? footer : actions}>
       {selectedChar ? (
         <CharacterView story={story} token={token} char={selectedChar.char} syllable={selectedChar.syllable} />
       ) : (
