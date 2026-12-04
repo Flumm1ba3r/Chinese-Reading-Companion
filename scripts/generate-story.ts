@@ -2,7 +2,7 @@
  * Generates, validates and publishes one new story. Every run adds a story (there is no once-a-day limit),
  * dated today in the configured time zone.
  *
- *   npm run generate -- [--topic <id>] [--dry-run --out <file>]
+ *   npm run generate -- [--topic <id>] [--level <1-6>] [--dry-run --out <file>]
  *
  * Needs ANTHROPIC_API_KEY in the environment (GitHub Actions secret). Optional CLAUDE_MODEL picks the model.
  */
@@ -26,6 +26,8 @@ export interface GenerateOptions {
   /** For tests and local use; the workflow always uses today. */
   date?: string;
   topic?: TopicId;
+  /** HSK level for this story only; otherwise targetLevel from config/generation.json. */
+  level?: number;
   dryRunOut?: string;
   model: StoryModel;
   now?: Date;
@@ -40,6 +42,10 @@ export function uniqueId(base: string, taken: Set<string>): string {
   for (let n = 2; ; n++) if (!taken.has(`${base}-${n}`)) return `${base}-${n}`;
 }
 
+export function isValidLevel(level: number): boolean {
+  return Number.isFinite(level) && level >= 1 && level <= 6;
+}
+
 function isRealDate(date: string): boolean {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
   const d = new Date(`${date}T00:00:00Z`);
@@ -49,7 +55,9 @@ function isRealDate(date: string): boolean {
 export async function generate(options: GenerateOptions): Promise<GenerateOutcome> {
   const contentDir = options.contentDir ?? CONTENT_DIR;
   const storiesDir = options.contentDir ? path.join(contentDir, 'stories') : STORIES_DIR;
-  const config = await loadConfig();
+  const loadedConfig = await loadConfig();
+  if (options.level !== undefined && !isValidLevel(options.level)) return { status: 'failed', reason: `invalid level "${options.level}" (use 1 to 6)` };
+  const config = options.level === undefined ? loadedConfig : { ...loadedConfig, targetLevel: options.level };
   const now = options.now ?? new Date();
   const date = options.date ?? todayIn(config.timeZone, now);
   if (!isRealDate(date)) return { status: 'failed', reason: `invalid date "${date}"` };
@@ -107,6 +115,7 @@ async function main() {
     options: {
       date: { type: 'string' },
       topic: { type: 'string' },
+      level: { type: 'string' },
       'dry-run': { type: 'boolean', default: false },
       out: { type: 'string' },
     },
@@ -117,6 +126,12 @@ async function main() {
     console.error(`Unknown topic "${topic}". Use one of: ${TOPIC_IDS.join(', ')}`);
     process.exit(1);
   }
+  const levelText = values.level?.trim() || undefined;
+  const level = levelText === undefined ? undefined : Number(levelText);
+  if (level !== undefined && !isValidLevel(level)) {
+    console.error(`Invalid level "${levelText}". Use a number from 1 to 6, e.g. 3 or 3.5.`);
+    process.exit(1);
+  }
   if (!process.env.ANTHROPIC_API_KEY) {
     console.error('ANTHROPIC_API_KEY is not set. Add it as a GitHub Actions secret (Settings → Secrets and variables → Actions).');
     process.exit(1);
@@ -125,6 +140,7 @@ async function main() {
   const outcome = await generate({
     date,
     topic: topic as TopicId | undefined,
+    level,
     dryRunOut: values['dry-run'] ? (values.out ?? 'generated/dry-run-story.json') : undefined,
     model: anthropicModel(modelId),
   });

@@ -265,6 +265,18 @@ describe('generate', () => {
     expect(JSON.parse(await readFile(out, 'utf8')).id).toBe('2026-12-02-food');
   });
 
+  it('uses a level chosen for this run instead of the configured one', async () => {
+    const model = fakeModel(ok);
+    await generate({ date: '2026-12-02', topic: 'food', level: 4.5, dryRunOut: path.join(await tempContent(), '..', `dry-${Date.now()}-l.json`), model, contentDir: await tempContent() });
+    expect(model.prompts[0]).toContain('Learner level: about HSK 4.5.');
+  });
+
+  it('rejects a level outside 1 to 6', async () => {
+    const model = fakeModel(ok);
+    expect(await generate({ date: '2026-12-02', level: 7, model, contentDir: await tempContent() })).toMatchObject({ status: 'failed' });
+    expect(model.prompts).toHaveLength(0);
+  });
+
   it('rejects an invalid date', async () => {
     expect(await generate({ date: '2026-02-30', model: fakeModel(ok), contentDir: await tempContent() })).toMatchObject({ status: 'failed' });
   });
