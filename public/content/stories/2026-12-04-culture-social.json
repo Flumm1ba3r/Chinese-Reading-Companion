@@ -1,0 +1,1371 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-04-culture-social",
+  "date": "2026-12-04",
+  "title": "龙舟赛",
+  "titlePinyin": "Lóng zhōu sài",
+  "titleEnglish": "The Dragon Boat Race",
+  "topic": "culture-social",
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "端午节那天，河边特别热闹。",
+      "english": "On the Dragon Boat Festival, the riverside was very lively.",
+      "tokens": [
+        {
+          "text": "端午节",
+          "pinyin": "duān wǔ jié",
+          "gloss": "Dragon Boat Festival"
+        },
+        {
+          "text": "那天",
+          "pinyin": "nà tiān",
+          "gloss": "that day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "河边",
+          "pinyin": "hé biān",
+          "gloss": "riverside"
+        },
+        {
+          "text": "特别",
+          "pinyin": "tè bié",
+          "gloss": "very, especially"
+        },
+        {
+          "text": "热闹",
+          "pinyin": "rè nao",
+          "gloss": "lively, busy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "公司组织了龙舟比赛，人们在岸边一边吃粽子，一边大声加油。",
+      "english": "The company organised a dragon boat race, and people on the bank ate zongzi and cheered loudly at the same time.",
+      "tokens": [
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company"
+        },
+        {
+          "text": "组织",
+          "pinyin": "zǔ zhī",
+          "gloss": "to organise"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "龙舟",
+          "pinyin": "lóng zhōu",
+          "gloss": "dragon boat"
+        },
+        {
+          "text": "比赛",
+          "pinyin": "bǐ sài",
+          "gloss": "race, competition",
+          "vocab": "比赛"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rén men",
+          "gloss": "people"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "岸边",
+          "pinyin": "àn biān",
+          "gloss": "riverbank"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "pinyinNote": "一 is read yì before the first-tone 边 when spoken."
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "to eat"
+        },
+        {
+          "text": "粽子",
+          "pinyin": "zòng zi",
+          "gloss": "zongzi, rice dumpling"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "pinyinNote": "一 is read yì before the first-tone 边 when spoken."
+        },
+        {
+          "text": "大声",
+          "pinyin": "dà shēng",
+          "gloss": "loudly"
+        },
+        {
+          "text": "加油",
+          "pinyin": "jiā yóu",
+          "gloss": "cheer on, come on"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "很多孩子也跑来看。",
+      "english": "Many children also came running over to watch.",
+      "tokens": [
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "many"
+        },
+        {
+          "text": "孩子",
+          "pinyin": "hái zi",
+          "gloss": "child"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "gloss": "also"
+        },
+        {
+          "text": "跑来",
+          "pinyin": "pǎo lai",
+          "gloss": "run over"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to watch"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小雨第一次参加比赛，心里有点紧张。",
+      "english": "Xiao Yu was taking part in a race for the first time, and felt a little nervous.",
+      "tokens": [
+        {
+          "text": "小雨",
+          "pinyin": "Xiǎo Yǔ",
+          "gloss": "Xiao Yu (name)"
+        },
+        {
+          "text": "第一次",
+          "pinyin": "dì yī cì",
+          "gloss": "for the first time"
+        },
+        {
+          "text": "参加",
+          "pinyin": "cān jiā",
+          "gloss": "to take part in"
+        },
+        {
+          "text": "比赛",
+          "pinyin": "bǐ sài",
+          "gloss": "race, competition",
+          "vocab": "比赛"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "心里",
+          "pinyin": "xīn li",
+          "gloss": "in one's heart, inside"
+        },
+        {
+          "text": "有点",
+          "pinyin": "yǒu diǎn",
+          "gloss": "a bit"
+        },
+        {
+          "text": "紧张",
+          "pinyin": "jǐn zhāng",
+          "gloss": "nervous, tense",
+          "vocab": "紧张"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "队长老王说：“我们队缺一个人，你能来吗？”",
+      "english": "Team captain Lao Wang said, “We are short one person. Can you come?”",
+      "tokens": [
+        {
+          "text": "队长",
+          "pinyin": "duì zhǎng",
+          "gloss": "team captain"
+        },
+        {
+          "text": "老王",
+          "pinyin": "Lǎo Wáng",
+          "gloss": "Lao Wang (name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we, us"
+        },
+        {
+          "text": "队",
+          "pinyin": "duì",
+          "gloss": "team"
+        },
+        {
+          "text": "缺",
+          "pinyin": "quē",
+          "gloss": "to be short of"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one",
+          "pinyinNote": "一 is read yí before the fourth-tone 个 when spoken."
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "person"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "能",
+          "pinyin": "néng",
+          "gloss": "can"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "gloss": "(question particle)"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小雨想了想，说：“我没划过船，不过我可以试试。”",
+      "english": "Xiao Yu thought for a moment and said, “I have never rowed a boat, but I can give it a try.”",
+      "tokens": [
+        {
+          "text": "小雨",
+          "pinyin": "Xiǎo Yǔ",
+          "gloss": "Xiao Yu (name)"
+        },
+        {
+          "text": "想了想",
+          "pinyin": "xiǎng le xiǎng",
+          "gloss": "to think it over"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I, me"
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "gloss": "not (negation of past experience)"
+        },
+        {
+          "text": "划过",
+          "pinyin": "huá guo",
+          "gloss": "have rowed before"
+        },
+        {
+          "text": "船",
+          "pinyin": "chuán",
+          "gloss": "boat"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "不过",
+          "pinyin": "bù guò",
+          "gloss": "but",
+          "pinyinNote": "不 is read bú here because the next syllable is fourth tone."
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I, me"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kě yǐ",
+          "gloss": "can, may"
+        },
+        {
+          "text": "试试",
+          "pinyin": "shì shi",
+          "gloss": "to give it a try"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "从那天起，她每天晚上都去河边练习。",
+      "english": "From that day on, she went to the riverside to practise every evening.",
+      "tokens": [
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "gloss": "from"
+        },
+        {
+          "text": "那天",
+          "pinyin": "nà tiān",
+          "gloss": "that day"
+        },
+        {
+          "text": "起",
+          "pinyin": "qǐ",
+          "gloss": "from then on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she, her"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měi tiān",
+          "gloss": "every day"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all, every time"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "河边",
+          "pinyin": "hé biān",
+          "gloss": "riverside"
+        },
+        {
+          "text": "练习",
+          "pinyin": "liàn xí",
+          "gloss": "to practise",
+          "vocab": "练习"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "比赛开始了，鼓声响起来。",
+      "english": "The race began, and the drums started to sound.",
+      "tokens": [
+        {
+          "text": "比赛",
+          "pinyin": "bǐ sài",
+          "gloss": "race, competition",
+          "vocab": "比赛"
+        },
+        {
+          "text": "开始",
+          "pinyin": "kāi shǐ",
+          "gloss": "to begin"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "鼓声",
+          "pinyin": "gǔ shēng",
+          "gloss": "drumbeat"
+        },
+        {
+          "text": "响起来",
+          "pinyin": "xiǎng qǐ lai",
+          "gloss": "to start to sound"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小雨他们一开始落后了，她很着急。",
+      "english": "At first, Xiao Yu's team fell behind, and she was very worried.",
+      "tokens": [
+        {
+          "text": "小雨",
+          "pinyin": "Xiǎo Yǔ",
+          "gloss": "Xiao Yu (name)"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they, their team"
+        },
+        {
+          "text": "一开始",
+          "pinyin": "yī kāi shǐ",
+          "gloss": "at first",
+          "pinyinNote": "一 is read yì before the first-tone 开 when spoken."
+        },
+        {
+          "text": "落后",
+          "pinyin": "luò hòu",
+          "gloss": "to fall behind"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "worried, anxious",
+          "vocab": "着急"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "老王大声说：“不要着急，跟着鼓声一起划！”",
+      "english": "Lao Wang shouted, “Don't panic! Row together with the drumbeat!”",
+      "tokens": [
+        {
+          "text": "老王",
+          "pinyin": "Lǎo Wáng",
+          "gloss": "Lao Wang (name)"
+        },
+        {
+          "text": "大声",
+          "pinyin": "dà shēng",
+          "gloss": "loudly"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "不要",
+          "pinyin": "bù yào",
+          "gloss": "don't",
+          "pinyinNote": "不 is read bú here because the next syllable is fourth tone."
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "don't panic",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "跟着",
+          "pinyin": "gēn zhe",
+          "gloss": "to follow"
+        },
+        {
+          "text": "鼓声",
+          "pinyin": "gǔ shēng",
+          "gloss": "drumbeat"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yī qǐ",
+          "gloss": "together",
+          "pinyinNote": "一 is read yì before the third-tone 起 when spoken."
+        },
+        {
+          "text": "划",
+          "pinyin": "huá",
+          "gloss": "to row"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小雨把桨握紧，一下一下用力划。",
+      "english": "Xiao Yu gripped her oar tightly and rowed hard, stroke after stroke.",
+      "tokens": [
+        {
+          "text": "小雨",
+          "pinyin": "Xiǎo Yǔ",
+          "gloss": "Xiao Yu (name)"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object moved)"
+        },
+        {
+          "text": "桨",
+          "pinyin": "jiǎng",
+          "gloss": "oar, paddle"
+        },
+        {
+          "text": "握紧",
+          "pinyin": "wò jǐn",
+          "gloss": "to grip tightly"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一下一下",
+          "pinyin": "yī xià yī xià",
+          "gloss": "one stroke after another",
+          "pinyinNote": "一 is read yí before the fourth-tone 下 when spoken."
+        },
+        {
+          "text": "用力",
+          "pinyin": "yòng lì",
+          "gloss": "with force"
+        },
+        {
+          "text": "划",
+          "pinyin": "huá",
+          "gloss": "to row"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "岸边的人都在喊：“加油！”",
+      "english": "People on the bank were shouting, “Come on!”",
+      "tokens": [
+        {
+          "text": "岸边",
+          "pinyin": "àn biān",
+          "gloss": "riverbank"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "(progressive marker)"
+        },
+        {
+          "text": "喊",
+          "pinyin": "hǎn",
+          "gloss": "to shout"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "加油",
+          "pinyin": "jiā yóu",
+          "gloss": "come on, keep going"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "比赛结束了，他们没有得第一，但是超过了两支队。",
+      "english": "The race ended. They did not win first place, but they passed two other teams.",
+      "tokens": [
+        {
+          "text": "比赛",
+          "pinyin": "bǐ sài",
+          "gloss": "race, competition",
+          "vocab": "比赛"
+        },
+        {
+          "text": "结束",
+          "pinyin": "jié shù",
+          "gloss": "to end"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "did not"
+        },
+        {
+          "text": "得",
+          "pinyin": "dé",
+          "gloss": "to win, to get"
+        },
+        {
+          "text": "第一",
+          "pinyin": "dì yī",
+          "gloss": "first place"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "超过",
+          "pinyin": "chāo guò",
+          "gloss": "to pass, to overtake",
+          "vocab": "超过"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "两",
+          "pinyin": "liǎng",
+          "gloss": "two"
+        },
+        {
+          "text": "支",
+          "pinyin": "zhī",
+          "gloss": "(measure word for teams)"
+        },
+        {
+          "text": "队",
+          "pinyin": "duì",
+          "gloss": "team"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小雨高兴地说：“虽然我们没有赢，但是大家一直在努力，这就很好了。”",
+      "english": "Xiao Yu said happily, “Although we did not win, everyone has kept working hard, and that is already very good.”",
+      "tokens": [
+        {
+          "text": "小雨",
+          "pinyin": "Xiǎo Yǔ",
+          "gloss": "Xiao Yu (name)"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāo xìng",
+          "gloss": "happy"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "gloss": "(adverb particle)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "虽然",
+          "pinyin": "suī rán",
+          "gloss": "although"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "did not"
+        },
+        {
+          "text": "赢",
+          "pinyin": "yíng",
+          "gloss": "to win"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yī zhí",
+          "gloss": "all along, continuously",
+          "pinyinNote": "一 is read yì before the second-tone 直 when spoken."
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "(progressive marker)"
+        },
+        {
+          "text": "努力",
+          "pinyin": "nǔ lì",
+          "gloss": "to work hard",
+          "vocab": "努力"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "gloss": "this"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "already, then"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "good"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "老王笑着说：“明年我们再一起来。”",
+      "english": "Lao Wang said with a smile, “Let's come together again next year.”",
+      "tokens": [
+        {
+          "text": "老王",
+          "pinyin": "Lǎo Wáng",
+          "gloss": "Lao Wang (name)"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "明年",
+          "pinyin": "míng nián",
+          "gloss": "next year"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "again"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yī qǐ",
+          "gloss": "together",
+          "pinyinNote": "一 is read yì before the third-tone 起 when spoken."
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "On the Dragon Boat Festival, the riverside was very lively. The company organised a dragon boat race, and people on the bank ate zongzi and cheered loudly at the same time. Many children also came running over to watch. Xiao Yu was taking part in a race for the first time, and felt a little nervous.\n\nTeam captain Lao Wang said, “We are short one person. Can you come?” Xiao Yu thought for a moment and said, “I have never rowed a boat, but I can give it a try.” From that day on, she went to the riverside to practise every evening.\n\nThe race began, and the drums started to sound. At first, Xiao Yu's team fell behind, and she was very worried. Lao Wang shouted, “Don't panic! Row together with the drumbeat!” Xiao Yu gripped her oar tightly and rowed hard, stroke after stroke. People on the bank were shouting, “Come on!”\n\nThe race ended. They did not win first place, but they passed two other teams. Xiao Yu said happily, “Although we did not win, everyone has kept working hard, and that is already very good.” Lao Wang said with a smile, “Let's come together again next year.”",
+  "vocabulary": [
+    {
+      "word": "比赛",
+      "pinyin": "bǐ sài",
+      "meaning": "competition, match; to compete",
+      "partOfSpeech": "noun, verb",
+      "contextMeaning": "the dragon boat race that the company holds by the river",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他明天参加篮球比赛。",
+        "pinyin": "Tā míngtiān cānjiā lánqiú bǐsài.",
+        "english": "He is taking part in a basketball match tomorrow."
+      },
+      "characterBreakdown": [
+        {
+          "character": "比",
+          "meaning": "compare"
+        },
+        {
+          "character": "赛",
+          "meaning": "competition, contest"
+        }
+      ]
+    },
+    {
+      "word": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "nervous, tense; tight, tense",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Xiao Yu feels nervous because it is her first race",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "考试前，我很紧张。",
+        "pinyin": "Kǎoshì qián, wǒ hěn jǐnzhāng.",
+        "english": "I am very nervous before the exam."
+      },
+      "characterBreakdown": [
+        {
+          "character": "紧",
+          "meaning": "tight"
+        },
+        {
+          "character": "张",
+          "meaning": "stretch, open out (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "练习",
+      "pinyin": "liàn xí",
+      "meaning": "to practise; practice, exercise",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Xiao Yu practises rowing at the riverside every evening",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我每天练习写汉字。",
+        "pinyin": "Wǒ měi tiān liànxí xiě Hànzì.",
+        "english": "I practise writing Chinese characters every day."
+      },
+      "characterBreakdown": [
+        {
+          "character": "练",
+          "meaning": "practise, train"
+        },
+        {
+          "character": "习",
+          "meaning": "practise, study"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, worried, in a hurry",
+      "partOfSpeech": "adjective, verb",
+      "contextMeaning": "the team worries when they fall behind at the start",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，我们慢慢说。",
+        "pinyin": "Bié zháojí, wǒmen mànmàn shuō.",
+        "english": "Don't worry, let's take our time and talk."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "urgent, anxious"
+        }
+      ]
+    },
+    {
+      "word": "超过",
+      "pinyin": "chāo guò",
+      "meaning": "to exceed, to surpass, to overtake",
+      "partOfSpeech": "verb",
+      "contextMeaning": "the team passes two other teams in the race",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他的成绩超过了我。",
+        "pinyin": "Tā de chéngjì chāoguò le wǒ.",
+        "english": "His results surpassed mine."
+      },
+      "characterBreakdown": [
+        {
+          "character": "超",
+          "meaning": "go beyond, exceed"
+        },
+        {
+          "character": "过",
+          "meaning": "pass, go over"
+        }
+      ]
+    },
+    {
+      "word": "努力",
+      "pinyin": "nǔ lì",
+      "meaning": "to make an effort; hardworking",
+      "partOfSpeech": "verb, adjective",
+      "contextMeaning": "everyone in the team kept working hard",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "她学习很努力。",
+        "pinyin": "Tā xuéxí hěn nǔlì.",
+        "english": "She studies very hard."
+      },
+      "characterBreakdown": [
+        {
+          "character": "努",
+          "meaning": "effort, strive"
+        },
+        {
+          "character": "力",
+          "meaning": "strength, effort"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "比",
+      "pinyin": [
+        "bǐ"
+      ],
+      "meanings": [
+        "compare",
+        "ratio",
+        "than"
+      ],
+      "commonWords": [
+        {
+          "word": "比赛",
+          "pinyin": "bǐ sài",
+          "meaning": "competition, match"
+        },
+        {
+          "word": "比较",
+          "pinyin": "bǐ jiào",
+          "meaning": "fairly, relatively; to compare"
+        },
+        {
+          "word": "比如",
+          "pinyin": "bǐ rú",
+          "meaning": "for example"
+        }
+      ]
+    },
+    {
+      "character": "赛",
+      "pinyin": [
+        "sài"
+      ],
+      "meanings": [
+        "competition",
+        "contest"
+      ],
+      "commonWords": [
+        {
+          "word": "比赛",
+          "pinyin": "bǐ sài",
+          "meaning": "competition, match"
+        },
+        {
+          "word": "赛跑",
+          "pinyin": "sài pǎo",
+          "meaning": "race (running)"
+        },
+        {
+          "word": "赛车",
+          "pinyin": "sài chē",
+          "meaning": "car race"
+        }
+      ]
+    },
+    {
+      "character": "紧",
+      "pinyin": [
+        "jǐn"
+      ],
+      "meanings": [
+        "tight",
+        "close",
+        "urgent"
+      ],
+      "commonWords": [
+        {
+          "word": "紧张",
+          "pinyin": "jǐn zhāng",
+          "meaning": "nervous, tense"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent, emergency"
+        },
+        {
+          "word": "握紧",
+          "pinyin": "wò jǐn",
+          "meaning": "to grip tightly"
+        }
+      ]
+    },
+    {
+      "character": "练",
+      "pinyin": [
+        "liàn"
+      ],
+      "meanings": [
+        "practise",
+        "train"
+      ],
+      "commonWords": [
+        {
+          "word": "练习",
+          "pinyin": "liàn xí",
+          "meaning": "to practise"
+        },
+        {
+          "word": "训练",
+          "pinyin": "xùn liàn",
+          "meaning": "to train; training"
+        },
+        {
+          "word": "练字",
+          "pinyin": "liàn zì",
+          "meaning": "to practise handwriting"
+        }
+      ]
+    },
+    {
+      "character": "超",
+      "pinyin": [
+        "chāo"
+      ],
+      "meanings": [
+        "go beyond",
+        "exceed",
+        "super"
+      ],
+      "commonWords": [
+        {
+          "word": "超过",
+          "pinyin": "chāo guò",
+          "meaning": "to exceed, to surpass"
+        },
+        {
+          "word": "超市",
+          "pinyin": "chāo shì",
+          "meaning": "supermarket"
+        },
+        {
+          "word": "超级",
+          "pinyin": "chāo jí",
+          "meaning": "super, extremely"
+        }
+      ]
+    },
+    {
+      "character": "努",
+      "pinyin": [
+        "nǔ"
+      ],
+      "meanings": [
+        "make effort, strive"
+      ],
+      "commonWords": [
+        {
+          "word": "努力",
+          "pinyin": "nǔ lì",
+          "meaning": "to make an effort; hardworking"
+        },
+        {
+          "word": "努力学习",
+          "pinyin": "nǔ lì xué xí",
+          "meaning": "to study hard"
+        },
+        {
+          "word": "努力工作",
+          "pinyin": "nǔ lì gōng zuò",
+          "meaning": "to work hard"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…，一边…",
+      "name": "two actions at the same time",
+      "explanation": "Use 一边 before each of two action verbs to show that two things happen at the same time. The subject comes before the first 一边.",
+      "usage": "Put one 一边 before each action, then add a comma between the two parts.",
+      "storyExample": {
+        "chinese": "人们在岸边一边吃粽子，一边大声加油。",
+        "pinyin": "Rénmen zài àn biān yī biān chī zòngzi, yī biān dà shēng jiā yóu.",
+        "english": "People on the bank were eating zongzi and cheering loudly at the same time."
+      },
+      "extraExample": {
+        "chinese": "他一边听音乐，一边做饭。",
+        "pinyin": "Tā yī biān tīng yīnyuè, yī biān zuò fàn.",
+        "english": "He listens to music while he cooks."
+      }
+    },
+    {
+      "pattern": "虽然…，但是…",
+      "name": "although…, but…",
+      "explanation": "Use 虽然 to admit a fact, then 但是 to introduce the contrasting main point. 虽然 starts the first clause and 但是 starts the second clause.",
+      "usage": "Use 虽然 at the start of the first clause and 但是 at the start of the second clause.",
+      "storyExample": {
+        "chinese": "虽然我们没有赢，但是大家一直在努力，这就很好了。",
+        "pinyin": "Suīrán wǒmen méiyǒu yíng, dànshì dàjiā yīzhí zài nǔlì, zhè jiù hěn hǎo le.",
+        "english": "Although we did not win, everyone has kept working hard, and that is already very good."
+      },
+      "extraExample": {
+        "chinese": "虽然天气很冷，但是他每天都去跑步。",
+        "pinyin": "Suīrán tiānqì hěn lěng, dànshì tā měi tiān dōu qù pǎo bù.",
+        "english": "Although the weather is cold, he goes running every day."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小雨为什么紧张？",
+      "questionEnglish": "Why was Xiao Yu nervous?",
+      "options": [
+        "她的船坏了。",
+        "她第一次参加比赛。",
+        "她不喜欢河边。"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The story says it was Xiao Yu's first time taking part in a race, and that she felt a little nervous (心里有点紧张)."
+    },
+    {
+      "question": "队长为什么请小雨来？",
+      "questionEnglish": "Why did the team captain ask Xiao Yu to join?",
+      "options": [
+        "因为小雨是队长。",
+        "因为小雨划船很快。",
+        "因为队里缺一个人。"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Lao Wang says 我们队缺一个人 (our team is short one person), so he invites her. The story does not say she is fast or that she is the captain."
+    },
+    {
+      "question": "比赛的结果怎么样？",
+      "questionEnglish": "How did the race turn out?",
+      "options": [
+        "他们超过了两支队，但没有得第一。",
+        "他们得了第一名。",
+        "比赛没有结束。"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The story says they did not win first place (没有得第一), but they passed two other teams (超过了两支队)."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "3",
+    "scenario": "a Dragon Boat Festival race by the river",
+    "generatedAt": "2026-12-04T02:46:12.718Z",
+    "warnings": [
+      "pinyin tone differs for \"跑来\": story \"pǎo lai\", pinyin-pro \"pǎo lái\"",
+      "pinyin tone differs for \"划过\": story \"huá guo\", pinyin-pro \"huá guò\"",
+      "pinyin tone differs for \"试试\": story \"shì shi\", pinyin-pro \"shì shì\"",
+      "pinyin tone differs for \"响起来\": story \"xiǎng qǐ lai\", pinyin-pro \"xiǎng qǐ lái\""
+    ]
+  }
+}
