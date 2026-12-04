@@ -17,6 +17,7 @@ import { assembleStory } from './lib/assemble';
 import { loadConfig, todayIn } from './lib/config';
 import { buildManifest, CONTENT_DIR, loadStories, readJson, STORIES_DIR, writeJson } from './lib/content';
 import { writeCharacterDictionary } from './lib/character-dictionary';
+import { levelProblems, levelReport } from './lib/level-check';
 import { planStory } from './lib/plan';
 import { SYSTEM_PROMPT, userPrompt } from './lib/prompt';
 
@@ -90,6 +91,17 @@ export async function generate(options: GenerateOptions): Promise<GenerateOutcom
     }
 
     const story = assembled.story;
+    // Words above the level: ask for a rewrite, except on the last attempt, where the story is kept with a
+    // warning rather than losing it.
+    const tooHard = levelProblems(levelReport(story, plan.targetLevel), plan.targetLevel);
+    if (tooHard.length > 0) {
+      for (const p of tooHard) console.log(`  level: ${p}`);
+      if (attempt < MAX_ATTEMPTS) {
+        problems = tooHard;
+        continue;
+      }
+      story.generationMetadata.warnings = [...(story.generationMetadata.warnings ?? []), ...tooHard];
+    }
     story.id = uniqueId(story.id, new Set(loaded.map((l) => l.file.replace(/\.json$/, ''))));
     if (options.dryRunOut) {
       await mkdir(path.dirname(options.dryRunOut), { recursive: true });

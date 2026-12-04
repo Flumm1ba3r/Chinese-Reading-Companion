@@ -1,6 +1,7 @@
+import { MAX_HARD_WORDS, maxWordLevel } from './level-check';
 import type { StoryPlan } from './plan';
 
-export const PROMPT_VERSION = '3';
+export const PROMPT_VERSION = '4';
 
 /** Plain-language difficulty guidance for a level on the 1.0–6.0 scale. */
 export function levelGuidance(level: number): string {
@@ -68,6 +69,7 @@ export function userPrompt(plan: StoryPlan, problems: string[] = []): string {
     `Topic: ${plan.topicLabel}.`,
     `Situation to start from: ${plan.scenario}. Build your own characters and plot around it.`,
     `Learner level: about HSK ${plan.targetLevel.toFixed(1)}. ${levelGuidance(plan.targetLevel)}`,
+    `Word limit: do not use words above HSK ${maxWordLevel(plan.targetLevel)} (HSK 2.0 list), except at most ${MAX_HARD_WORDS} that the story really needs; prefer a simpler word or a short description (for example 比赛 rather than 龙舟赛). The title must use only words up to HSK ${maxWordLevel(plan.targetLevel)}. Stories with more are rejected automatically.`,
   ];
   if (plan.path) {
     parts.push(
