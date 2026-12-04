@@ -1,4 +1,4 @@
-import { cp, mkdtemp, readdir, readFile } from 'node:fs/promises';
+import { cp, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -52,6 +52,12 @@ function published(date: string, topic: Story['topic'], extra: Partial<Story> = 
 async function tempContent() {
   const dir = await mkdtemp(path.join(os.tmpdir(), 'crc-content-'));
   await cp(path.resolve(import.meta.dirname, '../../public/content'), dir, { recursive: true });
+  // Keep only the hand-written sample, so published stories (with later dates) do not affect the tests.
+  const manifestFile = path.join(dir, 'manifest.json');
+  const manifest = JSON.parse(await readFile(manifestFile, 'utf8')) as { stories: { id: string; file: string }[] };
+  for (const s of manifest.stories.filter((s) => !s.id.startsWith('sample-'))) await rm(path.join(dir, s.file));
+  manifest.stories = manifest.stories.filter((s) => s.id.startsWith('sample-'));
+  await writeFile(manifestFile, JSON.stringify(manifest, null, 2));
   return dir;
 }
 
@@ -263,6 +269,18 @@ describe('generate', () => {
     expect(await generate({ date: '2026-12-02', topic: 'food', dryRunOut: out, model: fakeModel(ok), contentDir: dir })).toMatchObject({ status: 'written', file: out });
     expect(await readFile(path.join(dir, 'manifest.json'), 'utf8')).toBe(before);
     expect(JSON.parse(await readFile(out, 'utf8')).id).toBe('2026-12-02-food');
+  });
+
+  it('uses a level chosen for this run instead of the configured one', async () => {
+    const model = fakeModel(ok);
+    await generate({ date: '2026-12-02', topic: 'food', level: 4.5, dryRunOut: path.join(await tempContent(), '..', `dry-${Date.now()}-l.json`), model, contentDir: await tempContent() });
+    expect(model.prompts[0]).toContain('Learner level: about HSK 4.5.');
+  });
+
+  it('rejects a level outside 1 to 6', async () => {
+    const model = fakeModel(ok);
+    expect(await generate({ date: '2026-12-02', level: 7, model, contentDir: await tempContent() })).toMatchObject({ status: 'failed' });
+    expect(model.prompts).toHaveLength(0);
   });
 
   it('rejects an invalid date', async () => {

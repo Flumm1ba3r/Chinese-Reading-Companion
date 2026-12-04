@@ -21,6 +21,24 @@ on:
           - hobbies
           - culture-social
           - problem-solving
+      level:
+        description: HSK level for this story (empty = targetLevel in config/generation.json)
+        type: choice
+        required: false
+        default: ''
+        options:
+          - ''
+          - '1'
+          - '1.5'
+          - '2'
+          - '2.5'
+          - '3'
+          - '3.5'
+          - '4'
+          - '4.5'
+          - '5'
+          - '5.5'
+          - '6'
       dry_run:
         description: Test run - generate and validate, show the result in the run summary, publish nothing
         type: boolean
@@ -61,10 +79,12 @@ jobs:
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           # Inputs are passed as environment variables, never pasted into the shell command.
           INPUT_TOPIC: ${{ inputs.topic }}
+          INPUT_LEVEL: ${{ inputs.level }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
         run: |
           args=()
           [ -n "$INPUT_TOPIC" ] && args+=(--topic "$INPUT_TOPIC")
+          [ -n "$INPUT_LEVEL" ] && args+=(--level "$INPUT_LEVEL")
           [ "$INPUT_DRY_RUN" = "true" ] && args+=(--dry-run --out generated/dry-run-story.json)
           npm run generate -- "${args[@]}"
 

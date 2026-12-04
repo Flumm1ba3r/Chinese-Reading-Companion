@@ -72,7 +72,7 @@ After each story you rate its difficulty. Ratings move a *suggested* level in sm
 
 Stories are made on demand, so none is lost on days you don't read: every story stays available under Explore and in its learning path, and the Today screen suggests your newest unread story and lists the other unread ones.
 
-**To get a new story:** press **Generate a new story** on the Today screen. It opens the workflow page on GitHub; press **Run workflow** there (you can choose a topic, or leave it on automatic). About 3–5 minutes later the app shows "Your new story is ready" with a link; it checks for the story by itself while the page is open. You can generate as many stories as you like, several per day included.
+**To get a new story:** press **Generate a new story** on the Today screen. It opens the workflow page on GitHub; press **Run workflow** there (you can choose a topic and an HSK level for this one story, or leave both empty: automatic topic, level from `config/generation.json`). About 3–5 minutes later the app shows "Your new story is ready" with a link; it checks for the story by itself while the page is open. You can generate as many stories as you like, several per day included.
 
 *Why the extra step on GitHub?* The website is static and public, so it cannot hold a GitHub token or the Anthropic key: anyone could read them from the page. Starting the workflow therefore happens on GitHub, where you are signed in. The app never calls the Anthropic API and has no endpoint that can start a generation.
 
@@ -109,7 +109,7 @@ The automatic checks apply to every model, but they check **structure, not meani
 
 Edit `config/generation.json` on GitHub:
 
-- `targetLevel` – level of new stories, 1.0–6.0 (e.g. `3.2`). The app's Progress screen suggests a level from your ratings and links to this file; it cannot change it by itself, because the website has no write access to the repository.
+- `targetLevel` – level of new stories, 1.0–6.0 (e.g. `3.2`). The app's Progress screen suggests a level from your ratings and links to this file; it cannot change it by itself, because the website has no write access to the repository. To try a different level for a single story, pick it in the **level** field of *Run workflow* instead; the file is not changed.
 - `preferredTopics` – e.g. `["food", "travel"]`; empty means all topics in rotation. Topic ids: `food`, `shopping`, `travel`, `work-study`, `family-friends`, `health-routine`, `hobbies`, `culture-social`, `problem-solving`.
 - `timeZone` – IANA name such as `Europe/Berlin`; decides which date a new story gets.
 

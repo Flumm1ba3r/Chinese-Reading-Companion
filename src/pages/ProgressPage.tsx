@@ -157,6 +157,7 @@ export function LevelCard() {
           </a>{' '}
           (you need to be signed in to GitHub). New stories use the new level.
         </p>
+        <p className="mt-1">To try another level for just one story, choose it in the level field when you press Run workflow on GitHub.</p>
       </div>
     </section>
   );
