@@ -1,4 +1,4 @@
-import { cp, mkdtemp, readdir, readFile } from 'node:fs/promises';
+import { cp, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -52,6 +52,12 @@ function published(date: string, topic: Story['topic'], extra: Partial<Story> = 
 async function tempContent() {
   const dir = await mkdtemp(path.join(os.tmpdir(), 'crc-content-'));
   await cp(path.resolve(import.meta.dirname, '../../public/content'), dir, { recursive: true });
+  // Keep only the hand-written sample, so published stories (with later dates) do not affect the tests.
+  const manifestFile = path.join(dir, 'manifest.json');
+  const manifest = JSON.parse(await readFile(manifestFile, 'utf8')) as { stories: { id: string; file: string }[] };
+  for (const s of manifest.stories.filter((s) => !s.id.startsWith('sample-'))) await rm(path.join(dir, s.file));
+  manifest.stories = manifest.stories.filter((s) => s.id.startsWith('sample-'));
+  await writeFile(manifestFile, JSON.stringify(manifest, null, 2));
   return dir;
 }
 
