@@ -284,6 +284,30 @@ function WordView({
   );
 }
 
+/**
+ * Save controls for a character the story has no entry for. Mounted only in the character view, so the
+ * dictionary is fetched only once a character is opened (the entry above needs it then anyway). Waits for it
+ * so the card gets its meaning; saves without one if it failed to load.
+ */
+function DictionaryCharacterActions({
+  story,
+  token,
+  char,
+  syllable,
+  render,
+}: {
+  story: Story;
+  token: Token;
+  char: string;
+  syllable?: string;
+  render: (character: CharacterToSave) => ReactNode;
+}) {
+  const dictionary = useCharacterDictionary();
+  if (dictionary.status === 'loading') return null;
+  const character = characterToSave(story, token, char, syllable, dictionary.status === 'ready' ? dictionary.data : undefined);
+  return character ? render(character) : null;
+}
+
 /** Explanation panel for a tapped word, with a drill-down into its characters. */
 export function WordPanel({
   story,
@@ -302,15 +326,18 @@ export function WordPanel({
   characterActions?: (character: CharacterToSave) => ReactNode;
 }) {
   const chars = pairCharacters(token.text, token.pinyin);
-  const dictionary = useCharacterDictionary();
   // A single-character word goes straight to its character details below the word details.
   const [charIndex, setCharIndex] = useState<number | null>(null);
   const selectedChar = charIndex === null ? null : chars[charIndex];
-  // Wait for the dictionary so the saved card gets its meaning; save without it if it failed to load.
-  const charToSave =
-    selectedChar && characterActions && dictionary.status !== 'loading'
-      ? characterToSave(story, token, selectedChar.char, selectedChar.syllable, dictionary.status === 'ready' ? dictionary.data : undefined)
-      : null;
+  const footer =
+    selectedChar && characterActions ? (
+      story.characters.some((c) => c.character === selectedChar.char) ? (
+        // The story has its own entry for this character: no dictionary needed.
+        characterActions(characterToSave(story, token, selectedChar.char, selectedChar.syllable, undefined)!)
+      ) : (
+        <DictionaryCharacterActions story={story} token={token} char={selectedChar.char} syllable={selectedChar.syllable} render={characterActions} />
+      )
+    ) : undefined;
 
   const title = selectedChar ? (
     <div className="flex items-center gap-2">
@@ -340,7 +367,7 @@ export function WordPanel({
   );
 
   return (
-    <BottomSheet open title={title} onClose={onClose} footer={selectedChar ? (charToSave ? characterActions?.(charToSave) : undefined) : actions}>
+    <BottomSheet open title={title} onClose={onClose} footer={selectedChar ? footer : actions}>
       {selectedChar ? (
         <CharacterView story={story} token={token} char={selectedChar.char} syllable={selectedChar.syllable} />
       ) : (

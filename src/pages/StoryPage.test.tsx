@@ -105,6 +105,20 @@ describe('story reading', () => {
     expect(screen.getByRole('dialog')).toHaveTextContent('spicy; hot (taste)');
   });
 
+  it('loads the character dictionary only once a character is opened', async () => {
+    const user = await openStory();
+    const fetched: string[] = [];
+    const base = contentFetch();
+    vi.stubGlobal('fetch', ((input: RequestInfo | URL) => {
+      fetched.push(String(input));
+      return base(input);
+    }) as typeof fetch);
+    await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '米饭, mǐ fàn' })[0]!);
+    expect(fetched.some((u) => u.endsWith('characters.json'))).toBe(false);
+    await user.click(screen.getByRole('button', { name: 'Character 饭, fàn' }));
+    expect(await within(screen.getByRole('dialog')).findByRole('button', { name: 'Save character' })).toBeInTheDocument();
+  });
+
   it('shows measure words from the dictionary separately', async () => {
     const user = await openStory();
     await user.click(within(screen.getByRole('region', { name: 'Story' })).getAllByRole('button', { name: '米饭, mǐ fàn' })[0]!);
