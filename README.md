@@ -125,6 +125,10 @@ Options: `--topic <id>`, `--dry-run --out <file>` (and `--date YYYY-MM-DD` for t
 
 `scripts/data/hsk-words.json` is derived from the MIT-licensed [Complete HSK Vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) dataset (licence in `scripts/data/HSK-WORDS-LICENSE.txt`), pinned to a commit. The app uses HSK 2.0 levels (1–6); words not on that list are shown as "Outside HSK list / level uncertain". Rebuild with `npm run build:hsk-data`.
 
+### App icon
+
+The home-screen icon (读, "to read") is rendered from the [Ma Shan Zheng](https://fonts.google.com/specimen/Ma+Shan+Zheng) brush font (SIL Open Font License 1.1) into the PNGs in `public/icons/`; the font itself is not shipped. `public/manifest.webmanifest` and the `apple-touch-icon` link in `index.html` make "Add to Home Screen" use it and open the app full screen.
+
 ### Character dictionary
 
 `public/content/characters.json` holds readings and meanings for every character in the HSK lists and in every published story (about 3,000 characters, ~130 KB compressed, loaded only when a character is opened). It is derived from [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) via the `cedict-json` package and is licensed **CC BY-SA 4.0**, like its source. The generator updates it with each new story; rebuild it by hand with `npm run build:characters`. `npm run validate:content` fails if a story character is missing from it.

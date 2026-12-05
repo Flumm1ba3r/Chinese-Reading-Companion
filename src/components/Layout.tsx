@@ -2,6 +2,9 @@ import type { ReactNode } from 'react';
 import { href, type Route } from '../lib/router';
 import { Icon, type IconName } from './Icon';
 
+/** The app icon (读, "to read"), also used for the home screen. */
+const LOGO = `${import.meta.env.BASE_URL}icons/favicon-128.png`;
+
 interface NavItem {
   route: Route['name'];
   path: string;
@@ -44,7 +47,7 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
       {/* Desktop sidebar */}
       <nav aria-label="Main" className="sticky top-0 hidden h-dvh w-56 shrink-0 flex-col gap-1 border-r border-stone-200 p-4 md:flex dark:border-stone-800">
         <a href={href('')} className="mb-6 flex items-center gap-2 px-2 font-semibold">
-          <span className="hanzi grid size-8 place-items-center rounded-lg bg-accent-600 text-white">读</span>
+          <img src={LOGO} alt="" className="size-8 rounded-lg" />
           Reading Companion
         </a>
         {NAV.map((item) => (
@@ -64,7 +67,7 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
         {/* Phone header */}
         <header className="sticky top-0 z-20 flex items-center justify-between border-b border-stone-200 bg-paper/90 px-4 py-2 backdrop-blur md:hidden dark:border-stone-800 dark:bg-paper-dark/90">
           <a href={href('')} className="flex items-center gap-2 font-semibold">
-            <span className="hanzi grid size-7 place-items-center rounded-md bg-accent-600 text-sm text-white">读</span>
+            <img src={LOGO} alt="" className="size-7 rounded-md" />
             <span className="text-sm">Reading Companion</span>
           </a>
           <nav aria-label="More" className="flex gap-1">
