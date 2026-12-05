@@ -1,0 +1,1351 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-05-shopping",
+  "date": "2026-12-05",
+  "title": "看清楚再买",
+  "titlePinyin": "Kàn qīng chu zài mǎi",
+  "titleEnglish": "Read Carefully Before You Buy",
+  "topic": "shopping",
+  "pathId": "shopping-and-services",
+  "pathStep": 1,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "小周下班以后去超市买洗衣液，因为家里的洗衣液已经用完了。",
+      "english": "After work, Xiao Zhou went to the supermarket to buy laundry detergent, because the detergent at home had run out.",
+      "tokens": [
+        {
+          "text": "小周",
+          "pinyin": "Xiǎo Zhōu",
+          "gloss": "Xiao Zhou (name)"
+        },
+        {
+          "text": "下班",
+          "pinyin": "xià bān",
+          "gloss": "finish work"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "after, later"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "超市",
+          "pinyin": "chāo shì",
+          "gloss": "supermarket"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "buy"
+        },
+        {
+          "text": "洗衣液",
+          "pinyin": "xǐ yī yè",
+          "gloss": "laundry detergent"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "家里",
+          "pinyin": "jiā lǐ",
+          "gloss": "at home"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "'s (possessive particle)"
+        },
+        {
+          "text": "洗衣液",
+          "pinyin": "xǐ yī yè",
+          "gloss": "detergent"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "用完",
+          "pinyin": "yòng wán",
+          "gloss": "used up"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "门口贴着一张大海报，上面写着“买二送一”。",
+      "english": "A big poster was stuck up at the entrance, and on it was written “Buy two, get one free.”",
+      "tokens": [
+        {
+          "text": "门口",
+          "pinyin": "mén kǒu",
+          "gloss": "entrance"
+        },
+        {
+          "text": "贴着",
+          "pinyin": "tiē zhe",
+          "gloss": "stuck up"
+        },
+        {
+          "text": "一张",
+          "pinyin": "yī zhāng",
+          "gloss": "one (measure word for flat things)",
+          "pinyinNote": "一 is read yì here because the next syllable (张) is first tone."
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "gloss": "large"
+        },
+        {
+          "text": "海报",
+          "pinyin": "hǎi bào",
+          "gloss": "poster"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "上面",
+          "pinyin": "shàng miàn",
+          "gloss": "on it"
+        },
+        {
+          "text": "写着",
+          "pinyin": "xiě zhe",
+          "gloss": "written"
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "buy"
+        },
+        {
+          "text": "二",
+          "pinyin": "èr",
+          "gloss": "two"
+        },
+        {
+          "text": "送",
+          "pinyin": "sòng",
+          "gloss": "give free"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one"
+        },
+        {
+          "text": "”"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他很高兴，就拿了三大瓶洗衣液，每瓶三十块。",
+      "english": "He was very happy, so he took three large bottles of detergent, thirty yuan each.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāo xìng",
+          "gloss": "happy"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "so, then"
+        },
+        {
+          "text": "拿",
+          "pinyin": "ná",
+          "gloss": "take"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "三",
+          "pinyin": "sān",
+          "gloss": "three"
+        },
+        {
+          "text": "大瓶",
+          "pinyin": "dà píng",
+          "gloss": "large bottle"
+        },
+        {
+          "text": "洗衣液",
+          "pinyin": "xǐ yī yè",
+          "gloss": "detergent"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "每",
+          "pinyin": "měi",
+          "gloss": "each"
+        },
+        {
+          "text": "瓶",
+          "pinyin": "píng",
+          "gloss": "bottle"
+        },
+        {
+          "text": "三十",
+          "pinyin": "sān shí",
+          "gloss": "thirty"
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "他拿着东西到收银台排队付钱。",
+      "english": "He carried his things to the checkout and queued up to pay.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "拿着",
+          "pinyin": "ná zhe",
+          "gloss": "carrying"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōng xi",
+          "gloss": "things, items"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "to, arriving at"
+        },
+        {
+          "text": "收银台",
+          "pinyin": "shōu yín tái",
+          "gloss": "checkout counter"
+        },
+        {
+          "text": "排队",
+          "pinyin": "pái duì",
+          "gloss": "to queue up",
+          "vocab": "排队"
+        },
+        {
+          "text": "付钱",
+          "pinyin": "fù qián",
+          "gloss": "pay"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员看了看，说：“一共九十块。”",
+      "english": "The shop assistant looked, then said, “That’s ninety yuan in total.”",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "shop assistant"
+        },
+        {
+          "text": "看了看",
+          "pinyin": "kàn le kan",
+          "gloss": "looked (at)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "一共",
+          "pinyin": "yī gòng",
+          "gloss": "altogether",
+          "pinyinNote": "一 is read yí here because the next syllable (共) is fourth tone."
+        },
+        {
+          "text": "九十",
+          "pinyin": "jiǔ shí",
+          "gloss": "ninety"
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小周很惊讶：“不是买二送一吗？我买三瓶，应该只付六十块！”",
+      "english": "Xiao Zhou was surprised: “Isn’t it buy two, get one free? I’m buying three bottles, so I should only pay sixty yuan!”",
+      "tokens": [
+        {
+          "text": "小周",
+          "pinyin": "Xiǎo Zhōu",
+          "gloss": "Xiao Zhou (name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "惊讶",
+          "pinyin": "jīng yà",
+          "gloss": "surprised"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "不是",
+          "pinyin": "bù shì",
+          "gloss": "isn’t it that (…?)",
+          "pinyinNote": "不 is read bú here because the next syllable (是) is fourth tone."
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "buy"
+        },
+        {
+          "text": "二",
+          "pinyin": "èr",
+          "gloss": "two"
+        },
+        {
+          "text": "送",
+          "pinyin": "sòng",
+          "gloss": "give free"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one"
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "gloss": "(question particle)"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "buy"
+        },
+        {
+          "text": "三",
+          "pinyin": "sān",
+          "gloss": "three"
+        },
+        {
+          "text": "瓶",
+          "pinyin": "píng",
+          "gloss": "bottle"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "应该",
+          "pinyin": "yīng gāi",
+          "gloss": "should"
+        },
+        {
+          "text": "只",
+          "pinyin": "zhǐ",
+          "gloss": "only"
+        },
+        {
+          "text": "付",
+          "pinyin": "fù",
+          "gloss": "pay"
+        },
+        {
+          "text": "六十",
+          "pinyin": "liù shí",
+          "gloss": "sixty"
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial)"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员笑着说：“这个活动只包括小瓶。”",
+      "english": "The assistant smiled and said, “This promotion only includes small bottles.”",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "shop assistant"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhè ge",
+          "gloss": "this"
+        },
+        {
+          "text": "活动",
+          "pinyin": "huó dòng",
+          "gloss": "promotion",
+          "vocab": "活动"
+        },
+        {
+          "text": "只",
+          "pinyin": "zhǐ",
+          "gloss": "only"
+        },
+        {
+          "text": "包括",
+          "pinyin": "bāo kuò",
+          "gloss": "include"
+        },
+        {
+          "text": "小瓶",
+          "pinyin": "xiǎo píng",
+          "gloss": "small bottle"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "小周着急地看海报，下面用小字写着：“活动商品：小瓶洗衣液。”",
+      "english": "Xiao Zhou grew anxious and looked at the poster again. In small print underneath, it said, “Promotion items: small bottles of detergent.”",
+      "tokens": [
+        {
+          "text": "小周",
+          "pinyin": "Xiǎo Zhōu",
+          "gloss": "Xiao Zhou (name)"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious, worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "gloss": "(adverb particle)"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look at"
+        },
+        {
+          "text": "海报",
+          "pinyin": "hǎi bào",
+          "gloss": "poster"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "下面",
+          "pinyin": "xià miàn",
+          "gloss": "underneath"
+        },
+        {
+          "text": "用",
+          "pinyin": "yòng",
+          "gloss": "in"
+        },
+        {
+          "text": "小字",
+          "pinyin": "xiǎo zì",
+          "gloss": "small print"
+        },
+        {
+          "text": "写着",
+          "pinyin": "xiě zhe",
+          "gloss": "written"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "活动",
+          "pinyin": "huó dòng",
+          "gloss": "promotion",
+          "vocab": "活动"
+        },
+        {
+          "text": "商品",
+          "pinyin": "shāng pǐn",
+          "gloss": "goods"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "小瓶",
+          "pinyin": "xiǎo píng",
+          "gloss": "small bottle"
+        },
+        {
+          "text": "洗衣液",
+          "pinyin": "xǐ yī yè",
+          "gloss": "detergent"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "他很后悔，因为没有看清楚。",
+      "english": "He regretted it, because he had not read it carefully.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "后悔",
+          "pinyin": "hòu huǐ",
+          "gloss": "to regret",
+          "vocab": "后悔"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "did not"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "read"
+        },
+        {
+          "text": "清楚",
+          "pinyin": "qīng chu",
+          "gloss": "carefully, clearly",
+          "vocab": "清楚"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员说：“您可以拿小瓶，买二送一，三瓶只要四十块。”",
+      "english": "The assistant said, “You can take small bottles. Buy two, get one free, and three bottles cost only forty yuan.”",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "shop assistant"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kě yǐ",
+          "gloss": "can"
+        },
+        {
+          "text": "拿",
+          "pinyin": "ná",
+          "gloss": "take"
+        },
+        {
+          "text": "小瓶",
+          "pinyin": "xiǎo píng",
+          "gloss": "small bottle"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "buy"
+        },
+        {
+          "text": "二",
+          "pinyin": "èr",
+          "gloss": "two"
+        },
+        {
+          "text": "送",
+          "pinyin": "sòng",
+          "gloss": "give free"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "三",
+          "pinyin": "sān",
+          "gloss": "three"
+        },
+        {
+          "text": "瓶",
+          "pinyin": "píng",
+          "gloss": "bottle"
+        },
+        {
+          "text": "只要",
+          "pinyin": "zhǐ yào",
+          "gloss": "only (costs)"
+        },
+        {
+          "text": "四十",
+          "pinyin": "sì shí",
+          "gloss": "forty"
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小周想了想，只好把三大瓶放回去，拿了三小瓶。",
+      "english": "Xiao Zhou thought it over and had no choice but to put the three large bottles back and take three small ones.",
+      "tokens": [
+        {
+          "text": "小周",
+          "pinyin": "Xiǎo Zhōu",
+          "gloss": "Xiao Zhou (name)"
+        },
+        {
+          "text": "想了想",
+          "pinyin": "xiǎng le xiǎng",
+          "gloss": "thought it over"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "只好",
+          "pinyin": "zhǐ hǎo",
+          "gloss": "had no choice but to",
+          "vocab": "只好"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(object marker)"
+        },
+        {
+          "text": "三",
+          "pinyin": "sān",
+          "gloss": "three"
+        },
+        {
+          "text": "大瓶",
+          "pinyin": "dà píng",
+          "gloss": "large bottle"
+        },
+        {
+          "text": "放回去",
+          "pinyin": "fàng huí qù",
+          "gloss": "put back"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "拿",
+          "pinyin": "ná",
+          "gloss": "take"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "三",
+          "pinyin": "sān",
+          "gloss": "three"
+        },
+        {
+          "text": "小瓶",
+          "pinyin": "xiǎo píng",
+          "gloss": "small bottle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "最后他付了四十块，省了五十块。",
+      "english": "In the end he paid forty yuan and saved fifty yuan.",
+      "tokens": [
+        {
+          "text": "最后",
+          "pinyin": "zuì hòu",
+          "gloss": "in the end"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "付",
+          "pinyin": "fù",
+          "gloss": "pay"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "四十",
+          "pinyin": "sì shí",
+          "gloss": "forty"
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "省",
+          "pinyin": "shěng",
+          "gloss": "save (money)",
+          "vocab": "省"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "五十",
+          "pinyin": "wǔ shí",
+          "gloss": "fifty"
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "以后买东西，要先看清楚活动说明，有问题就问服务员。",
+      "english": "From now on, when you shop, read the promotion details carefully first, and ask the staff if you have a question.",
+      "tokens": [
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "buy"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōng xi",
+          "gloss": "things, items"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "should"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "read"
+        },
+        {
+          "text": "清楚",
+          "pinyin": "qīng chu",
+          "gloss": "carefully, clearly",
+          "vocab": "清楚"
+        },
+        {
+          "text": "活动",
+          "pinyin": "huó dòng",
+          "gloss": "promotion",
+          "vocab": "活动"
+        },
+        {
+          "text": "说明",
+          "pinyin": "shuō míng",
+          "gloss": "details, instructions"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "have"
+        },
+        {
+          "text": "问题",
+          "pinyin": "wèn tí",
+          "gloss": "question, problem"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "ask"
+        },
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "shop assistant"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "After work, Xiao Zhou went to the supermarket to buy laundry detergent, because the detergent at home had run out. A big poster was stuck up at the entrance, and on it was written “Buy two, get one free.” He was very happy, so he took three large bottles of detergent, thirty yuan each.\n\nHe carried his things to the checkout and queued up to pay. The shop assistant looked, then said, “That’s ninety yuan in total.” Xiao Zhou was surprised: “Isn’t it buy two, get one free? I’m buying three bottles, so I should only pay sixty yuan!” The assistant smiled and said, “This promotion only includes small bottles.”\n\nXiao Zhou grew anxious and looked at the poster again. In small print underneath, it said, “Promotion items: small bottles of detergent.” He regretted it, because he had not read it carefully. The assistant said, “You can take small bottles. Buy two, get one free, and three bottles cost only forty yuan.” Xiao Zhou thought it over and had no choice but to put the three large bottles back and take three small ones. In the end he paid forty yuan and saved fifty yuan.\n\nFrom now on, when you shop, read the promotion details carefully first, and ask the staff if you have a question.",
+  "vocabulary": [
+    {
+      "word": "排队",
+      "pinyin": "pái duì",
+      "meaning": "to queue up, to line up",
+      "partOfSpeech": "verb",
+      "contextMeaning": "to wait in line to pay at the checkout",
+      "hskLevel": 5,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们在银行门口排队。",
+        "pinyin": "Wǒ men zài yín háng mén kǒu pái duì.",
+        "english": "We are queuing at the entrance of the bank."
+      },
+      "characterBreakdown": [
+        {
+          "character": "排",
+          "meaning": "to arrange, to line up"
+        },
+        {
+          "character": "队",
+          "meaning": "team, queue"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, worried, in a hurry",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "anxious after noticing the small print",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，我们还有时间。",
+        "pinyin": "Bié zháo jí, wǒ men hái yǒu shí jiān.",
+        "english": "Don’t worry, we still have time."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, to catch (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious, urgent"
+        }
+      ]
+    },
+    {
+      "word": "清楚",
+      "pinyin": "qīng chu",
+      "meaning": "clear, clearly understood",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "read carefully enough to understand the small print",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我很清楚他的意思。",
+        "pinyin": "Wǒ hěn qīng chu tā de yì si.",
+        "english": "I clearly understand what he means."
+      },
+      "characterBreakdown": [
+        {
+          "character": "清",
+          "meaning": "clear, pure"
+        },
+        {
+          "character": "楚",
+          "meaning": "clear, distinct (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "只好",
+      "pinyin": "zhǐ hǎo",
+      "meaning": "to have no choice but to",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "had no choice but to put the large bottles back",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "车坏了，我只好走路回家。",
+        "pinyin": "Chē huài le, wǒ zhǐ hǎo zǒu lù huí jiā.",
+        "english": "The car broke down, so I had no choice but to walk home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "只",
+          "meaning": "only, just"
+        },
+        {
+          "character": "好",
+          "meaning": "good (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "活动",
+      "pinyin": "huó dòng",
+      "meaning": "activity, event; promotion",
+      "partOfSpeech": "noun",
+      "contextMeaning": "a store promotion (special offer)",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "超市的活动很多。",
+        "pinyin": "Chāo shì de huó dòng hěn duō.",
+        "english": "The supermarket has many promotions."
+      },
+      "characterBreakdown": [
+        {
+          "character": "活",
+          "meaning": "alive, lively"
+        },
+        {
+          "character": "动",
+          "meaning": "move"
+        }
+      ]
+    },
+    {
+      "word": "后悔",
+      "pinyin": "hòu huǐ",
+      "meaning": "to regret",
+      "partOfSpeech": "verb",
+      "contextMeaning": "regretted not reading the small print carefully",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我没买那件衣服，现在很后悔。",
+        "pinyin": "Wǒ méi mǎi nà jiàn yī fu, xiàn zài hěn hòu huǐ.",
+        "english": "I didn’t buy that piece of clothing, and now I regret it."
+      },
+      "characterBreakdown": [
+        {
+          "character": "后",
+          "meaning": "after, behind"
+        },
+        {
+          "character": "悔",
+          "meaning": "regret"
+        }
+      ]
+    },
+    {
+      "word": "省",
+      "pinyin": "shěng",
+      "meaning": "to save, to economise; province",
+      "partOfSpeech": "verb",
+      "contextMeaning": "saved fifty yuan compared with the full price",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "坐地铁可以省钱。",
+        "pinyin": "Zuò dì tiě kě yǐ shěng qián.",
+        "english": "Taking the subway can save money."
+      },
+      "characterBreakdown": [
+        {
+          "character": "省",
+          "meaning": "province; to save, to economise"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "排",
+      "pinyin": [
+        "pái"
+      ],
+      "meanings": [
+        "row, line; to arrange"
+      ],
+      "commonWords": [
+        {
+          "word": "排队",
+          "pinyin": "pái duì",
+          "meaning": "to queue up"
+        },
+        {
+          "word": "安排",
+          "pinyin": "ān pái",
+          "meaning": "to arrange"
+        },
+        {
+          "word": "排名",
+          "pinyin": "pái míng",
+          "meaning": "ranking"
+        }
+      ]
+    },
+    {
+      "character": "活",
+      "pinyin": [
+        "huó"
+      ],
+      "meanings": [
+        "alive; lively; living"
+      ],
+      "commonWords": [
+        {
+          "word": "生活",
+          "pinyin": "shēng huó",
+          "meaning": "life; to live"
+        },
+        {
+          "word": "活动",
+          "pinyin": "huó dòng",
+          "meaning": "activity; event"
+        },
+        {
+          "word": "灵活",
+          "pinyin": "líng huó",
+          "meaning": "flexible"
+        }
+      ]
+    },
+    {
+      "character": "悔",
+      "pinyin": [
+        "huǐ"
+      ],
+      "meanings": [
+        "regret"
+      ],
+      "commonWords": [
+        {
+          "word": "后悔",
+          "pinyin": "hòu huǐ",
+          "meaning": "to regret"
+        },
+        {
+          "word": "懊悔",
+          "pinyin": "ào huǐ",
+          "meaning": "remorse"
+        }
+      ]
+    },
+    {
+      "character": "省",
+      "pinyin": [
+        "shěng"
+      ],
+      "meanings": [
+        "province; to save, to economise"
+      ],
+      "commonWords": [
+        {
+          "word": "节省",
+          "pinyin": "jié shěng",
+          "meaning": "to save, to economise"
+        },
+        {
+          "word": "省钱",
+          "pinyin": "shěng qián",
+          "meaning": "to save money"
+        },
+        {
+          "word": "省份",
+          "pinyin": "shěng fèn",
+          "meaning": "province"
+        }
+      ]
+    },
+    {
+      "character": "急",
+      "pinyin": [
+        "jí"
+      ],
+      "meanings": [
+        "anxious; urgent; quick"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "anxious, worried"
+        },
+        {
+          "word": "急忙",
+          "pinyin": "jí máng",
+          "meaning": "hurriedly"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "把 + object + verb + result or direction",
+      "name": "把 sentence (moving the object before the verb)",
+      "explanation": "With 把, the thing you act on comes before the verb. The verb usually has something after it, such as a direction (回去), a place (在…) or a result.",
+      "usage": "Use it to say what you did to a particular thing, for example put it back or put it somewhere.",
+      "storyExample": {
+        "chinese": "只好把三大瓶放回去",
+        "pinyin": "zhǐ hǎo bǎ sān dà píng fàng huí qù",
+        "english": "had no choice but to put the three large bottles back"
+      },
+      "extraExample": {
+        "chinese": "我把钥匙放在包里。",
+        "pinyin": "Wǒ bǎ yào shi fàng zài bāo lǐ.",
+        "english": "I put the keys in my bag."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小周为什么去超市？",
+      "questionEnglish": "Why did Xiao Zhou go to the supermarket?",
+      "options": [
+        "买牛奶",
+        "买洗衣液",
+        "买蔬菜"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The first paragraph says the detergent at home had run out, so Xiao Zhou went to the supermarket to buy laundry detergent."
+    },
+    {
+      "question": "服务员为什么说一共九十块？",
+      "questionEnglish": "Why did the shop assistant say the total was ninety yuan?",
+      "options": [
+        "因为小周买的是大瓶，不参加活动",
+        "因为小周没有带够钱",
+        "因为洗衣液涨价了"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The promotion only includes small bottles (活动商品：小瓶洗衣液). Three large bottles at thirty yuan each cost ninety yuan at full price."
+    },
+    {
+      "question": "小周最后买了什么，付了多少钱？",
+      "questionEnglish": "What did Xiao Zhou finally buy, and how much did he pay?",
+      "options": [
+        "他没有买洗衣液",
+        "他买了三瓶大瓶，付了九十块",
+        "他买了三瓶小瓶，付了四十块"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "He put the large bottles back and took three small bottles. With buy two, get one free, he paid forty yuan and saved fifty."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a supermarket offer that is not what it seems",
+    "generatedAt": "2026-12-05T00:54:34.151Z",
+    "warnings": [
+      "pinyin tone differs for \"看了看\": story \"kàn le kan\", pinyin-pro \"kàn le kàn\""
+    ]
+  }
+}

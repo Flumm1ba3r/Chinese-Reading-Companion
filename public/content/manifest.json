@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T02:46:12.718Z",
+  "updatedAt": "2026-12-05T00:54:34.151Z",
   "stories": [
+    {
+      "id": "2026-12-05-shopping",
+      "date": "2026-12-05",
+      "file": "stories/2026-12-05-shopping.json",
+      "title": "看清楚再买",
+      "titleEnglish": "Read Carefully Before You Buy",
+      "topic": "shopping",
+      "pathId": "shopping-and-services",
+      "pathStep": 1,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 234,
+      "generatedAt": "2026-12-05T00:54:34.151Z"
+    },
     {
       "id": "2026-12-04-culture-social",
       "date": "2026-12-04",
