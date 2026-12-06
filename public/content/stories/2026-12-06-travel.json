@@ -1,0 +1,1211 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-06-travel",
+  "date": "2026-12-06",
+  "title": "长城人很多",
+  "titlePinyin": "Cháng chéng rén hěn duō",
+  "titleEnglish": "The Great Wall Is Packed",
+  "topic": "travel",
+  "pathId": "travel-in-china",
+  "pathStep": 1,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "今天放假，小吴和朋友阿强想去长城。",
+      "english": "Today is a holiday, so Xiao Wu and his friend A Qiang want to go to the Great Wall.",
+      "tokens": [
+        {
+          "text": "今天",
+          "pinyin": "jīn tiān",
+          "gloss": "today"
+        },
+        {
+          "text": "放假",
+          "pinyin": "fàng jià",
+          "gloss": "have a holiday"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu (a name)"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "gloss": "and"
+        },
+        {
+          "text": "朋友",
+          "pinyin": "péng you",
+          "gloss": "friend"
+        },
+        {
+          "text": "阿强",
+          "pinyin": "Ā Qiáng",
+          "gloss": "A Qiang (a name)"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "want"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "长城",
+          "pinyin": "Cháng chéng",
+          "gloss": "the Great Wall"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他们早上七点就出门了，但是到了长城门口，发现人非常多。",
+      "english": "They set off at seven in the morning, but when they reached the Great Wall entrance, they saw that there were very many people.",
+      "tokens": [
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "七点",
+          "pinyin": "qī diǎn",
+          "gloss": "seven o'clock"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "as early as"
+        },
+        {
+          "text": "出门",
+          "pinyin": "chū mén",
+          "gloss": "set off, go out"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "到了",
+          "pinyin": "dào le",
+          "gloss": "arrived at"
+        },
+        {
+          "text": "长城",
+          "pinyin": "Cháng chéng",
+          "gloss": "the Great Wall"
+        },
+        {
+          "text": "门口",
+          "pinyin": "mén kǒu",
+          "gloss": "entrance"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "notice, find",
+          "vocab": "发现"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēi cháng",
+          "gloss": "very"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "many"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "他们排队买票，排了一个小时才买到票。",
+      "english": "They queued up to buy tickets, and it took a whole hour before they finally got them.",
+      "tokens": [
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "排队",
+          "pinyin": "pái duì",
+          "gloss": "queue up",
+          "vocab": "排队"
+        },
+        {
+          "text": "买票",
+          "pinyin": "mǎi piào",
+          "gloss": "buy tickets"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "排",
+          "pinyin": "pái",
+          "gloss": "queue"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one",
+          "pinyinNote": "一 is spoken yí here, before the neutral-tone measure word 个."
+        },
+        {
+          "text": "小时",
+          "pinyin": "xiǎo shí",
+          "gloss": "hour"
+        },
+        {
+          "text": "才",
+          "pinyin": "cái",
+          "gloss": "not until, only then"
+        },
+        {
+          "text": "买到",
+          "pinyin": "mǎi dào",
+          "gloss": "manage to buy"
+        },
+        {
+          "text": "票",
+          "pinyin": "piào",
+          "gloss": "ticket"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小吴说：“没关系，我们慢慢走。”",
+      "english": "Xiao Wu said, \"It doesn't matter, let's walk slowly.\"",
+      "tokens": [
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "没关系",
+          "pinyin": "méi guān xi",
+          "gloss": "it doesn't matter"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "慢慢",
+          "pinyin": "màn man",
+          "gloss": "slowly"
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "gloss": "walk"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "长城上人挤人，他们一边走一边看，走着走着，阿强不见了。",
+      "english": "The Great Wall was packed with people. As they walked and looked around, A Qiang suddenly disappeared.",
+      "tokens": [
+        {
+          "text": "长城",
+          "pinyin": "Cháng chéng",
+          "gloss": "the Great Wall"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "on"
+        },
+        {
+          "text": "人挤人",
+          "pinyin": "rén jǐ rén",
+          "gloss": "packed with people"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while",
+          "vocab": "一边"
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "gloss": "walk"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while",
+          "vocab": "一边"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look around"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "走着走着",
+          "pinyin": "zǒu zhe zǒu zhe",
+          "gloss": "as they kept walking"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "阿强",
+          "pinyin": "Ā Qiáng",
+          "gloss": "A Qiang (a name)"
+        },
+        {
+          "text": "不见了",
+          "pinyin": "bù jiàn le",
+          "gloss": "disappeared",
+          "pinyinNote": "不 is read bú here because 见 is fourth tone."
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小吴打电话，但是阿强的手机没电了。",
+      "english": "Xiao Wu made a phone call, but A Qiang's phone had run out of battery.",
+      "tokens": [
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu"
+        },
+        {
+          "text": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "gloss": "make a phone call"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "阿强",
+          "pinyin": "Ā Qiáng",
+          "gloss": "A Qiang"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "'s"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "没电",
+          "pinyin": "méi diàn",
+          "gloss": "out of battery"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed change)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小吴很着急，只好再找找。",
+      "english": "Xiao Wu was very worried, so he had no choice but to look around again.",
+      "tokens": [
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "只好",
+          "pinyin": "zhǐ hǎo",
+          "gloss": "have no choice but to",
+          "vocab": "只好"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "again"
+        },
+        {
+          "text": "找找",
+          "pinyin": "zhǎo zhao",
+          "gloss": "look around"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "阿强没有乱跑，他站在路边等。",
+      "english": "A Qiang did not wander off; he stood by the roadside and waited.",
+      "tokens": [
+        {
+          "text": "阿强",
+          "pinyin": "Ā Qiáng",
+          "gloss": "A Qiang"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "did not"
+        },
+        {
+          "text": "乱跑",
+          "pinyin": "luàn pǎo",
+          "gloss": "wander off"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "站在",
+          "pinyin": "zhàn zài",
+          "gloss": "stand at"
+        },
+        {
+          "text": "路边",
+          "pinyin": "lù biān",
+          "gloss": "roadside"
+        },
+        {
+          "text": "等",
+          "pinyin": "děng",
+          "gloss": "wait"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "过了二十分钟，小吴终于看到了阿强。",
+      "english": "Twenty minutes later, Xiao Wu finally spotted A Qiang.",
+      "tokens": [
+        {
+          "text": "过",
+          "pinyin": "guò",
+          "gloss": "pass"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed time)"
+        },
+        {
+          "text": "二十分钟",
+          "pinyin": "èr shí fēn zhōng",
+          "gloss": "twenty minutes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "看到",
+          "pinyin": "kàn dào",
+          "gloss": "catch sight of"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "阿强",
+          "pinyin": "Ā Qiáng",
+          "gloss": "A Qiang"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "阿强说：“下次我们不要在假期来，平时人会少很多。”",
+      "english": "A Qiang said, \"Next time we should not come during the holiday; on normal days far fewer people come.\"",
+      "tokens": [
+        {
+          "text": "阿强",
+          "pinyin": "Ā Qiáng",
+          "gloss": "A Qiang"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "下次",
+          "pinyin": "xià cì",
+          "gloss": "next time"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "不要",
+          "pinyin": "bù yào",
+          "gloss": "should not",
+          "pinyinNote": "不 is read bú here because 要 is fourth tone."
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "during"
+        },
+        {
+          "text": "假期",
+          "pinyin": "jià qī",
+          "gloss": "holiday period"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "come"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "平时",
+          "pinyin": "píng shí",
+          "gloss": "on normal days"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "will"
+        },
+        {
+          "text": "少",
+          "pinyin": "shǎo",
+          "gloss": "few"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "far more (fewer)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "小吴看着长城，虽然人很多，但是风景非常好看。",
+      "english": "Xiao Wu looked at the Great Wall; although there were many people, the scenery was very beautiful.",
+      "tokens": [
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu"
+        },
+        {
+          "text": "看着",
+          "pinyin": "kàn zhe",
+          "gloss": "look at"
+        },
+        {
+          "text": "长城",
+          "pinyin": "Cháng chéng",
+          "gloss": "the Great Wall"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "虽然",
+          "pinyin": "suī rán",
+          "gloss": "although",
+          "vocab": "虽然"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "many"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "风景",
+          "pinyin": "fēng jǐng",
+          "gloss": "scenery",
+          "vocab": "风景"
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēi cháng",
+          "gloss": "very"
+        },
+        {
+          "text": "好看",
+          "pinyin": "hǎo kàn",
+          "gloss": "beautiful"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他们拍了很多照片，下次要选一个人少的日子再来。",
+      "english": "They took lots of photos, and next time they will choose a day with fewer people to come back.",
+      "tokens": [
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "拍",
+          "pinyin": "pāi",
+          "gloss": "take (photos)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "lots of"
+        },
+        {
+          "text": "照片",
+          "pinyin": "zhào piàn",
+          "gloss": "photos"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "下次",
+          "pinyin": "xià cì",
+          "gloss": "next time"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "will"
+        },
+        {
+          "text": "选",
+          "pinyin": "xuǎn",
+          "gloss": "choose"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "a",
+          "pinyinNote": "一 is spoken yí here, before the neutral-tone measure word 个."
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "少",
+          "pinyin": "shǎo",
+          "gloss": "few"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(linking particle)"
+        },
+        {
+          "text": "日子",
+          "pinyin": "rì zi",
+          "gloss": "day"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "again"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "come"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Today is a holiday, so Xiao Wu and his friend A Qiang want to go to the Great Wall. They set off at seven in the morning, but when they reached the Great Wall entrance, they saw that there were very many people.\n\nThey queued up to buy tickets, and it took a whole hour before they finally got them. Xiao Wu said, \"It doesn't matter, let's walk slowly.\" The Great Wall was packed with people. As they walked and looked around, A Qiang suddenly disappeared. Xiao Wu made a phone call, but A Qiang's phone had run out of battery. Xiao Wu was very worried, so he had no choice but to look around again.\n\nA Qiang did not wander off; he stood by the roadside and waited. Twenty minutes later, Xiao Wu finally spotted A Qiang. A Qiang said, \"Next time we should not come during the holiday; on normal days far fewer people come.\"\n\nXiao Wu looked at the Great Wall; although there were many people, the scenery was very beautiful. They took lots of photos, and next time they will choose a day with fewer people to come back.",
+  "vocabulary": [
+    {
+      "word": "排队",
+      "pinyin": "pái duì",
+      "meaning": "to queue up, to line up",
+      "partOfSpeech": "verb",
+      "contextMeaning": "They had to queue up for an hour to buy tickets.",
+      "hskLevel": 5,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们排队上车。",
+        "pinyin": "Wǒmen páiduì shàng chē.",
+        "english": "We line up to get on the bus."
+      },
+      "characterBreakdown": [
+        {
+          "character": "排",
+          "meaning": "row, line"
+        },
+        {
+          "character": "队",
+          "meaning": "team, group"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, worried",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Xiao Wu became very worried when his friend disappeared.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "孩子还没回家，妈妈很着急。",
+        "pinyin": "Háizi hái méi huí jiā, māma hěn zháojí.",
+        "english": "The child has not come home yet, and Mom is very worried."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, to attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious, urgent"
+        }
+      ]
+    },
+    {
+      "word": "只好",
+      "pinyin": "zhǐ hǎo",
+      "meaning": "to have no choice but to",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "With no way to call his friend, Xiao Wu had no choice but to keep searching.",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "车没来，我们只好走路。",
+        "pinyin": "Chē méi lái, wǒmen zhǐhǎo zǒu lù.",
+        "english": "The bus did not come, so we had no choice but to walk."
+      },
+      "characterBreakdown": [
+        {
+          "character": "只",
+          "meaning": "only"
+        },
+        {
+          "character": "好",
+          "meaning": "good (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "while, at the same time",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "They walked and looked around at the same time.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我一边喝茶，一边看书。",
+        "pinyin": "Wǒ yī biān hē chá, yī biān kàn shū.",
+        "english": "I drink tea while reading a book."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side, edge"
+        }
+      ]
+    },
+    {
+      "word": "虽然",
+      "pinyin": "suī rán",
+      "meaning": "although, even though",
+      "partOfSpeech": "conjunction",
+      "contextMeaning": "Although the Great Wall was crowded, the view was still lovely.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "虽然天气冷，但是我很高兴。",
+        "pinyin": "Suīrán tiānqì lěng, dànshì wǒ hěn gāoxìng.",
+        "english": "Although the weather is cold, I am very happy."
+      },
+      "characterBreakdown": [
+        {
+          "character": "虽",
+          "meaning": "although"
+        },
+        {
+          "character": "然",
+          "meaning": "so, correct (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally, at last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "After twenty minutes, Xiao Wu finally found his friend.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我们等了很久，车终于来了。",
+        "pinyin": "Wǒmen děng le hěn jiǔ, chē zhōngyú lái le.",
+        "english": "We waited a long time, and the bus finally came."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end"
+        },
+        {
+          "character": "于",
+          "meaning": "at, in (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "to discover, to notice",
+      "partOfSpeech": "verb",
+      "contextMeaning": "When they reached the entrance, they noticed how many people there were.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我发现手机没电了。",
+        "pinyin": "Wǒ fāxiàn shǒujī méi diàn le.",
+        "english": "I noticed that my phone had run out of battery."
+      },
+      "characterBreakdown": [
+        {
+          "character": "发",
+          "meaning": "send out, emit"
+        },
+        {
+          "character": "现",
+          "meaning": "appear, now"
+        }
+      ]
+    },
+    {
+      "word": "风景",
+      "pinyin": "fēng jǐng",
+      "meaning": "scenery, view",
+      "partOfSpeech": "noun",
+      "contextMeaning": "The scenery on the wall was beautiful despite the crowds.",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "这里的风景很漂亮。",
+        "pinyin": "Zhè lǐ de fēngjǐng hěn piàoliang.",
+        "english": "The scenery here is very beautiful."
+      },
+      "characterBreakdown": [
+        {
+          "character": "风",
+          "meaning": "wind"
+        },
+        {
+          "character": "景",
+          "meaning": "scene, view"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "排",
+      "pinyin": [
+        "pái",
+        "pǎi"
+      ],
+      "meanings": [
+        "row, line",
+        "to arrange; to push aside"
+      ],
+      "commonWords": [
+        {
+          "word": "排队",
+          "pinyin": "pái duì",
+          "meaning": "to queue up"
+        },
+        {
+          "word": "安排",
+          "pinyin": "ān pái",
+          "meaning": "to arrange"
+        },
+        {
+          "word": "排名",
+          "pinyin": "pái míng",
+          "meaning": "ranking"
+        }
+      ]
+    },
+    {
+      "character": "急",
+      "pinyin": [
+        "jí"
+      ],
+      "meanings": [
+        "anxious, worried",
+        "urgent, quick"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "worried, anxious"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent"
+        },
+        {
+          "word": "急忙",
+          "pinyin": "jí máng",
+          "meaning": "in a hurry"
+        }
+      ]
+    },
+    {
+      "character": "发",
+      "pinyin": [
+        "fā"
+      ],
+      "meanings": [
+        "send out, emit",
+        "issue, express"
+      ],
+      "commonWords": [
+        {
+          "word": "发现",
+          "pinyin": "fā xiàn",
+          "meaning": "to discover"
+        },
+        {
+          "word": "出发",
+          "pinyin": "chū fā",
+          "meaning": "to set off"
+        },
+        {
+          "word": "发烧",
+          "pinyin": "fā shāo",
+          "meaning": "to have a fever"
+        }
+      ]
+    },
+    {
+      "character": "边",
+      "pinyin": [
+        "biān"
+      ],
+      "meanings": [
+        "side, edge"
+      ],
+      "commonWords": [
+        {
+          "word": "一边",
+          "pinyin": "yī biān",
+          "meaning": "at the same time"
+        },
+        {
+          "word": "旁边",
+          "pinyin": "páng biān",
+          "meaning": "beside"
+        },
+        {
+          "word": "路边",
+          "pinyin": "lù biān",
+          "meaning": "roadside"
+        }
+      ]
+    },
+    {
+      "character": "景",
+      "pinyin": [
+        "jǐng"
+      ],
+      "meanings": [
+        "view, scene"
+      ],
+      "commonWords": [
+        {
+          "word": "风景",
+          "pinyin": "fēng jǐng",
+          "meaning": "scenery"
+        },
+        {
+          "word": "景点",
+          "pinyin": "jǐng diǎn",
+          "meaning": "scenic spot"
+        },
+        {
+          "word": "背景",
+          "pinyin": "bèi jǐng",
+          "meaning": "background"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "虽然…但是…",
+      "name": "Although…but…",
+      "explanation": "Use 虽然 to admit one fact, then 但是 to give the contrasting main point. 虽然 starts the first clause and 但是 starts the second clause.",
+      "usage": "Both parts are full statements, each with its own subject. The first part is the concession and the second part is the main point.",
+      "storyExample": {
+        "chinese": "虽然人很多，但是风景非常好看。",
+        "pinyin": "Suīrán rén hěn duō, dàn shì fēngjǐng fēicháng hǎokàn.",
+        "english": "Although there are many people, the scenery is very beautiful."
+      },
+      "extraExample": {
+        "chinese": "虽然天气很冷，但是我们很高兴。",
+        "pinyin": "Suīrán tiānqì hěn lěng, dàn shì wǒmen hěn gāoxìng.",
+        "english": "Although the weather is very cold, we are very happy."
+      }
+    },
+    {
+      "pattern": "一边…一边…",
+      "name": "Doing two things at the same time",
+      "explanation": "Put 一边 before each of two verbs to say that one person does two actions at the same time.",
+      "usage": "The same subject comes before the first 一边, and both actions happen together.",
+      "storyExample": {
+        "chinese": "他们一边走一边看",
+        "pinyin": "Tāmen yī biān zǒu yī biān kàn",
+        "english": "they walked and looked around at the same time"
+      },
+      "extraExample": {
+        "chinese": "我一边喝茶，一边看书。",
+        "pinyin": "Wǒ yī biān hē chá, yī biān kàn shū.",
+        "english": "I drink tea while reading a book."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小吴和阿强今天为什么想去长城？",
+      "questionEnglish": "Why do Xiao Wu and A Qiang want to go to the Great Wall today?",
+      "options": [
+        "因为今天放假",
+        "因为今天要上班",
+        "因为长城的票很便宜"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The first sentence says it is a holiday (今天放假), so the two friends decide to visit the Great Wall."
+    },
+    {
+      "question": "为什么小吴只好再找找？",
+      "questionEnglish": "Why does Xiao Wu have to keep searching?",
+      "options": [
+        "因为他想去买票",
+        "因为他不想回家",
+        "因为阿强的手机没电了"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "A Qiang disappeared in the crowd and his phone had run out of battery (没电了), so Xiao Wu could not call him and had to look for him himself."
+    },
+    {
+      "question": "他们以后应该怎么做？",
+      "questionEnglish": "What do they decide to do next time?",
+      "options": [
+        "假期的时候再来",
+        "不在假期来，平时人会少很多",
+        "以后不去长城了"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "A Qiang suggests not coming during the holiday, because on normal days far fewer people visit. In the last paragraph they plan to pick a day with fewer people."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "visiting a famous sight on a public holiday with huge crowds",
+    "generatedAt": "2026-12-06T23:11:24.807Z",
+    "warnings": [
+      "pinyin tone differs for \"慢慢\": story \"màn man\", pinyin-pro \"màn màn\"",
+      "pinyin tone differs for \"找找\": story \"zhǎo zhao\", pinyin-pro \"zhǎo zhǎo\""
+    ]
+  }
+}
