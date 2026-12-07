@@ -1,0 +1,1365 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-07-work-study",
+  "date": "2026-12-07",
+  "title": "手机和考试",
+  "titlePinyin": "Shǒujī hé kǎoshì",
+  "titleEnglish": "Phones and the Exam",
+  "topic": "work-study",
+  "pathId": "work-and-study",
+  "pathStep": 1,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "小李下周要参加公司的考试，所以他约朋友张婷一起去图书馆复习。",
+      "english": "Xiao Li has an exam at his company next week, so he arranged to study together with his friend Zhang Ting at the library.",
+      "tokens": [
+        {
+          "text": "小李",
+          "pinyin": "Xiǎo Lǐ",
+          "gloss": "Xiao Li (name)"
+        },
+        {
+          "text": "下周",
+          "pinyin": "xià zhōu",
+          "gloss": "next week"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "will, have to"
+        },
+        {
+          "text": "参加",
+          "pinyin": "cān jiā",
+          "gloss": "take part in"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "考试",
+          "pinyin": "kǎo shì",
+          "gloss": "exam",
+          "vocab": "考试"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "所以",
+          "pinyin": "suǒ yǐ",
+          "gloss": "so"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "约",
+          "pinyin": "yuē",
+          "gloss": "arrange to meet"
+        },
+        {
+          "text": "朋友",
+          "pinyin": "péng you",
+          "gloss": "friend"
+        },
+        {
+          "text": "张婷",
+          "pinyin": "Zhāng Tíng",
+          "gloss": "Zhang Ting (name)"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yī qǐ",
+          "gloss": "together",
+          "pinyinNote": "一 is spoken yì before the third-tone 起."
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "图书馆",
+          "pinyin": "tú shū guǎn",
+          "gloss": "library"
+        },
+        {
+          "text": "复习",
+          "pinyin": "fù xí",
+          "gloss": "review, revise",
+          "vocab": "复习"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "张婷马上答应了，可是到了图书馆，她一直看手机。",
+      "english": "Zhang Ting agreed right away, but once they got to the library, she kept looking at her phone.",
+      "tokens": [
+        {
+          "text": "张婷",
+          "pinyin": "Zhāng Tíng",
+          "gloss": "Zhang Ting (name)"
+        },
+        {
+          "text": "马上",
+          "pinyin": "mǎ shàng",
+          "gloss": "at once"
+        },
+        {
+          "text": "答应",
+          "pinyin": "dā ying",
+          "gloss": "agree"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "arrive"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "图书馆",
+          "pinyin": "tú shū guǎn",
+          "gloss": "library"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yī zhí",
+          "gloss": "all the time",
+          "pinyinNote": "一 is spoken yì before the second-tone 直."
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look at"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "小李打开书，说：“我们先看第一课吧。”",
+      "english": "Xiao Li opened his book and said, “Let’s start with lesson one.”",
+      "tokens": [
+        {
+          "text": "小李",
+          "pinyin": "Xiǎo Lǐ",
+          "gloss": "Xiao Li (name)"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎ kāi",
+          "gloss": "open"
+        },
+        {
+          "text": "书",
+          "pinyin": "shū",
+          "gloss": "book"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "read"
+        },
+        {
+          "text": "第一课",
+          "pinyin": "dì yī kè",
+          "gloss": "lesson one"
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "张婷点了点头，一边看书，一边回朋友的消息。",
+      "english": "Zhang Ting nodded, and while reading she also replied to a friend’s messages.",
+      "tokens": [
+        {
+          "text": "张婷",
+          "pinyin": "Zhāng Tíng",
+          "gloss": "Zhang Ting (name)"
+        },
+        {
+          "text": "点了点头",
+          "pinyin": "diǎn le diǎn tóu",
+          "gloss": "nod"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is spoken yì before the first-tone 边."
+        },
+        {
+          "text": "看书",
+          "pinyin": "kàn shū",
+          "gloss": "read"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is spoken yì before the first-tone 边."
+        },
+        {
+          "text": "回",
+          "pinyin": "huí",
+          "gloss": "reply to"
+        },
+        {
+          "text": "朋友",
+          "pinyin": "péng you",
+          "gloss": "friend"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "消息",
+          "pinyin": "xiāo xi",
+          "gloss": "message"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "过了十分钟，她又拿出手机看视频。",
+      "english": "Ten minutes later, she took out her phone again and watched a video.",
+      "tokens": [
+        {
+          "text": "过了",
+          "pinyin": "guò le",
+          "gloss": "after (a period of time)"
+        },
+        {
+          "text": "十分钟",
+          "pinyin": "shí fēn zhōng",
+          "gloss": "ten minutes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "again"
+        },
+        {
+          "text": "拿出",
+          "pinyin": "ná chū",
+          "gloss": "take out"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "watch"
+        },
+        {
+          "text": "视频",
+          "pinyin": "shì pín",
+          "gloss": "video"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小李有点着急，他看了三页书，张婷才看了一页。",
+      "english": "Xiao Li was getting a bit anxious: he had read three pages, but Zhang Ting had only read one.",
+      "tokens": [
+        {
+          "text": "小李",
+          "pinyin": "Xiǎo Lǐ",
+          "gloss": "Xiao Li (name)"
+        },
+        {
+          "text": "有点",
+          "pinyin": "yǒu diǎn",
+          "gloss": "a bit"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious, worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "看了",
+          "pinyin": "kàn le",
+          "gloss": "read"
+        },
+        {
+          "text": "三页",
+          "pinyin": "sān yè",
+          "gloss": "three pages"
+        },
+        {
+          "text": "书",
+          "pinyin": "shū",
+          "gloss": "book"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "张婷",
+          "pinyin": "Zhāng Tíng",
+          "gloss": "Zhang Ting (name)"
+        },
+        {
+          "text": "才",
+          "pinyin": "cái",
+          "gloss": "only"
+        },
+        {
+          "text": "看了",
+          "pinyin": "kàn le",
+          "gloss": "read"
+        },
+        {
+          "text": "一页",
+          "pinyin": "yī yè",
+          "gloss": "one page",
+          "pinyinNote": "一 is spoken yí before the fourth-tone 页."
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "小李认真地说：“你这样下去，我们什么时候才能复习完？我们把手机放到包里吧。每学习二十五分钟，就休息五分钟，好不好？”",
+      "english": "Xiao Li said seriously, “If this goes on, when will we finish reviewing? Let’s put our phones in our bags. Study for twenty-five minutes, then rest for five minutes, OK?”",
+      "tokens": [
+        {
+          "text": "小李",
+          "pinyin": "Xiǎo Lǐ",
+          "gloss": "Xiao Li (name)"
+        },
+        {
+          "text": "认真",
+          "pinyin": "rèn zhēn",
+          "gloss": "seriously"
+        },
+        {
+          "text": "地",
+          "pinyin": "de"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "这样",
+          "pinyin": "zhè yàng",
+          "gloss": "like this"
+        },
+        {
+          "text": "下去",
+          "pinyin": "xià qù",
+          "gloss": "go on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "什么时候",
+          "pinyin": "shén me shí hou",
+          "gloss": "when"
+        },
+        {
+          "text": "才",
+          "pinyin": "cái",
+          "gloss": "not until"
+        },
+        {
+          "text": "能",
+          "pinyin": "néng",
+          "gloss": "can"
+        },
+        {
+          "text": "复习",
+          "pinyin": "fù xí",
+          "gloss": "review",
+          "vocab": "复习"
+        },
+        {
+          "text": "完",
+          "pinyin": "wán",
+          "gloss": "finish"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "put"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "into"
+        },
+        {
+          "text": "包",
+          "pinyin": "bāo",
+          "gloss": "bag"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "inside"
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "每",
+          "pinyin": "měi",
+          "gloss": "every"
+        },
+        {
+          "text": "学习",
+          "pinyin": "xué xí",
+          "gloss": "study"
+        },
+        {
+          "text": "二十五分钟",
+          "pinyin": "èr shí wǔ fēn zhōng",
+          "gloss": "twenty-five minutes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "休息",
+          "pinyin": "xiū xi",
+          "gloss": "rest"
+        },
+        {
+          "text": "五分钟",
+          "pinyin": "wǔ fēn zhōng",
+          "gloss": "five minutes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "好不好",
+          "pinyin": "hǎo bu hǎo",
+          "gloss": "OK?",
+          "pinyinNote": "A-not-A question: 不 is neutral here."
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "张婷不好意思地笑了：“好，我以后不看了。”",
+      "english": "Zhang Ting smiled, a little embarrassed: “OK, I won’t look at my phone anymore.”",
+      "tokens": [
+        {
+          "text": "张婷",
+          "pinyin": "Zhāng Tíng",
+          "gloss": "Zhang Ting (name)"
+        },
+        {
+          "text": "不好意思",
+          "pinyin": "bù hǎo yì si",
+          "gloss": "a little embarrassed"
+        },
+        {
+          "text": "地",
+          "pinyin": "de"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "smile"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "OK"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú before the fourth-tone 看."
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look at"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "那天晚上，他们一直学到十点。",
+      "english": "That evening they studied until ten o’clock.",
+      "tokens": [
+        {
+          "text": "那天",
+          "pinyin": "nà tiān",
+          "gloss": "that day"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yī zhí",
+          "gloss": "continuously",
+          "pinyinNote": "一 is spoken yì before the second-tone 直."
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "gloss": "study"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "until"
+        },
+        {
+          "text": "十点",
+          "pinyin": "shí diǎn",
+          "gloss": "ten o’clock"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "张婷终于发现，手机是她最大的问题。",
+      "english": "Zhang Ting finally realised that her phone was her biggest problem.",
+      "tokens": [
+        {
+          "text": "张婷",
+          "pinyin": "Zhāng Tíng",
+          "gloss": "Zhang Ting (name)"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "realise",
+          "vocab": "发现"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "be"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "最大",
+          "pinyin": "zuì dà",
+          "gloss": "biggest"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "问题",
+          "pinyin": "wèn tí",
+          "gloss": "problem"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "后来每天晚上，他们都这样复习。",
+      "english": "After that, they reviewed like this every evening.",
+      "tokens": [
+        {
+          "text": "后来",
+          "pinyin": "hòu lái",
+          "gloss": "afterwards"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měi tiān",
+          "gloss": "every day"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all"
+        },
+        {
+          "text": "这样",
+          "pinyin": "zhè yàng",
+          "gloss": "like this"
+        },
+        {
+          "text": "复习",
+          "pinyin": "fù xí",
+          "gloss": "review",
+          "vocab": "复习"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "考试那天，小李很紧张，张婷却笑着说：“别紧张，我们已经努力过了。”",
+      "english": "On the day of the exam, Xiao Li was very nervous, but Zhang Ting smiled and said, “Don’t be nervous, we’ve already worked hard.”",
+      "tokens": [
+        {
+          "text": "考试",
+          "pinyin": "kǎo shì",
+          "gloss": "exam",
+          "vocab": "考试"
+        },
+        {
+          "text": "那天",
+          "pinyin": "nà tiān",
+          "gloss": "that day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小李",
+          "pinyin": "Xiǎo Lǐ",
+          "gloss": "Xiao Li (name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "紧张",
+          "pinyin": "jǐn zhāng",
+          "gloss": "nervous",
+          "vocab": "紧张"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "张婷",
+          "pinyin": "Zhāng Tíng",
+          "gloss": "Zhang Ting (name)"
+        },
+        {
+          "text": "却",
+          "pinyin": "què",
+          "gloss": "but"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "smile"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don’t"
+        },
+        {
+          "text": "紧张",
+          "pinyin": "jǐn zhāng",
+          "gloss": "nervous",
+          "vocab": "紧张"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "努力",
+          "pinyin": "nǔ lì",
+          "gloss": "work hard",
+          "vocab": "努力"
+        },
+        {
+          "text": "过",
+          "pinyin": "guo"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Xiao Li has an exam at his company next week, so he arranged to study together with his friend Zhang Ting at the library. Zhang Ting agreed right away, but once they got to the library, she kept looking at her phone.\n\nXiao Li opened his book and said, “Let’s start with lesson one.” Zhang Ting nodded, and while reading she also replied to a friend’s messages. Ten minutes later, she took out her phone again and watched a video. Xiao Li was getting a bit anxious: he had read three pages, but Zhang Ting had only read one.\n\nXiao Li said seriously, “If this goes on, when will we finish reviewing? Let’s put our phones in our bags. Study for twenty-five minutes, then rest for five minutes, OK?” Zhang Ting smiled, a little embarrassed: “OK, I won’t look at my phone anymore.”\n\nThat evening they studied until ten o’clock. Zhang Ting finally realised that her phone was her biggest problem. After that, they reviewed like this every evening. On the day of the exam, Xiao Li was very nervous, but Zhang Ting smiled and said, “Don’t be nervous, we’ve already worked hard.”",
+  "vocabulary": [
+    {
+      "word": "考试",
+      "pinyin": "kǎo shì",
+      "meaning": "exam, test",
+      "partOfSpeech": "noun, verb",
+      "contextMeaning": "the exam Xiao Li has at his company next week",
+      "hskLevel": 2,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "明天的考试很重要。",
+        "pinyin": "Míng tiān de kǎo shì hěn zhòng yào.",
+        "english": "Tomorrow’s exam is very important."
+      },
+      "characterBreakdown": [
+        {
+          "character": "考",
+          "meaning": "test, examine"
+        },
+        {
+          "character": "试",
+          "meaning": "try, test"
+        }
+      ]
+    },
+    {
+      "word": "复习",
+      "pinyin": "fù xí",
+      "meaning": "to review, revise lessons",
+      "partOfSpeech": "verb",
+      "contextMeaning": "going over the material together before the exam",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我每天晚上复习汉字。",
+        "pinyin": "Wǒ měi tiān wǎn shang fù xí hàn zì.",
+        "english": "I review Chinese characters every evening."
+      },
+      "characterBreakdown": [
+        {
+          "character": "复",
+          "meaning": "again, repeat"
+        },
+        {
+          "character": "习",
+          "meaning": "practise, study"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "while, at the same time",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "Zhang Ting read and replied to messages at the same time",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我一边走路，一边打电话。",
+        "pinyin": "Wǒ yī biān zǒu lù, yī biān dǎ diàn huà.",
+        "english": "I make phone calls while walking."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side, edge (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "to be anxious, worried, in a hurry",
+      "partOfSpeech": "adjective, verb",
+      "contextMeaning": "Xiao Li grew worried because Zhang Ting was studying so slowly",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，慢慢来。",
+        "pinyin": "Bié zháo jí, màn màn lái.",
+        "english": "Don’t worry, take your time."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "touch, attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "urgent, anxious"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally, at last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "Zhang Ting finally understood that her phone was the problem",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我终于买到了那本书。",
+        "pinyin": "Wǒ zhōng yú mǎi dào le nà běn shū.",
+        "english": "I finally bought that book."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end, finish"
+        },
+        {
+          "character": "于",
+          "meaning": "at, in, to (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "to discover, realise",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Zhang Ting realised what was distracting her",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我发现他的汉语很好。",
+        "pinyin": "Wǒ fā xiàn tā de Hànyǔ hěn hǎo.",
+        "english": "I found out that his Chinese is very good."
+      },
+      "characterBreakdown": [
+        {
+          "character": "发",
+          "meaning": "send out, emit"
+        },
+        {
+          "character": "现",
+          "meaning": "appear, present"
+        }
+      ]
+    },
+    {
+      "word": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "nervous, tense",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Xiao Li felt very nervous on the day of the exam",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "他第一次上台，很紧张。",
+        "pinyin": "Tā dì yī cì shàng tái, hěn jǐn zhāng.",
+        "english": "He is very nervous the first time he goes on stage."
+      },
+      "characterBreakdown": [
+        {
+          "character": "紧",
+          "meaning": "tight"
+        },
+        {
+          "character": "张",
+          "meaning": "open, stretch (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "努力",
+      "pinyin": "nǔ lì",
+      "meaning": "to work hard, make an effort",
+      "partOfSpeech": "adjective, verb",
+      "contextMeaning": "they had already worked hard, so Zhang Ting told Xiao Li not to be nervous",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "他每天努力学习。",
+        "pinyin": "Tā měi tiān nǔ lì xué xí.",
+        "english": "He studies hard every day."
+      },
+      "characterBreakdown": [
+        {
+          "character": "努",
+          "meaning": "exert oneself, make effort"
+        },
+        {
+          "character": "力",
+          "meaning": "strength, effort"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "考",
+      "pinyin": [
+        "kǎo"
+      ],
+      "meanings": [
+        "test, examine"
+      ],
+      "commonWords": [
+        {
+          "word": "考试",
+          "pinyin": "kǎo shì",
+          "meaning": "exam"
+        },
+        {
+          "word": "考虑",
+          "pinyin": "kǎo lǜ",
+          "meaning": "consider, think over"
+        },
+        {
+          "word": "考场",
+          "pinyin": "kǎo chǎng",
+          "meaning": "exam room"
+        }
+      ]
+    },
+    {
+      "character": "习",
+      "pinyin": [
+        "xí"
+      ],
+      "meanings": [
+        "practise, study; habit"
+      ],
+      "commonWords": [
+        {
+          "word": "复习",
+          "pinyin": "fù xí",
+          "meaning": "review"
+        },
+        {
+          "word": "学习",
+          "pinyin": "xué xí",
+          "meaning": "study"
+        },
+        {
+          "word": "练习",
+          "pinyin": "liàn xí",
+          "meaning": "practise"
+        }
+      ]
+    },
+    {
+      "character": "复",
+      "pinyin": [
+        "fù"
+      ],
+      "meanings": [
+        "again, repeat; go back"
+      ],
+      "commonWords": [
+        {
+          "word": "复习",
+          "pinyin": "fù xí",
+          "meaning": "review"
+        },
+        {
+          "word": "重复",
+          "pinyin": "chóng fù",
+          "meaning": "repeat"
+        },
+        {
+          "word": "复杂",
+          "pinyin": "fù zá",
+          "meaning": "complicated"
+        }
+      ]
+    },
+    {
+      "character": "边",
+      "pinyin": [
+        "biān"
+      ],
+      "meanings": [
+        "side, edge"
+      ],
+      "commonWords": [
+        {
+          "word": "一边",
+          "pinyin": "yī biān",
+          "meaning": "at the same time, while"
+        },
+        {
+          "word": "旁边",
+          "pinyin": "páng biān",
+          "meaning": "beside, next to"
+        },
+        {
+          "word": "这边",
+          "pinyin": "zhè biān",
+          "meaning": "this side, here"
+        }
+      ]
+    },
+    {
+      "character": "紧",
+      "pinyin": [
+        "jǐn"
+      ],
+      "meanings": [
+        "tight; close; urgent"
+      ],
+      "commonWords": [
+        {
+          "word": "紧张",
+          "pinyin": "jǐn zhāng",
+          "meaning": "nervous, tense"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent"
+        }
+      ]
+    },
+    {
+      "character": "急",
+      "pinyin": [
+        "jí"
+      ],
+      "meanings": [
+        "urgent; anxious; in a hurry"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "anxious, worried"
+        },
+        {
+          "word": "急事",
+          "pinyin": "jí shì",
+          "meaning": "urgent matter"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "Put 一边 before each of two action verbs to say that two things happen at the same time. The subject normally comes before the first 一边, and the second 一边 is needed before the second action.",
+      "usage": "Both actions are done by the same subject, and the subject can be left out before the second 一边. Each 一边 is followed by a verb phrase.",
+      "storyExample": {
+        "chinese": "张婷点了点头，一边看书，一边回朋友的消息。",
+        "pinyin": "Zhāng Tíng diǎn le diǎn tóu, yī biān kàn shū, yī biān huí péng you de xiāo xi.",
+        "english": "Zhang Ting nodded, and while reading she also replied to a friend’s messages."
+      },
+      "extraExample": {
+        "chinese": "他一边喝咖啡，一边看报纸。",
+        "pinyin": "Tā yī biān hē kāfēi, yī biān kàn bàozhǐ.",
+        "english": "He drinks coffee while reading the newspaper."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小李和张婷为什么去图书馆？",
+      "questionEnglish": "Why did Xiao Li and Zhang Ting go to the library?",
+      "options": [
+        "去看电影",
+        "复习考试",
+        "借书"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The story says Xiao Li has an exam at his company next week, so he arranged to study with Zhang Ting at the library."
+    },
+    {
+      "question": "张婷在图书馆一直做什么？",
+      "questionEnglish": "What was Zhang Ting doing at the library all the time?",
+      "options": [
+        "一直看手机",
+        "一直在睡觉",
+        "一直在写字"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The story says that at the library she kept looking at her phone (一直看手机), and later she also watched a video."
+    },
+    {
+      "question": "小李提出了什么办法？",
+      "questionEnglish": "What method did Xiao Li suggest?",
+      "options": [
+        "每天不复习",
+        "把书都带回家",
+        "每学习二十五分钟休息五分钟"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Xiao Li asked them to put their phones in their bags, study for twenty-five minutes, then rest for five minutes."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "studying for an exam with a friend who keeps getting distracted",
+    "generatedAt": "2026-12-07T23:45:17.256Z",
+    "warnings": []
+  }
+}

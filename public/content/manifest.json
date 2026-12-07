@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T23:11:24.807Z",
+  "updatedAt": "2026-12-07T23:45:17.256Z",
   "stories": [
+    {
+      "id": "2026-12-07-work-study",
+      "date": "2026-12-07",
+      "file": "stories/2026-12-07-work-study.json",
+      "title": "手机和考试",
+      "titleEnglish": "Phones and the Exam",
+      "topic": "work-study",
+      "pathId": "work-and-study",
+      "pathStep": 1,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 244,
+      "generatedAt": "2026-12-07T23:45:17.256Z"
+    },
     {
       "id": "2026-12-06-travel",
       "date": "2026-12-06",
