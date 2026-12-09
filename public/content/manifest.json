@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T23:45:17.256Z",
+  "updatedAt": "2026-12-09T00:39:27.954Z",
   "stories": [
+    {
+      "id": "2026-12-09-health-routine",
+      "date": "2026-12-09",
+      "file": "stories/2026-12-09-health-routine.json",
+      "title": "没睡好",
+      "titleEnglish": "Didn't Sleep Well",
+      "topic": "health-routine",
+      "pathId": "everyday-life",
+      "pathStep": 1,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 236,
+      "generatedAt": "2026-12-09T00:39:27.954Z"
+    },
     {
       "id": "2026-12-07-work-study",
       "date": "2026-12-07",
