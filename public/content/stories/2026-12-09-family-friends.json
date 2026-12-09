@@ -1,0 +1,1502 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-09-family-friends",
+  "date": "2026-12-09",
+  "title": "教妈妈用手机",
+  "titlePinyin": "jiāo mā ma yòng shǒu jī",
+  "titleEnglish": "Teaching Mum to Use a Phone",
+  "topic": "family-friends",
+  "pathId": "everyday-life",
+  "pathStep": 2,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "妈妈生日那天，陈欣送给她一部新手机。",
+      "english": "For Mum's birthday, Chen Xin gave her a new phone.",
+      "tokens": [
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "生日",
+          "pinyin": "shēng rì",
+          "gloss": "birthday"
+        },
+        {
+          "text": "那天",
+          "pinyin": "nà tiān",
+          "gloss": "that day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "送给",
+          "pinyin": "sòng gěi",
+          "gloss": "give (as a gift)"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "一部",
+          "pinyin": "yī bù",
+          "gloss": "one (for a phone)",
+          "pinyinNote": "一 is spoken yí here because the next syllable is fourth tone (部 bù)."
+        },
+        {
+          "text": "新",
+          "pinyin": "xīn",
+          "gloss": "new"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "妈妈很高兴，可是她不太会用。",
+      "english": "Mum was very happy, but she was not very good at using it.",
+      "tokens": [
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāo xìng",
+          "gloss": "happy"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú here because the next syllable is fourth tone (太 tài)."
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "very (after 不, not very)"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "know how to"
+        },
+        {
+          "text": "用",
+          "pinyin": "yòng",
+          "gloss": "use"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她每次想发照片，都不知道在哪里。",
+      "english": "Every time she wanted to send a photo, she had no idea where to press.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "每次",
+          "pinyin": "měi cì",
+          "gloss": "every time"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "want to"
+        },
+        {
+          "text": "发",
+          "pinyin": "fā",
+          "gloss": "send"
+        },
+        {
+          "text": "照片",
+          "pinyin": "zhào piàn",
+          "gloss": "photo",
+          "vocab": "照片"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "(emphasis) still"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhī dào",
+          "gloss": "know"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "哪里",
+          "pinyin": "nǎ lǐ",
+          "gloss": "where"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "陈欣说：“没关系，周末我回家教你。”",
+      "english": "Chen Xin said, “It doesn't matter. I'll come home at the weekend and teach you.”",
+      "tokens": [
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "没关系",
+          "pinyin": "méi guān xi",
+          "gloss": "it doesn't matter"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "周末",
+          "pinyin": "zhōu mò",
+          "gloss": "weekend"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "回家",
+          "pinyin": "huí jiā",
+          "gloss": "go home"
+        },
+        {
+          "text": "教",
+          "pinyin": "jiāo",
+          "gloss": "teach"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "周末，陈欣回到父母家。",
+      "english": "At the weekend, Chen Xin went back to her parents' home.",
+      "tokens": [
+        {
+          "text": "周末",
+          "pinyin": "zhōu mò",
+          "gloss": "weekend"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "回到",
+          "pinyin": "huí dào",
+          "gloss": "return to"
+        },
+        {
+          "text": "父母",
+          "pinyin": "fù mǔ",
+          "gloss": "parents"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "gloss": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她先教妈妈打开屏幕，一边说，一边做给妈妈看。",
+      "english": "She first showed Mum how to turn on the screen, talking and demonstrating at the same time.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "教",
+          "pinyin": "jiāo",
+          "gloss": "teach"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎ kāi",
+          "gloss": "turn on"
+        },
+        {
+          "text": "屏幕",
+          "pinyin": "píng mù",
+          "gloss": "screen",
+          "vocab": "屏幕"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (doing two things)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "talk"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (doing two things)"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "gloss": "do (a demonstration)"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "for"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to see"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "妈妈学得很认真，可是没过多久就忘了。",
+      "english": "Mum studied very seriously, but before long she had forgotten.",
+      "tokens": [
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "gloss": "study"
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "gloss": "(links verb to result)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "认真",
+          "pinyin": "rèn zhēn",
+          "gloss": "serious, earnest",
+          "vocab": "认真"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "没过多久",
+          "pinyin": "méi guò duō jiǔ",
+          "gloss": "before long"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "忘",
+          "pinyin": "wàng",
+          "gloss": "forget"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她还不小心把一张照片删掉了。",
+      "english": "She also accidentally deleted one photo.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "also"
+        },
+        {
+          "text": "不小心",
+          "pinyin": "bù xiǎo xīn",
+          "gloss": "by accident"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "一张",
+          "pinyin": "yī zhāng",
+          "gloss": "one (for a photo)"
+        },
+        {
+          "text": "照片",
+          "pinyin": "zhào piàn",
+          "gloss": "photo",
+          "vocab": "照片"
+        },
+        {
+          "text": "删掉",
+          "pinyin": "shān diào",
+          "gloss": "delete"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "陈欣发现妈妈的眼睛看不清楚屏幕上的字。",
+      "english": "Chen Xin noticed that Mum's eyes could not see the words on the screen clearly.",
+      "tokens": [
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "notice",
+          "vocab": "发现"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "'s"
+        },
+        {
+          "text": "眼睛",
+          "pinyin": "yǎn jing",
+          "gloss": "eyes"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "see"
+        },
+        {
+          "text": "不",
+          "pinyin": "bu",
+          "gloss": "(potential form)",
+          "pinyinNote": "不 is neutral in this potential form (看不清楚 kàn bu qīng chu)."
+        },
+        {
+          "text": "清楚",
+          "pinyin": "qīng chu",
+          "gloss": "clearly, clear",
+          "vocab": "清楚"
+        },
+        {
+          "text": "屏幕",
+          "pinyin": "píng mù",
+          "gloss": "screen",
+          "vocab": "屏幕"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "on"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(linking particle)"
+        },
+        {
+          "text": "字",
+          "pinyin": "zì",
+          "gloss": "word, character"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "陈欣把字调大，又写了一张纸条。",
+      "english": "Chen Xin made the text bigger on the phone and also wrote a short note.",
+      "tokens": [
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "字",
+          "pinyin": "zì",
+          "gloss": "text"
+        },
+        {
+          "text": "调大",
+          "pinyin": "tiáo dà",
+          "gloss": "turn up, make bigger"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "also"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "一张",
+          "pinyin": "yī zhāng",
+          "gloss": "one (for a sheet)"
+        },
+        {
+          "text": "纸条",
+          "pinyin": "zhǐ tiáo",
+          "gloss": "short note"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "纸条上的字都很大，妈妈看得清楚多了。",
+      "english": "The words on the note were large, and Mum could see much more clearly.",
+      "tokens": [
+        {
+          "text": "纸条",
+          "pinyin": "zhǐ tiáo",
+          "gloss": "short note"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "on"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(linking particle)"
+        },
+        {
+          "text": "字",
+          "pinyin": "zì",
+          "gloss": "words"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "gloss": "big"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "see"
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "gloss": "(links verb to result)"
+        },
+        {
+          "text": "清楚",
+          "pinyin": "qīng chu",
+          "gloss": "clearly, clear",
+          "vocab": "清楚"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "much (more)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "妈妈说：“你别着急，我慢慢学。”",
+      "english": "Mum said, “Don't worry, I'll learn slowly.”",
+      "tokens": [
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don't"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "worry, be anxious",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "慢慢",
+          "pinyin": "màn màn",
+          "gloss": "slowly"
+        },
+        {
+          "text": "学",
+          "pinyin": "xué",
+          "gloss": "learn"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "陈欣看着妈妈认真的样子，心里很感动。",
+      "english": "Watching her mother's serious effort, Chen Xin felt deeply moved.",
+      "tokens": [
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "看着",
+          "pinyin": "kàn zhe",
+          "gloss": "watching"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "认真",
+          "pinyin": "rèn zhēn",
+          "gloss": "serious, earnest",
+          "vocab": "认真"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(linking particle)"
+        },
+        {
+          "text": "样子",
+          "pinyin": "yàng zi",
+          "gloss": "look, appearance"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "心里",
+          "pinyin": "xīn lǐ",
+          "gloss": "in one's heart"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "感动",
+          "pinyin": "gǎn dòng",
+          "gloss": "moved, touched",
+          "vocab": "感动"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "一个星期以后，妈妈给陈欣发来一条消息。",
+      "english": "A week later, Mum sent Chen Xin a message.",
+      "tokens": [
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one",
+          "pinyinNote": "一 is spoken yí before the fourth-tone 个 (gè)."
+        },
+        {
+          "text": "星期",
+          "pinyin": "xīng qī",
+          "gloss": "week"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "later"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to"
+        },
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "发来",
+          "pinyin": "fā lái",
+          "gloss": "send (to me)"
+        },
+        {
+          "text": "一条",
+          "pinyin": "yī tiáo",
+          "gloss": "one (for a message)"
+        },
+        {
+          "text": "消息",
+          "pinyin": "xiāo xi",
+          "gloss": "message"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她在消息里说：“我现在会发照片了，还会打视频电话。”",
+      "english": "In the message she wrote, “Now I can send photos, and I can even make video calls.”",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "in"
+        },
+        {
+          "text": "消息",
+          "pinyin": "xiāo xi",
+          "gloss": "message"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "in"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "现在",
+          "pinyin": "xiàn zài",
+          "gloss": "now"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "can"
+        },
+        {
+          "text": "发",
+          "pinyin": "fā",
+          "gloss": "send"
+        },
+        {
+          "text": "照片",
+          "pinyin": "zhào piàn",
+          "gloss": "photo",
+          "vocab": "照片"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(new ability)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "also"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "can"
+        },
+        {
+          "text": "打",
+          "pinyin": "dǎ",
+          "gloss": "make (a call)"
+        },
+        {
+          "text": "视频",
+          "pinyin": "shì pín",
+          "gloss": "video"
+        },
+        {
+          "text": "电话",
+          "pinyin": "diàn huà",
+          "gloss": "phone call"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "陈欣笑了，她知道只要多练习，就不难了。",
+      "english": "Chen Xin smiled; she knew that as long as she practised more, it would not be hard any more.",
+      "tokens": [
+        {
+          "text": "陈欣",
+          "pinyin": "Chén Xīn",
+          "gloss": "Chen Xin (a name)"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "smile"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhī dào",
+          "gloss": "know"
+        },
+        {
+          "text": "只要",
+          "pinyin": "zhǐ yào",
+          "gloss": "as long as"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "more"
+        },
+        {
+          "text": "练习",
+          "pinyin": "liàn xí",
+          "gloss": "practise",
+          "vocab": "练习"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "难",
+          "pinyin": "nán",
+          "gloss": "difficult"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "For Mum's birthday, Chen Xin gave her a new phone. Mum was very happy, but she was not very good at using it. Every time she wanted to send a photo, she had no idea where to press. Chen Xin said, “It doesn't matter. I'll come home at the weekend and teach you.”\n\nAt the weekend, Chen Xin went back to her parents' home. She first showed Mum how to turn on the screen, talking and demonstrating at the same time. Mum studied very seriously, but before long she had forgotten. She also accidentally deleted one photo. Chen Xin noticed that Mum's eyes could not see the words on the screen clearly.\n\nChen Xin made the text bigger on the phone and also wrote a short note. The words on the note were large, and Mum could see much more clearly. Mum said, “Don't worry, I'll learn slowly.” Watching her mother's serious effort, Chen Xin felt deeply moved.\n\nA week later, Mum sent Chen Xin a message. In the message she wrote, “Now I can send photos, and I can even make video calls.” Chen Xin smiled; she knew that as long as she practised more, it would not be hard any more.",
+  "vocabulary": [
+    {
+      "word": "照片",
+      "pinyin": "zhào piàn",
+      "meaning": "photo, picture",
+      "partOfSpeech": "noun",
+      "contextMeaning": "a photo; one of Mum's photos was deleted by accident, and Mum wanted to send photos",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我想把这张照片发给妈妈。",
+        "pinyin": "Wǒ xiǎng bǎ zhè zhāng zhào piàn fā gěi mā ma.",
+        "english": "I want to send this photo to Mum."
+      },
+      "characterBreakdown": [
+        {
+          "character": "照",
+          "meaning": "to shine; to take a photo"
+        },
+        {
+          "character": "片",
+          "meaning": "slice, piece, film"
+        }
+      ]
+    },
+    {
+      "word": "屏幕",
+      "pinyin": "píng mù",
+      "meaning": "screen (of a device)",
+      "partOfSpeech": "noun",
+      "contextMeaning": "the phone screen that Mum could not see clearly",
+      "hskLevel": null,
+      "hskSource": "none",
+      "introduction": "new",
+      "example": {
+        "chinese": "这个屏幕很大。",
+        "pinyin": "Zhè ge píng mù hěn dà.",
+        "english": "This screen is very big."
+      },
+      "characterBreakdown": [
+        {
+          "character": "屏",
+          "meaning": "screen, shield"
+        },
+        {
+          "character": "幕",
+          "meaning": "curtain, screen"
+        }
+      ]
+    },
+    {
+      "word": "清楚",
+      "pinyin": "qīng chu",
+      "meaning": "clear, clearly",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "clear enough to see the words",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "这个字写得很清楚。",
+        "pinyin": "Zhè ge zì xiě de hěn qīng chu.",
+        "english": "This character is written very clearly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "清",
+          "meaning": "clear"
+        },
+        {
+          "character": "楚",
+          "meaning": "clear, distinct"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "to worry, be anxious",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "worried; Mum tells Chen Xin not to worry",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "下雨了，我很着急。",
+        "pinyin": "Xià yǔ le, wǒ hěn zháo jí.",
+        "english": "It started raining, and I was very worried."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "urgent, anxious"
+        }
+      ]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "to discover, notice",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Chen Xin notices that Mum cannot see the words clearly",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我发现他今天很高兴。",
+        "pinyin": "Wǒ fā xiàn tā jīn tiān hěn gāo xìng.",
+        "english": "I noticed that he was very happy today."
+      },
+      "characterBreakdown": [
+        {
+          "character": "发",
+          "meaning": "send out, emit"
+        },
+        {
+          "character": "现",
+          "meaning": "appear, present"
+        }
+      ]
+    },
+    {
+      "word": "感动",
+      "pinyin": "gǎn dòng",
+      "meaning": "to be moved, touched",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Chen Xin is deeply moved by her mother's effort",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "这个故事让我很感动。",
+        "pinyin": "Zhè ge gù shi ràng wǒ hěn gǎn dòng.",
+        "english": "This story moved me a lot."
+      },
+      "characterBreakdown": [
+        {
+          "character": "感",
+          "meaning": "feel, sense"
+        },
+        {
+          "character": "动",
+          "meaning": "move"
+        }
+      ]
+    },
+    {
+      "word": "练习",
+      "pinyin": "liàn xí",
+      "meaning": "to practise; exercise",
+      "partOfSpeech": "verb",
+      "contextMeaning": "practising how to use the phone",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我每天练习说汉语。",
+        "pinyin": "Wǒ měi tiān liàn xí shuō Hàn yǔ.",
+        "english": "I practise speaking Chinese every day."
+      },
+      "characterBreakdown": [
+        {
+          "character": "练",
+          "meaning": "practise, train"
+        },
+        {
+          "character": "习",
+          "meaning": "practise, study"
+        }
+      ]
+    },
+    {
+      "word": "认真",
+      "pinyin": "rèn zhēn",
+      "meaning": "serious, earnest, conscientious",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Mum studies very seriously",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他工作很认真。",
+        "pinyin": "Tā gōng zuò hěn rèn zhēn.",
+        "english": "He works very conscientiously."
+      },
+      "characterBreakdown": [
+        {
+          "character": "认",
+          "meaning": "recognise, know (meaning not obvious in this word)"
+        },
+        {
+          "character": "真",
+          "meaning": "true, real"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "照",
+      "pinyin": [
+        "zhào"
+      ],
+      "meanings": [
+        "to shine",
+        "to take a photo"
+      ],
+      "commonWords": [
+        {
+          "word": "照相",
+          "pinyin": "zhào xiàng",
+          "meaning": "to take a photo"
+        },
+        {
+          "word": "照顾",
+          "pinyin": "zhào gù",
+          "meaning": "to look after"
+        },
+        {
+          "word": "护照",
+          "pinyin": "hù zhào",
+          "meaning": "passport"
+        }
+      ]
+    },
+    {
+      "character": "片",
+      "pinyin": [
+        "piàn"
+      ],
+      "meanings": [
+        "slice, piece",
+        "film, sheet"
+      ],
+      "commonWords": [
+        {
+          "word": "照片",
+          "pinyin": "zhào piàn",
+          "meaning": "photo"
+        },
+        {
+          "word": "名片",
+          "pinyin": "míng piàn",
+          "meaning": "business card"
+        },
+        {
+          "word": "卡片",
+          "pinyin": "kǎ piàn",
+          "meaning": "card"
+        }
+      ]
+    },
+    {
+      "character": "感",
+      "pinyin": [
+        "gǎn"
+      ],
+      "meanings": [
+        "to feel",
+        "to sense"
+      ],
+      "commonWords": [
+        {
+          "word": "感觉",
+          "pinyin": "gǎn jué",
+          "meaning": "to feel"
+        },
+        {
+          "word": "感谢",
+          "pinyin": "gǎn xiè",
+          "meaning": "to thank"
+        },
+        {
+          "word": "感冒",
+          "pinyin": "gǎn mào",
+          "meaning": "a cold (illness)"
+        }
+      ]
+    },
+    {
+      "character": "动",
+      "pinyin": [
+        "dòng"
+      ],
+      "meanings": [
+        "to move"
+      ],
+      "commonWords": [
+        {
+          "word": "运动",
+          "pinyin": "yùn dòng",
+          "meaning": "sport, exercise"
+        },
+        {
+          "word": "动物",
+          "pinyin": "dòng wù",
+          "meaning": "animal"
+        },
+        {
+          "word": "行动",
+          "pinyin": "xíng dòng",
+          "meaning": "action"
+        }
+      ]
+    },
+    {
+      "character": "认",
+      "pinyin": [
+        "rèn"
+      ],
+      "meanings": [
+        "to recognise",
+        "to know"
+      ],
+      "commonWords": [
+        {
+          "word": "认识",
+          "pinyin": "rèn shi",
+          "meaning": "to know (a person)"
+        },
+        {
+          "word": "认为",
+          "pinyin": "rèn wéi",
+          "meaning": "to believe, think"
+        },
+        {
+          "word": "认得",
+          "pinyin": "rèn de",
+          "meaning": "to recognise"
+        }
+      ]
+    },
+    {
+      "character": "练",
+      "pinyin": [
+        "liàn"
+      ],
+      "meanings": [
+        "to practise",
+        "to train"
+      ],
+      "commonWords": [
+        {
+          "word": "练习",
+          "pinyin": "liàn xí",
+          "meaning": "to practise"
+        },
+        {
+          "word": "训练",
+          "pinyin": "xùn liàn",
+          "meaning": "to train"
+        },
+        {
+          "word": "锻炼",
+          "pinyin": "duàn liàn",
+          "meaning": "to exercise"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "一边 + verb, 一边 + verb means one person does two actions at the same time. In the story, Chen Xin talks and demonstrates on the phone together.",
+      "usage": "The subject normally comes before the first 一边, and both actions are done by the same person.",
+      "storyExample": {
+        "chinese": "她先教妈妈打开屏幕，一边说，一边做给妈妈看。",
+        "pinyin": "Tā xiān jiāo mā ma dǎ kāi píng mù, yī biān shuō, yī biān zuò gěi mā ma kàn.",
+        "english": "She first showed Mum how to turn on the screen, talking and demonstrating at the same time."
+      },
+      "extraExample": {
+        "chinese": "他一边吃饭，一边看电视。",
+        "pinyin": "Tā yī biān chī fàn, yī biān kàn diàn shì.",
+        "english": "He eats while watching TV."
+      }
+    },
+    {
+      "pattern": "把 + object + verb + result",
+      "name": "The 把 sentence",
+      "explanation": "把 puts the thing being handled before the verb. The verb is then followed by a result word or a place word that shows what happened to the object.",
+      "usage": "Put the object right after 把, then the verb with a result word (such as 掉) or a place phrase (such as 在桌子上) after it.",
+      "storyExample": {
+        "chinese": "她还不小心把一张照片删掉了。",
+        "pinyin": "Tā hái bù xiǎo xīn bǎ yī zhāng zhào piàn shān diào le.",
+        "english": "She also accidentally deleted one photo."
+      },
+      "extraExample": {
+        "chinese": "我把书放在桌子上。",
+        "pinyin": "Wǒ bǎ shū fàng zài zhuō zi shàng.",
+        "english": "I put the book on the table."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "陈欣送给妈妈什么？",
+      "questionEnglish": "What did Chen Xin give Mum?",
+      "options": [
+        "一本书",
+        "一部新手机",
+        "一件衣服"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "In the first paragraph, for Mum's birthday Chen Xin gave her a new phone (一部新手机)."
+    },
+    {
+      "question": "陈欣周末为什么回家？",
+      "questionEnglish": "Why did Chen Xin go home at the weekend?",
+      "options": [
+        "回家吃饭",
+        "去看朋友",
+        "教妈妈用手机"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Chen Xin said she would come home at the weekend to teach Mum (周末我回家教你), so the answer is teaching Mum to use the phone."
+    },
+    {
+      "question": "陈欣为什么把字调大？",
+      "questionEnglish": "Why did Chen Xin make the text bigger?",
+      "options": [
+        "妈妈的眼睛看不清楚",
+        "手机坏了",
+        "妈妈不想学了"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Chen Xin noticed that Mum's eyes could not see the words on the screen clearly (陈欣发现妈妈的眼睛看不清楚屏幕上的字), so she made the text bigger."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "teaching a parent to use a new phone",
+    "generatedAt": "2026-12-09T22:01:54.774Z",
+    "warnings": [
+      "pinyin tone differs for \"一张\": story \"yī zhāng\", pinyin-pro \"yì zhāng\"",
+      "pinyin tone differs for \"一条\": story \"yī tiáo\", pinyin-pro \"yì tiáo\""
+    ]
+  }
+}

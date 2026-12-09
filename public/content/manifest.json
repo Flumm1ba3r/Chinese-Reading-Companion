@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T00:39:27.954Z",
+  "updatedAt": "2026-12-09T22:01:54.774Z",
   "stories": [
+    {
+      "id": "2026-12-09-family-friends",
+      "date": "2026-12-09",
+      "file": "stories/2026-12-09-family-friends.json",
+      "title": "教妈妈用手机",
+      "titleEnglish": "Teaching Mum to Use a Phone",
+      "topic": "family-friends",
+      "pathId": "everyday-life",
+      "pathStep": 2,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 240,
+      "generatedAt": "2026-12-09T22:01:54.774Z"
+    },
     {
       "id": "2026-12-09-health-routine",
       "date": "2026-12-09",
