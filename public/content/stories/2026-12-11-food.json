@@ -1,0 +1,1527 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-11-food",
+  "date": "2026-12-11",
+  "title": "谁点的菜",
+  "titlePinyin": "Shéi diǎn de cài",
+  "titleEnglish": "Who Ordered This Dish?",
+  "topic": "food",
+  "pathId": "at-the-restaurant",
+  "pathStep": 2,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "星期五晚上，公司的同事们去一家火锅店吃饭。",
+      "english": "On Friday evening, colleagues from the company went to a hotpot restaurant for dinner.",
+      "tokens": [
+        {
+          "text": "星期五",
+          "pinyin": "xīng qī wǔ",
+          "gloss": "Friday"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "同事",
+          "pinyin": "tóng shì",
+          "gloss": "colleague"
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "gloss": "(plural suffix)"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "一家",
+          "pinyin": "yī jiā",
+          "gloss": "a (for a business)",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "火锅店",
+          "pinyin": "huǒ guō diàn",
+          "gloss": "hotpot restaurant"
+        },
+        {
+          "text": "吃饭",
+          "pinyin": "chī fàn",
+          "gloss": "eat a meal"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "韩雪说：“今天大家随便点，想吃什么就点什么。”",
+      "english": "Han Xue said, “Let everyone order freely today, just pick whatever you want to eat.”",
+      "tokens": [
+        {
+          "text": "韩雪",
+          "pinyin": "Hán Xuě",
+          "gloss": "Han Xue (a colleague)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "今天",
+          "pinyin": "jīn tiān",
+          "gloss": "today"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "随便",
+          "pinyin": "suí biàn",
+          "gloss": "as you like, freely",
+          "vocab": "随便"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order (food)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "want"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "eat"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shén me",
+          "gloss": "what"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "just"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shén me",
+          "gloss": "whatever"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "马涛点了一个火锅，一半是辣的，一半是不辣的，因为赵静不能吃辣。",
+      "english": "Ma Tao ordered one hotpot, half spicy and half mild, because Zhao Jing cannot eat spicy food.",
+      "tokens": [
+        {
+          "text": "马涛",
+          "pinyin": "Mǎ Tāo",
+          "gloss": "Ma Tao (a colleague)"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one (measure word)",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "火锅",
+          "pinyin": "huǒ guō",
+          "gloss": "hotpot"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一半",
+          "pinyin": "yī bàn",
+          "gloss": "half",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "be"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(one that is)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一半",
+          "pinyin": "yī bàn",
+          "gloss": "half",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "be"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú here because the next syllable is fourth tone."
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(one that is)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "赵静",
+          "pinyin": "Zhào Jìng",
+          "gloss": "Zhao Jing (a colleague)"
+        },
+        {
+          "text": "不能",
+          "pinyin": "bù néng",
+          "gloss": "cannot"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "eat"
+        },
+        {
+          "text": "辣",
+          "pinyin": "là",
+          "gloss": "spicy food"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "菜点好以后，服务员拿来一大盘饺子。",
+      "english": "After the dishes were ordered, the waiter brought over a large plate of dumplings.",
+      "tokens": [
+        {
+          "text": "菜",
+          "pinyin": "cài",
+          "gloss": "dishes"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "(result) finished"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "waiter"
+        },
+        {
+          "text": "拿",
+          "pinyin": "ná",
+          "gloss": "bring"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "over (towards here)"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "a, one",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "大盘",
+          "pinyin": "dà pán",
+          "gloss": "large plate"
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumplings"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "桌上的火锅已经开了。",
+      "english": "The hotpot on the table was already bubbling.",
+      "tokens": [
+        {
+          "text": "桌上",
+          "pinyin": "zhuō shang",
+          "gloss": "on the table"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "火锅",
+          "pinyin": "huǒ guō",
+          "gloss": "hotpot"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "gloss": "boil, bubble"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "大家都很奇怪，因为谁也没点过这个。",
+      "english": "Everyone was puzzled, because nobody had ordered this.",
+      "tokens": [
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "奇怪",
+          "pinyin": "qí guài",
+          "gloss": "strange, puzzling"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "谁",
+          "pinyin": "shéi",
+          "gloss": "anyone"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "gloss": "also (with 谁 for 'no one')"
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "gloss": "did not"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order"
+        },
+        {
+          "text": "过",
+          "pinyin": "guo",
+          "gloss": "(experience marker)"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhè ge",
+          "gloss": "this"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "马涛问：“我们没点这个，是不是上错了？”",
+      "english": "Ma Tao asked, “We didn’t order this. Did you serve it to the wrong table?”",
+      "tokens": [
+        {
+          "text": "马涛",
+          "pinyin": "Mǎ Tāo",
+          "gloss": "Ma Tao"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "ask"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we"
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "gloss": "did not"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhè ge",
+          "gloss": "this"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "是不是",
+          "pinyin": "shì bu shì",
+          "gloss": "is it the case that",
+          "pinyinNote": "不 is neutral in this question (A不A pattern: shì bu shì)."
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "serve"
+        },
+        {
+          "text": "错",
+          "pinyin": "cuò",
+          "gloss": "wrongly"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员看了看电脑，说这盘饺子是提前点的。",
+      "english": "The waiter checked the computer and said this plate of dumplings had been ordered in advance.",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "waiter"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look at"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look"
+        },
+        {
+          "text": "电脑",
+          "pinyin": "diàn nǎo",
+          "gloss": "computer"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "gloss": "this"
+        },
+        {
+          "text": "盘",
+          "pinyin": "pán",
+          "gloss": "plate (measure word)"
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumplings"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "be"
+        },
+        {
+          "text": "提前",
+          "pinyin": "tí qián",
+          "gloss": "in advance",
+          "vocab": "提前"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "gloss": "order"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(completed, emphasis)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "坐在旁边的孙总笑着说：“是我提前安排的，赵静下个月要去北京工作，我想给她送行。”",
+      "english": "Boss Sun, sitting nearby, smiled and said, “I arranged it in advance. Zhao Jing is going to work in Běi jīng next month, and I want to see her off.”",
+      "tokens": [
+        {
+          "text": "坐",
+          "pinyin": "zuò",
+          "gloss": "sit"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "旁边",
+          "pinyin": "páng biān",
+          "gloss": "nearby"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(who is)"
+        },
+        {
+          "text": "孙总",
+          "pinyin": "Sūn Zǒng",
+          "gloss": "Boss Sun"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "smile"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(manner)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "be"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "提前",
+          "pinyin": "tí qián",
+          "gloss": "in advance",
+          "vocab": "提前"
+        },
+        {
+          "text": "安排",
+          "pinyin": "ān pái",
+          "gloss": "arrange",
+          "vocab": "安排"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(completed, emphasis)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "赵静",
+          "pinyin": "Zhào Jìng",
+          "gloss": "Zhao Jing"
+        },
+        {
+          "text": "下个月",
+          "pinyin": "xià ge yuè",
+          "gloss": "next month"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "will"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "北京",
+          "pinyin": "Běi jīng",
+          "gloss": "Beijing"
+        },
+        {
+          "text": "工作",
+          "pinyin": "gōng zuò",
+          "gloss": "work (a job)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "want"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "for"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "送行",
+          "pinyin": "sòng xíng",
+          "gloss": "see off"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "赵静听了很感动，眼睛都红了。",
+      "english": "Zhao Jing was touched, and her eyes turned red.",
+      "tokens": [
+        {
+          "text": "赵静",
+          "pinyin": "Zhào Jìng",
+          "gloss": "Zhao Jing"
+        },
+        {
+          "text": "听",
+          "pinyin": "tīng",
+          "gloss": "hear"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "感动",
+          "pinyin": "gǎn dòng",
+          "gloss": "touched, moved",
+          "vocab": "感动"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "眼睛",
+          "pinyin": "yǎn jing",
+          "gloss": "eyes"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "also"
+        },
+        {
+          "text": "红",
+          "pinyin": "hóng",
+          "gloss": "red"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "大家终于明白，这顿饭是为她准备的。",
+      "english": "Everyone finally understood that this meal had been prepared for her.",
+      "tokens": [
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "明白",
+          "pinyin": "míng bai",
+          "gloss": "understand"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "gloss": "this"
+        },
+        {
+          "text": "顿",
+          "pinyin": "dùn",
+          "gloss": "(measure for meals)"
+        },
+        {
+          "text": "饭",
+          "pinyin": "fàn",
+          "gloss": "meal"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "be"
+        },
+        {
+          "text": "为",
+          "pinyin": "wèi",
+          "gloss": "for"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "准备",
+          "pinyin": "zhǔn bèi",
+          "gloss": "prepare"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(completed, emphasis)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "韩雪笑着说：“你真会安排！”",
+      "english": "Han Xue smiled and said, “You really know how to arrange things!”",
+      "tokens": [
+        {
+          "text": "韩雪",
+          "pinyin": "Hán Xuě",
+          "gloss": "Han Xue"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "smile"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(manner)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "真",
+          "pinyin": "zhēn",
+          "gloss": "really"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "know how to"
+        },
+        {
+          "text": "安排",
+          "pinyin": "ān pái",
+          "gloss": "arrange",
+          "vocab": "安排"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "大家一边吃饺子一边聊天，虽然赵静要离开公司，但是大家都说以后还要常常见面。",
+      "english": "Everyone chatted while eating dumplings; although Zhao Jing was leaving the company, everyone said they would still often meet up.",
+      "tokens": [
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "at the same time (as)",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "eat"
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumplings"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "at the same time (as)",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "聊天",
+          "pinyin": "liáo tiān",
+          "gloss": "chat"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "虽然",
+          "pinyin": "suī rán",
+          "gloss": "although",
+          "vocab": "虽然"
+        },
+        {
+          "text": "赵静",
+          "pinyin": "Zhào Jìng",
+          "gloss": "Zhao Jing"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "will"
+        },
+        {
+          "text": "离开",
+          "pinyin": "lí kāi",
+          "gloss": "leave"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "in future"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "still"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "will"
+        },
+        {
+          "text": "常常",
+          "pinyin": "cháng cháng",
+          "gloss": "often"
+        },
+        {
+          "text": "见面",
+          "pinyin": "jiàn miàn",
+          "gloss": "meet"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "大家一起干杯，祝赵静一路顺利。",
+      "english": "Everyone raised their glasses together and wished Zhao Jing a smooth journey.",
+      "tokens": [
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yī qǐ",
+          "gloss": "together",
+          "pinyinNote": "一 is read yì here because the next syllable is third tone."
+        },
+        {
+          "text": "干杯",
+          "pinyin": "gān bēi",
+          "gloss": "cheers"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "祝",
+          "pinyin": "zhù",
+          "gloss": "wish"
+        },
+        {
+          "text": "赵静",
+          "pinyin": "Zhào Jìng",
+          "gloss": "Zhao Jing"
+        },
+        {
+          "text": "一路",
+          "pinyin": "yī lù",
+          "gloss": "all the way",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "顺利",
+          "pinyin": "shùn lì",
+          "gloss": "smoothly"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "On Friday evening, colleagues from the company went to a hotpot restaurant for dinner. Han Xue said, “Let everyone order freely today, just pick whatever you want to eat.” Ma Tao ordered one hotpot, half spicy and half mild, because Zhao Jing cannot eat spicy food.\n\nAfter the dishes were ordered, the waiter brought over a large plate of dumplings. The hotpot on the table was already bubbling. Everyone was puzzled, because nobody had ordered this. Ma Tao asked, “We didn’t order this. Did you serve it to the wrong table?” The waiter checked the computer and said this plate of dumplings had been ordered in advance.\n\nBoss Sun, sitting nearby, smiled and said, “I arranged it in advance. Zhao Jing is going to work in Běi jīng next month, and I want to see her off.”\n\nZhao Jing was touched, and her eyes turned red. Everyone finally understood that this meal had been prepared for her. Han Xue smiled and said, “You really know how to arrange things!” Everyone chatted while eating dumplings; although Zhao Jing was leaving the company, everyone said they would still often meet up. Everyone raised their glasses together and wished Zhao Jing a smooth journey.",
+  "vocabulary": [
+    {
+      "word": "随便",
+      "pinyin": "suí biàn",
+      "meaning": "casual, as you like; free",
+      "partOfSpeech": "adjective / adverb",
+      "contextMeaning": "order whatever you like, without choosing carefully",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "你随便坐，我去倒杯水。",
+        "pinyin": "nǐ suí biàn zuò, wǒ qù dào bēi shuǐ.",
+        "english": "Sit wherever you like, I'll go and pour you a glass of water."
+      },
+      "characterBreakdown": [
+        {
+          "character": "随",
+          "meaning": "to follow"
+        },
+        {
+          "character": "便",
+          "meaning": "convenient, easy"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "one side; (in 一边…一边…) at the same time",
+      "partOfSpeech": "adverb (in a pattern)",
+      "contextMeaning": "eating dumplings and chatting at the same time",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我一边听音乐，一边做饭。",
+        "pinyin": "wǒ yī biān tīng yīn yuè, yī biān zuò fàn.",
+        "english": "I listen to music while I cook."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side"
+        }
+      ]
+    },
+    {
+      "word": "虽然",
+      "pinyin": "suī rán",
+      "meaning": "although",
+      "partOfSpeech": "conjunction",
+      "contextMeaning": "although Zhao Jing is leaving, everyone still hopes to meet again",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "虽然天气很冷，但是大家还是来了。",
+        "pinyin": "suī rán tiān qì hěn lěng, dàn shì dà jiā hái shì lái le.",
+        "english": "Although the weather was very cold, everyone still came."
+      },
+      "characterBreakdown": [
+        {
+          "character": "虽",
+          "meaning": "although"
+        },
+        {
+          "character": "然",
+          "meaning": "so, like that (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally, in the end",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "everyone finally realised the meal had been prepared for Zhao Jing",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我等了一个小时，火车终于来了。",
+        "pinyin": "wǒ děng le yí ge xiǎo shí, huǒ chē zhōng yú lái le.",
+        "english": "I waited an hour, and the train finally arrived."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end, finish"
+        },
+        {
+          "character": "于",
+          "meaning": "at, in (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "感动",
+      "pinyin": "gǎn dòng",
+      "meaning": "to be moved, touched emotionally",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Zhao Jing was touched by the surprise meal",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "他的礼物让我很感动。",
+        "pinyin": "tā de lǐ wù ràng wǒ hěn gǎn dòng.",
+        "english": "His gift really touched me."
+      },
+      "characterBreakdown": [
+        {
+          "character": "感",
+          "meaning": "to feel"
+        },
+        {
+          "character": "动",
+          "meaning": "to move"
+        }
+      ]
+    },
+    {
+      "word": "安排",
+      "pinyin": "ān pái",
+      "meaning": "to arrange, plan",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Boss Sun arranged the dumplings in advance",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我已经安排好了明天的会议。",
+        "pinyin": "wǒ yǐ jīng ān pái hǎo le míng tiān de huì yì.",
+        "english": "I've already arranged tomorrow's meeting."
+      },
+      "characterBreakdown": [
+        {
+          "character": "安",
+          "meaning": "peaceful, settled"
+        },
+        {
+          "character": "排",
+          "meaning": "to arrange, to line up"
+        }
+      ]
+    },
+    {
+      "word": "提前",
+      "pinyin": "tí qián",
+      "meaning": "to do something ahead of time",
+      "partOfSpeech": "verb / adverb",
+      "contextMeaning": "the dumplings were ordered before the team arrived",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我们应该提前十分钟到车站。",
+        "pinyin": "wǒ men yīng gāi tí qián shí fēn zhōng dào chē zhàn.",
+        "english": "We should get to the station ten minutes early."
+      },
+      "characterBreakdown": [
+        {
+          "character": "提",
+          "meaning": "to lift, bring forward"
+        },
+        {
+          "character": "前",
+          "meaning": "front, before"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "感",
+      "pinyin": [
+        "gǎn"
+      ],
+      "meanings": [
+        "to feel",
+        "feeling",
+        "sense"
+      ],
+      "commonWords": [
+        {
+          "word": "感动",
+          "pinyin": "gǎn dòng",
+          "meaning": "to be moved emotionally"
+        },
+        {
+          "word": "感觉",
+          "pinyin": "gǎn jué",
+          "meaning": "feeling; to feel"
+        },
+        {
+          "word": "感谢",
+          "pinyin": "gǎn xiè",
+          "meaning": "to thank"
+        }
+      ]
+    },
+    {
+      "character": "动",
+      "pinyin": [
+        "dòng"
+      ],
+      "meanings": [
+        "to move",
+        "to act"
+      ],
+      "commonWords": [
+        {
+          "word": "运动",
+          "pinyin": "yùn dòng",
+          "meaning": "sport, exercise"
+        },
+        {
+          "word": "动物",
+          "pinyin": "dòng wù",
+          "meaning": "animal"
+        },
+        {
+          "word": "行动",
+          "pinyin": "xíng dòng",
+          "meaning": "action"
+        }
+      ]
+    },
+    {
+      "character": "安",
+      "pinyin": [
+        "ān"
+      ],
+      "meanings": [
+        "peaceful",
+        "safe",
+        "to settle"
+      ],
+      "commonWords": [
+        {
+          "word": "安全",
+          "pinyin": "ān quán",
+          "meaning": "safe, security"
+        },
+        {
+          "word": "安静",
+          "pinyin": "ān jìng",
+          "meaning": "quiet"
+        },
+        {
+          "word": "安排",
+          "pinyin": "ān pái",
+          "meaning": "to arrange"
+        }
+      ]
+    },
+    {
+      "character": "排",
+      "pinyin": [
+        "pái"
+      ],
+      "meanings": [
+        "row, line",
+        "to arrange"
+      ],
+      "commonWords": [
+        {
+          "word": "排队",
+          "pinyin": "pái duì",
+          "meaning": "to queue"
+        },
+        {
+          "word": "排名",
+          "pinyin": "pái míng",
+          "meaning": "ranking"
+        },
+        {
+          "word": "安排",
+          "pinyin": "ān pái",
+          "meaning": "to arrange"
+        }
+      ]
+    },
+    {
+      "character": "提",
+      "pinyin": [
+        "tí"
+      ],
+      "meanings": [
+        "to lift",
+        "to raise",
+        "to mention"
+      ],
+      "commonWords": [
+        {
+          "word": "提高",
+          "pinyin": "tí gāo",
+          "meaning": "to raise, improve"
+        },
+        {
+          "word": "提醒",
+          "pinyin": "tí xǐng",
+          "meaning": "to remind"
+        },
+        {
+          "word": "提前",
+          "pinyin": "tí qián",
+          "meaning": "in advance"
+        }
+      ]
+    },
+    {
+      "character": "前",
+      "pinyin": [
+        "qián"
+      ],
+      "meanings": [
+        "front",
+        "before",
+        "ago"
+      ],
+      "commonWords": [
+        {
+          "word": "以前",
+          "pinyin": "yǐ qián",
+          "meaning": "before, formerly"
+        },
+        {
+          "word": "前面",
+          "pinyin": "qián miàn",
+          "meaning": "in front"
+        },
+        {
+          "word": "前天",
+          "pinyin": "qián tiān",
+          "meaning": "the day before yesterday"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "虽然…但是…",
+      "name": "Although… but…",
+      "explanation": "Use 虽然 to state a fact and 但是 to introduce a contrasting point. The two words are used as a pair in one sentence, with 虽然 coming first.",
+      "usage": "Use it to contrast two facts or ideas that seem to go against each other.",
+      "storyExample": {
+        "chinese": "虽然赵静要离开公司，但是大家都说以后还要常常见面。",
+        "pinyin": "suī rán zhào jìng yào lí kāi gōng sī, dàn shì dà jiā dōu shuō yǐ hòu hái yào cháng cháng jiàn miàn.",
+        "english": "Although Zhao Jing was leaving the company, everyone said they would still often meet up."
+      },
+      "extraExample": {
+        "chinese": "虽然天气很冷，但是大家还是来了。",
+        "pinyin": "suī rán tiān qì hěn lěng, dàn shì dà jiā hái shì lái le.",
+        "english": "Although the weather was very cold, everyone still came."
+      }
+    },
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "Put 一边 before each of two verbs to show that two actions happen at the same time.",
+      "usage": "Use it with two action verbs that happen together, such as eating and chatting.",
+      "storyExample": {
+        "chinese": "大家一边吃饺子一边聊天",
+        "pinyin": "dà jiā yī biān chī jiǎo zi yī biān liáo tiān",
+        "english": "Everyone chatted while eating dumplings."
+      },
+      "extraExample": {
+        "chinese": "我一边听音乐，一边做饭。",
+        "pinyin": "wǒ yī biān tīng yīn yuè, yī biān zuò fàn.",
+        "english": "I listen to music while I cook."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "马涛为什么点了一半辣、一半不辣的火锅？",
+      "questionEnglish": "Why did Ma Tao order a hotpot that is half spicy and half mild?",
+      "options": [
+        "他很喜欢吃辣",
+        "赵静不能吃辣",
+        "服务员推荐的"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The story says Zhao Jing cannot eat spicy food, so Ma Tao ordered a split pot with one mild side."
+    },
+    {
+      "question": "那盘饺子是谁提前点的？",
+      "questionEnglish": "Who ordered the dumplings in advance?",
+      "options": [
+        "马涛",
+        "服务员",
+        "孙总"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The waiter confirmed the dumplings were ordered in advance, and Boss Sun says he arranged them to see Zhao Jing off."
+    },
+    {
+      "question": "赵静为什么很感动？",
+      "questionEnglish": "Why was Zhao Jing so moved?",
+      "options": [
+        "大家为她准备了这顿饭",
+        "她的饺子很好吃",
+        "她的菜点错了"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Everyone realises the meal was prepared for her, because Boss Sun arranged the dumplings to say goodbye to her."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a hotpot evening with colleagues and a dish nobody ordered",
+    "generatedAt": "2026-12-11T00:05:33.413Z",
+    "warnings": [
+      "pinyin tone differs for \"桌上\": story \"zhuō shang\", pinyin-pro \"zhuō shàng\"",
+      "pinyin tone differs for \"下个月\": story \"xià ge yuè\", pinyin-pro \"xià gè yuè\""
+    ]
+  }
+}
