@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:05:33.413Z",
+  "updatedAt": "2026-12-11T22:28:42.493Z",
   "stories": [
+    {
+      "id": "2026-12-11-problem-solving",
+      "date": "2026-12-11",
+      "file": "stories/2026-12-11-problem-solving.json",
+      "title": "厨房的水",
+      "titleEnglish": "Water in the Kitchen",
+      "topic": "problem-solving",
+      "pathId": "shopping-and-services",
+      "pathStep": 2,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 232,
+      "generatedAt": "2026-12-11T22:28:42.493Z"
+    },
     {
       "id": "2026-12-11-food",
       "date": "2026-12-11",

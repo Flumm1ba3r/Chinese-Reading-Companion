@@ -1,0 +1,1446 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-11-problem-solving",
+  "date": "2026-12-11",
+  "title": "厨房的水",
+  "titlePinyin": "Chú fáng de shuǐ",
+  "titleEnglish": "Water in the Kitchen",
+  "topic": "problem-solving",
+  "pathId": "shopping-and-services",
+  "pathStep": 2,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "半夜两点，林美突然醒了。",
+      "english": "At two in the morning, Lin Mei suddenly woke up.",
+      "tokens": [
+        {
+          "text": "半夜",
+          "pinyin": "bàn yè",
+          "gloss": "midnight, late at night"
+        },
+        {
+          "text": "两点",
+          "pinyin": "liǎng diǎn",
+          "gloss": "two o'clock"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "林美",
+          "pinyin": "Lín Měi",
+          "gloss": "Lin Mei (a name)"
+        },
+        {
+          "text": "突然",
+          "pinyin": "tū rán",
+          "gloss": "suddenly"
+        },
+        {
+          "text": "醒",
+          "pinyin": "xǐng",
+          "gloss": "wake up"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她听到厨房里有水在流，就起床去看。",
+      "english": "She heard water running in the kitchen, so she got up to look.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "听到",
+          "pinyin": "tīng dào",
+          "gloss": "hear"
+        },
+        {
+          "text": "厨房",
+          "pinyin": "chú fáng",
+          "gloss": "kitchen"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "inside"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "(progressive marker)"
+        },
+        {
+          "text": "流",
+          "pinyin": "liú",
+          "gloss": "flow"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "so, then"
+        },
+        {
+          "text": "起床",
+          "pinyin": "qǐ chuáng",
+          "gloss": "get up"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "开灯以后，她发现水从下面一直流出来，地上已经湿了一大片。",
+      "english": "After switching on the light, she saw water flowing out from underneath non-stop, and a large part of the floor was already wet.",
+      "tokens": [
+        {
+          "text": "开灯",
+          "pinyin": "kāi dēng",
+          "gloss": "turn on the light"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "discover, notice",
+          "vocab": "发现"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "gloss": "from"
+        },
+        {
+          "text": "下面",
+          "pinyin": "xià miàn",
+          "gloss": "underneath"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yī zhí",
+          "gloss": "non-stop, continuously",
+          "pinyinNote": "一 is spoken yì before zhí (second tone); the written pinyin keeps yī."
+        },
+        {
+          "text": "流",
+          "pinyin": "liú",
+          "gloss": "flow"
+        },
+        {
+          "text": "出来",
+          "pinyin": "chū lái",
+          "gloss": "come out"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "地上",
+          "pinyin": "dì shàng",
+          "gloss": "on the floor"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "湿",
+          "pinyin": "shī",
+          "gloss": "wet"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state particle)"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one (here: a)",
+          "pinyinNote": "一 is spoken yí before dà (fourth tone); the written pinyin keeps yī."
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "gloss": "big, large"
+        },
+        {
+          "text": "片",
+          "pinyin": "piàn",
+          "gloss": "area, patch"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "她先找来毛巾擦地，又拿了一个碗放在水流下面接水。",
+      "english": "First she fetched towels to wipe the floor, then she took a bowl and set it under the stream of water to catch the drips.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "找来",
+          "pinyin": "zhǎo lái",
+          "gloss": "fetch"
+        },
+        {
+          "text": "毛巾",
+          "pinyin": "máo jīn",
+          "gloss": "towel",
+          "vocab": "毛巾"
+        },
+        {
+          "text": "擦",
+          "pinyin": "cā",
+          "gloss": "wipe"
+        },
+        {
+          "text": "地",
+          "pinyin": "dì",
+          "gloss": "floor"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "then, also"
+        },
+        {
+          "text": "拿",
+          "pinyin": "ná",
+          "gloss": "take"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one (here: a)",
+          "pinyinNote": "一 is spoken yí before gè (fourth tone); the written pinyin keeps yī."
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "gloss": "(measure word)"
+        },
+        {
+          "text": "碗",
+          "pinyin": "wǎn",
+          "gloss": "bowl"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "put, set"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at, on"
+        },
+        {
+          "text": "水流",
+          "pinyin": "shuǐ liú",
+          "gloss": "stream of water"
+        },
+        {
+          "text": "下面",
+          "pinyin": "xià miàn",
+          "gloss": "under"
+        },
+        {
+          "text": "接",
+          "pinyin": "jiē",
+          "gloss": "catch"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "但是水越来越多，毛巾很快就湿了。",
+      "english": "But the water kept increasing, and the towels soon got wet.",
+      "tokens": [
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "越来越",
+          "pinyin": "yuè lái yuè",
+          "gloss": "more and more"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "many, much"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "毛巾",
+          "pinyin": "máo jīn",
+          "gloss": "towel",
+          "vocab": "毛巾"
+        },
+        {
+          "text": "很快",
+          "pinyin": "hěn kuài",
+          "gloss": "soon, quickly"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then, soon"
+        },
+        {
+          "text": "湿",
+          "pinyin": "shī",
+          "gloss": "wet"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她有点着急，想打电话给修理的人，可是已经很晚了，没有人接。",
+      "english": "She was a little anxious and wanted to call a repairman, but it was already very late and nobody answered.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "有点",
+          "pinyin": "yǒu diǎn",
+          "gloss": "a little"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious, worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "want to"
+        },
+        {
+          "text": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "gloss": "make a phone call"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to"
+        },
+        {
+          "text": "修理",
+          "pinyin": "xiū lǐ",
+          "gloss": "repair, repairman",
+          "vocab": "修理"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "person"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "晚",
+          "pinyin": "wǎn",
+          "gloss": "late"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "there was no"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "person"
+        },
+        {
+          "text": "接",
+          "pinyin": "jiē",
+          "gloss": "answer (a call)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "后来她想起墙上贴着一张修理公司的电话，就打了过去。",
+      "english": "Later she remembered a repair company's phone number stuck on the wall, so she called it.",
+      "tokens": [
+        {
+          "text": "后来",
+          "pinyin": "hòu lái",
+          "gloss": "later"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "想起",
+          "pinyin": "xiǎng qǐ",
+          "gloss": "remember"
+        },
+        {
+          "text": "墙上",
+          "pinyin": "qiáng shàng",
+          "gloss": "on the wall"
+        },
+        {
+          "text": "贴",
+          "pinyin": "tiē",
+          "gloss": "stick, paste"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(state particle)"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one (here: a)",
+          "pinyinNote": "一 is spoken yì before zhāng (first tone); the written pinyin keeps yī."
+        },
+        {
+          "text": "张",
+          "pinyin": "zhāng",
+          "gloss": "(measure word for flat things)"
+        },
+        {
+          "text": "修理",
+          "pinyin": "xiū lǐ",
+          "gloss": "repair",
+          "vocab": "修理"
+        },
+        {
+          "text": "公司",
+          "pinyin": "gōng sī",
+          "gloss": "company"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "电话",
+          "pinyin": "diàn huà",
+          "gloss": "phone number"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "so"
+        },
+        {
+          "text": "打",
+          "pinyin": "dǎ",
+          "gloss": "call (someone)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "过去",
+          "pinyin": "guò qù",
+          "gloss": "over (to call)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "电话里的人说，明天早上八点以后才有人来。",
+      "english": "The person on the phone said someone would only come after eight tomorrow morning.",
+      "tokens": [
+        {
+          "text": "电话",
+          "pinyin": "diàn huà",
+          "gloss": "phone"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "on (the phone)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "person"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "明天",
+          "pinyin": "míng tiān",
+          "gloss": "tomorrow"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "八点",
+          "pinyin": "bā diǎn",
+          "gloss": "eight o'clock"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "after"
+        },
+        {
+          "text": "才",
+          "pinyin": "cái",
+          "gloss": "only then"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "person"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "come"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "林美很担心，地上的水越来越多，可能会流到楼下去。",
+      "english": "Lin Mei was very worried; the water on the floor kept increasing and might flow down to the floor below.",
+      "tokens": [
+        {
+          "text": "林美",
+          "pinyin": "Lín Měi",
+          "gloss": "Lin Mei (a name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "担心",
+          "pinyin": "dān xīn",
+          "gloss": "worry",
+          "vocab": "担心"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "地上",
+          "pinyin": "dì shàng",
+          "gloss": "on the floor"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "越来越",
+          "pinyin": "yuè lái yuè",
+          "gloss": "more and more"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "many, much"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可能",
+          "pinyin": "kě néng",
+          "gloss": "may, might"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "will"
+        },
+        {
+          "text": "流",
+          "pinyin": "liú",
+          "gloss": "flow"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "to"
+        },
+        {
+          "text": "楼下",
+          "pinyin": "lóu xià",
+          "gloss": "downstairs, the floor below"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "(direction: away)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她仔细看，发现墙边有一个小开关，就用力把它关上。",
+      "english": "She looked carefully and noticed a small switch by the wall, so she pushed it hard to turn it off.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "仔细",
+          "pinyin": "zǐ xì",
+          "gloss": "carefully",
+          "vocab": "仔细"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "notice",
+          "vocab": "发现"
+        },
+        {
+          "text": "墙边",
+          "pinyin": "qiáng biān",
+          "gloss": "by the wall"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one (here: a)",
+          "pinyinNote": "一 is spoken yí before gè (fourth tone); the written pinyin keeps yī."
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "gloss": "(measure word)"
+        },
+        {
+          "text": "小",
+          "pinyin": "xiǎo",
+          "gloss": "small"
+        },
+        {
+          "text": "开关",
+          "pinyin": "kāi guān",
+          "gloss": "switch"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "so"
+        },
+        {
+          "text": "用力",
+          "pinyin": "yòng lì",
+          "gloss": "with force"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "gloss": "it"
+        },
+        {
+          "text": "关",
+          "pinyin": "guān",
+          "gloss": "turn off"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "(result: shut)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "水终于不流了。",
+      "english": "At last the water stopped flowing.",
+      "tokens": [
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally, at last",
+          "vocab": "终于"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "流",
+          "pinyin": "liú",
+          "gloss": "flow"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state particle)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "第二天早上，修理的人来了，很快就修好了。",
+      "english": "The next morning the repairman came and fixed it quickly.",
+      "tokens": [
+        {
+          "text": "第二天",
+          "pinyin": "dì èr tiān",
+          "gloss": "the next day"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "修理",
+          "pinyin": "xiū lǐ",
+          "gloss": "repair",
+          "vocab": "修理"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "person"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "come"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "很快",
+          "pinyin": "hěn kuài",
+          "gloss": "quickly"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "修好",
+          "pinyin": "xiū hǎo",
+          "gloss": "fix, get repaired"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他说：“这里松了，以后先关水，再叫人来。”",
+      "english": "He said, 'The spot here was loose. Next time, shut off the water first, then call someone to come.'",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "这里",
+          "pinyin": "zhè lǐ",
+          "gloss": "here"
+        },
+        {
+          "text": "松",
+          "pinyin": "sōng",
+          "gloss": "loose"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "关",
+          "pinyin": "guān",
+          "gloss": "shut off"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "then"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "gloss": "call"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "person"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "come"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "At two in the morning, Lin Mei suddenly woke up. She heard water running in the kitchen, so she got up to look. After switching on the light, she saw water flowing out from underneath non-stop, and a large part of the floor was already wet.\n\nFirst she fetched towels to wipe the floor, then she took a bowl and set it under the stream of water to catch the drips. But the water kept increasing, and the towels soon got wet. She was a little anxious and wanted to call a repairman, but it was already very late and nobody answered.\n\nLater she remembered a repair company's phone number stuck on the wall, so she called it. The person on the phone said someone would only come after eight tomorrow morning. Lin Mei was very worried; the water on the floor kept increasing and might flow down to the floor below. She looked carefully and noticed a small switch by the wall, so she pushed it hard to turn it off. At last the water stopped flowing.\n\nThe next morning the repairman came and fixed it quickly. He said, 'The spot here was loose. Next time, shut off the water first, then call someone to come.'",
+  "vocabulary": [
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, worried",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Lin Mei felt anxious because the water would not stop and nobody answered the phone.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，我马上就到。",
+        "pinyin": "Bié zháo jí, wǒ mǎ shàng jiù dào.",
+        "english": "Don't worry, I'll be there right away."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, to catch (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious, urgent"
+        }
+      ]
+    },
+    {
+      "word": "修理",
+      "pinyin": "xiū lǐ",
+      "meaning": "to repair, to fix",
+      "partOfSpeech": "verb",
+      "contextMeaning": "To fix the leaking pipe; the repairman who came the next morning.",
+      "hskLevel": 6,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我的自行车需要修理。",
+        "pinyin": "Wǒ de zì xíng chē xū yào xiū lǐ.",
+        "english": "My bicycle needs to be repaired."
+      },
+      "characterBreakdown": [
+        {
+          "character": "修",
+          "meaning": "to repair, to fix"
+        },
+        {
+          "character": "理",
+          "meaning": "to manage, to put in order"
+        }
+      ]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "to discover, to find out",
+      "partOfSpeech": "verb",
+      "contextMeaning": "She noticed the water and then found the small switch on the wall.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "他发现钱包丢了。",
+        "pinyin": "Tā fā xiàn qián bāo diū le.",
+        "english": "He found out that his wallet was lost."
+      },
+      "characterBreakdown": [
+        {
+          "character": "发",
+          "meaning": "to send out, to emit"
+        },
+        {
+          "character": "现",
+          "meaning": "now, present, to appear"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally, at last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "After all her efforts, the water finally stopped flowing.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们终于到家了。",
+        "pinyin": "Wǒ men zhōng yú dào jiā le.",
+        "english": "We finally got home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end, finish"
+        },
+        {
+          "character": "于",
+          "meaning": "at, in, to (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "仔细",
+      "pinyin": "zǐ xì",
+      "meaning": "careful, attentive to detail",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "She looked carefully and so noticed the small switch by the wall.",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "请你仔细听我说。",
+        "pinyin": "Qǐng nǐ zǐ xì tīng wǒ shuō.",
+        "english": "Please listen to me carefully."
+      },
+      "characterBreakdown": [
+        {
+          "character": "仔",
+          "meaning": "child, young animal (meaning not obvious in this word)"
+        },
+        {
+          "character": "细",
+          "meaning": "thin, fine, detailed"
+        }
+      ]
+    },
+    {
+      "word": "担心",
+      "pinyin": "dān xīn",
+      "meaning": "to worry",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Lin Mei was worried that the water would flow down to the floor below.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "妈妈很担心我。",
+        "pinyin": "Mā ma hěn dān xīn wǒ.",
+        "english": "Mum worries about me a lot."
+      },
+      "characterBreakdown": [
+        {
+          "character": "担",
+          "meaning": "to carry, to bear"
+        },
+        {
+          "character": "心",
+          "meaning": "heart, mind"
+        }
+      ]
+    },
+    {
+      "word": "毛巾",
+      "pinyin": "máo jīn",
+      "meaning": "towel",
+      "partOfSpeech": "noun",
+      "contextMeaning": "The towels she used to wipe the floor soon got wet.",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我用毛巾擦脸。",
+        "pinyin": "Wǒ yòng máo jīn cā liǎn.",
+        "english": "I use a towel to wipe my face."
+      },
+      "characterBreakdown": [
+        {
+          "character": "毛",
+          "meaning": "hair, fur (meaning not obvious in this word)"
+        },
+        {
+          "character": "巾",
+          "meaning": "cloth, towel"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "修",
+      "pinyin": [
+        "xiū"
+      ],
+      "meanings": [
+        "to repair, to fix",
+        "to build, to cultivate"
+      ],
+      "commonWords": [
+        {
+          "word": "修理",
+          "pinyin": "xiū lǐ",
+          "meaning": "to repair"
+        },
+        {
+          "word": "修好",
+          "pinyin": "xiū hǎo",
+          "meaning": "to fix, to get repaired"
+        },
+        {
+          "word": "修车",
+          "pinyin": "xiū chē",
+          "meaning": "to repair a vehicle"
+        }
+      ]
+    },
+    {
+      "character": "发",
+      "pinyin": [
+        "fā",
+        "fà"
+      ],
+      "meanings": [
+        "to send out, to discover (fā)",
+        "hair (fà)"
+      ],
+      "commonWords": [
+        {
+          "word": "发现",
+          "pinyin": "fā xiàn",
+          "meaning": "to discover"
+        },
+        {
+          "word": "出发",
+          "pinyin": "chū fā",
+          "meaning": "to set off"
+        },
+        {
+          "word": "发烧",
+          "pinyin": "fā shāo",
+          "meaning": "to have a fever"
+        }
+      ]
+    },
+    {
+      "character": "着",
+      "pinyin": [
+        "zháo",
+        "zhe"
+      ],
+      "meanings": [
+        "to touch, to reach (zháo)",
+        "particle showing a continued state (zhe)"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "anxious"
+        },
+        {
+          "word": "睡着",
+          "pinyin": "shuì zháo",
+          "meaning": "to fall asleep"
+        },
+        {
+          "word": "穿着",
+          "pinyin": "chuān zhe",
+          "meaning": "wearing"
+        }
+      ]
+    },
+    {
+      "character": "心",
+      "pinyin": [
+        "xīn"
+      ],
+      "meanings": [
+        "heart, mind"
+      ],
+      "commonWords": [
+        {
+          "word": "担心",
+          "pinyin": "dān xīn",
+          "meaning": "to worry"
+        },
+        {
+          "word": "小心",
+          "pinyin": "xiǎo xīn",
+          "meaning": "to be careful"
+        },
+        {
+          "word": "开心",
+          "pinyin": "kāi xīn",
+          "meaning": "happy"
+        }
+      ]
+    },
+    {
+      "character": "巾",
+      "pinyin": [
+        "jīn"
+      ],
+      "meanings": [
+        "cloth, towel"
+      ],
+      "commonWords": [
+        {
+          "word": "毛巾",
+          "pinyin": "máo jīn",
+          "meaning": "towel"
+        },
+        {
+          "word": "围巾",
+          "pinyin": "wéi jīn",
+          "meaning": "scarf"
+        },
+        {
+          "word": "纸巾",
+          "pinyin": "zhǐ jīn",
+          "meaning": "tissue"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "越来越 + adjective",
+      "name": "越来越 (more and more)",
+      "explanation": "Use 越来越 before an adjective to show that something keeps changing, getting more and more of a certain quality.",
+      "usage": "Put 越来越 directly in front of the adjective it describes, such as 越来越多 or 越来越冷.",
+      "storyExample": {
+        "chinese": "林美很担心，地上的水越来越多，可能会流到楼下去。",
+        "pinyin": "Lín Měi hěn dān xīn, dì shàng de shuǐ yuè lái yuè duō, kě néng huì liú dào lóu xià qù.",
+        "english": "Lin Mei was very worried; the water on the floor kept increasing and might flow down to the floor below."
+      },
+      "extraExample": {
+        "chinese": "天气越来越冷。",
+        "pinyin": "Tiān qì yuè lái yuè lěng.",
+        "english": "The weather is getting colder and colder."
+      }
+    },
+    {
+      "pattern": "把 + object + verb + 上",
+      "name": "把 sentence (moving the object before the verb)",
+      "explanation": "With 把, the object is placed before the verb, to say what was done to a specific thing. The verb is usually followed by a word such as 上 that shows the result.",
+      "usage": "Use 把 when you want to say what you did to a particular thing; put the object after 把 and the result word after the verb.",
+      "storyExample": {
+        "chinese": "她仔细看，发现墙边有一个小开关，就用力把它关上。",
+        "pinyin": "Tā zǐ xì kàn, fā xiàn qiáng biān yǒu yī gè xiǎo kāi guān, jiù yòng lì bǎ tā guān shàng.",
+        "english": "She looked carefully and noticed a small switch by the wall, so she pushed it hard to turn it off."
+      },
+      "extraExample": {
+        "chinese": "请你把门关上。",
+        "pinyin": "Qǐng nǐ bǎ mén guān shàng.",
+        "english": "Please close the door."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "林美为什么半夜醒了？",
+      "questionEnglish": "Why did Lin Mei wake up in the middle of the night?",
+      "options": [
+        "她听到有人敲门",
+        "她听到厨房里有水在流",
+        "她听到楼下有人说话"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "In paragraph 1, she heard water running in the kitchen, so she got up to look."
+    },
+    {
+      "question": "电话里的人说什么？",
+      "questionEnglish": "What did the person on the phone say?",
+      "options": [
+        "现在就有人来",
+        "明天下午才有人来",
+        "明天早上八点以后才有人来"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "In paragraph 3, the phone person said nobody would come until after eight the next morning."
+    },
+    {
+      "question": "林美是怎么让水停下来的？",
+      "questionEnglish": "How did Lin Mei stop the water?",
+      "options": [
+        "她找到小开关，把它关上了",
+        "她用毛巾把水擦干了",
+        "她打电话让修理的人马上来"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Towels could not keep up, so in paragraph 3 she looked carefully, found a small switch by the wall and turned it off, and the water stopped."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a water pipe leaking in the kitchen at night",
+    "generatedAt": "2026-12-11T22:28:42.493Z",
+    "warnings": []
+  }
+}
