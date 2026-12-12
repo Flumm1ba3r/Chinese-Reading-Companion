@@ -1,0 +1,1316 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-12-shopping",
+  "date": "2026-12-12",
+  "title": "付钱的问题",
+  "titlePinyin": "Fù qián de wèn tí",
+  "titleEnglish": "A Problem With Paying",
+  "topic": "shopping",
+  "pathId": "shopping-and-services",
+  "pathStep": 3,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "下班以后，小王在地铁站旁边的水果店买了两斤苹果，花了二十块钱。",
+      "english": "After work, Xiao Wang bought two jin of apples at a fruit shop beside the subway station, and they cost twenty yuan.",
+      "tokens": [
+        {
+          "text": "下班",
+          "pinyin": "xià bān",
+          "gloss": "get off work"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小王",
+          "pinyin": "Xiǎo Wáng",
+          "gloss": "Xiao Wang (name)"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at, in"
+        },
+        {
+          "text": "地铁站",
+          "pinyin": "dì tiě zhàn",
+          "gloss": "subway station"
+        },
+        {
+          "text": "旁边",
+          "pinyin": "páng biān",
+          "gloss": "beside"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "水果店",
+          "pinyin": "shuǐ guǒ diàn",
+          "gloss": "fruit shop"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "to buy"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "两斤",
+          "pinyin": "liǎng jīn",
+          "gloss": "two jin (500 g)"
+        },
+        {
+          "text": "苹果",
+          "pinyin": "píng guǒ",
+          "gloss": "apples"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "花",
+          "pinyin": "huā",
+          "gloss": "to spend"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "二十",
+          "pinyin": "èr shí",
+          "gloss": "twenty"
+        },
+        {
+          "text": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial)"
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他拿出手机想付钱，可是手机总是转圈，怎么也付不了钱。",
+      "english": "He took out his phone to pay, but it kept spinning and he could not pay at all.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "拿出",
+          "pinyin": "ná chū",
+          "gloss": "take out"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to want to"
+        },
+        {
+          "text": "付钱",
+          "pinyin": "fù qián",
+          "gloss": "to pay money",
+          "vocab": "付钱"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "总是",
+          "pinyin": "zǒng shì",
+          "gloss": "always, keeps (doing)"
+        },
+        {
+          "text": "转圈",
+          "pinyin": "zhuàn quān",
+          "gloss": "spin in circles"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "怎么",
+          "pinyin": "zěn me",
+          "gloss": "how"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "gloss": "(not) at all"
+        },
+        {
+          "text": "付",
+          "pinyin": "fù",
+          "gloss": "to pay"
+        },
+        {
+          "text": "不了",
+          "pinyin": "bù liǎo",
+          "gloss": "cannot (potential)"
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "原来这里的网很差。",
+      "english": "It turned out that the connection here was very poor.",
+      "tokens": [
+        {
+          "text": "原来",
+          "pinyin": "yuán lái",
+          "gloss": "it turns out"
+        },
+        {
+          "text": "这里",
+          "pinyin": "zhè lǐ",
+          "gloss": "here"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "网",
+          "pinyin": "wǎng",
+          "gloss": "network, connection"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "差",
+          "pinyin": "chà",
+          "gloss": "poor, bad"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "水果店的阿姨看了看他的手机，说：“你去门口试试吧，那里的网可能好一点。”",
+      "english": "The aunt at the fruit shop looked at his phone and said, “Why don't you try going to the door? The network there may be a bit better.”",
+      "tokens": [
+        {
+          "text": "水果店",
+          "pinyin": "shuǐ guǒ diàn",
+          "gloss": "fruit shop"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "阿姨",
+          "pinyin": "ā yí",
+          "gloss": "aunt (older woman)"
+        },
+        {
+          "text": "看了看",
+          "pinyin": "kàn le kan",
+          "gloss": "took a look at"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "him"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "门口",
+          "pinyin": "mén kǒu",
+          "gloss": "doorway, entrance"
+        },
+        {
+          "text": "试试",
+          "pinyin": "shì shi",
+          "gloss": "try"
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "gloss": "(suggestion particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "那里",
+          "pinyin": "nà lǐ",
+          "gloss": "there"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "网",
+          "pinyin": "wǎng",
+          "gloss": "network, connection"
+        },
+        {
+          "text": "可能",
+          "pinyin": "kě néng",
+          "gloss": "may, might"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "good"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a bit better",
+          "pinyinNote": "一 is spoken yì before the third-tone 点"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小王拿着苹果走到门口，站了很久，手机还是转圈。",
+      "english": "Xiao Wang carried the apples to the door and stood there for a long time, but the phone was still spinning.",
+      "tokens": [
+        {
+          "text": "小王",
+          "pinyin": "Xiǎo Wáng",
+          "gloss": "Xiao Wang (name)"
+        },
+        {
+          "text": "拿着",
+          "pinyin": "ná zhe",
+          "gloss": "holding"
+        },
+        {
+          "text": "苹果",
+          "pinyin": "píng guǒ",
+          "gloss": "apples"
+        },
+        {
+          "text": "走到",
+          "pinyin": "zǒu dào",
+          "gloss": "walk to"
+        },
+        {
+          "text": "门口",
+          "pinyin": "mén kǒu",
+          "gloss": "doorway, entrance"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "站",
+          "pinyin": "zhàn",
+          "gloss": "stand"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "很久",
+          "pinyin": "hěn jiǔ",
+          "gloss": "for a long time"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "还是",
+          "pinyin": "hái shì",
+          "gloss": "still"
+        },
+        {
+          "text": "转圈",
+          "pinyin": "zhuàn quān",
+          "gloss": "spin in circles"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "后面的客人等得很着急，小王更紧张了。",
+      "english": "The customers behind him were waiting very anxiously, and Xiao Wang became even more nervous.",
+      "tokens": [
+        {
+          "text": "后面",
+          "pinyin": "hòu miàn",
+          "gloss": "behind"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "客人",
+          "pinyin": "kè rén",
+          "gloss": "customers"
+        },
+        {
+          "text": "等",
+          "pinyin": "děng",
+          "gloss": "wait"
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "gloss": "(complement marker)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious, worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小王",
+          "pinyin": "Xiǎo Wáng",
+          "gloss": "Xiao Wang (name)"
+        },
+        {
+          "text": "更",
+          "pinyin": "gèng",
+          "gloss": "even more"
+        },
+        {
+          "text": "紧张",
+          "pinyin": "jǐn zhāng",
+          "gloss": "nervous",
+          "vocab": "紧张"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "阿姨看他着急的样子，笑着说：“别急，慢慢来，马上就好了。”",
+      "english": "Seeing how anxious he was, the aunt smiled and said, “Don't panic, take it slowly, it will be sorted out soon.”",
+      "tokens": [
+        {
+          "text": "阿姨",
+          "pinyin": "ā yí",
+          "gloss": "aunt (older woman)"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look at, see"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "him"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious, worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "样子",
+          "pinyin": "yàng zi",
+          "gloss": "appearance, look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don't"
+        },
+        {
+          "text": "急",
+          "pinyin": "jí",
+          "gloss": "panic, rush"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "慢慢来",
+          "pinyin": "màn man lái",
+          "gloss": "take it slowly"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "马上",
+          "pinyin": "mǎ shàng",
+          "gloss": "soon, right away"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then, soon"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "fine, sorted"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小王停了停，又用手机试了几次，终于付完了钱。",
+      "english": "Xiao Wang stopped for a moment, tried the phone a few more times, and finally finished paying.",
+      "tokens": [
+        {
+          "text": "小王",
+          "pinyin": "Xiǎo Wáng",
+          "gloss": "Xiao Wang (name)"
+        },
+        {
+          "text": "停了停",
+          "pinyin": "tíng le ting",
+          "gloss": "paused for a moment"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "again"
+        },
+        {
+          "text": "用",
+          "pinyin": "yòng",
+          "gloss": "use"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "试",
+          "pinyin": "shì",
+          "gloss": "try"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "几次",
+          "pinyin": "jǐ cì",
+          "gloss": "several times"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "付",
+          "pinyin": "fù",
+          "gloss": "to pay"
+        },
+        {
+          "text": "完",
+          "pinyin": "wán",
+          "gloss": "finish (result complement)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le"
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "阿姨笑了笑，说：“以后出门，最好带一点钱在身上。”",
+      "english": "The aunt smiled and said, “From now on, when you go out, it's best to carry some money on you.”",
+      "tokens": [
+        {
+          "text": "阿姨",
+          "pinyin": "ā yí",
+          "gloss": "aunt (older woman)"
+        },
+        {
+          "text": "笑了笑",
+          "pinyin": "xiào le xiao",
+          "gloss": "smiled"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "出门",
+          "pinyin": "chū mén",
+          "gloss": "go out",
+          "vocab": "出门"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "最好",
+          "pinyin": "zuì hǎo",
+          "gloss": "best to"
+        },
+        {
+          "text": "带",
+          "pinyin": "dài",
+          "gloss": "carry"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "some",
+          "pinyinNote": "一 is spoken yì before the third-tone 点"
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on"
+        },
+        {
+          "text": "身上",
+          "pinyin": "shēn shang",
+          "gloss": "on one's person"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "小王拿着苹果回家，心里想：“手机很方便，可是也不能全靠它。”",
+      "english": "On the way home, Xiao Wang thought, “Phones are convenient, but you can't rely on them completely.”",
+      "tokens": [
+        {
+          "text": "小王",
+          "pinyin": "Xiǎo Wáng",
+          "gloss": "Xiao Wang (name)"
+        },
+        {
+          "text": "拿着",
+          "pinyin": "ná zhe",
+          "gloss": "holding"
+        },
+        {
+          "text": "苹果",
+          "pinyin": "píng guǒ",
+          "gloss": "apples"
+        },
+        {
+          "text": "回家",
+          "pinyin": "huí jiā",
+          "gloss": "go home"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "心里",
+          "pinyin": "xīn lǐ",
+          "gloss": "in one's heart"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "think"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "方便",
+          "pinyin": "fāng biàn",
+          "gloss": "convenient",
+          "vocab": "方便"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "gloss": "also"
+        },
+        {
+          "text": "不能",
+          "pinyin": "bù néng",
+          "gloss": "cannot"
+        },
+        {
+          "text": "全",
+          "pinyin": "quán",
+          "gloss": "completely"
+        },
+        {
+          "text": "靠",
+          "pinyin": "kào",
+          "gloss": "rely on"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "gloss": "it"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "从今以后，他出门的时候会多带一点钱，不再只靠手机。",
+      "english": "From now on, when he goes out, he will carry more money and no longer rely only on his phone.",
+      "tokens": [
+        {
+          "text": "从今以后",
+          "pinyin": "cóng jīn yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "出门",
+          "pinyin": "chū mén",
+          "gloss": "go out",
+          "vocab": "出门"
+        },
+        {
+          "text": "的",
+          "pinyin": "de"
+        },
+        {
+          "text": "时候",
+          "pinyin": "shí hou",
+          "gloss": "time, when"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "will"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "more"
+        },
+        {
+          "text": "带",
+          "pinyin": "dài",
+          "gloss": "carry"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "some",
+          "pinyinNote": "一 is spoken yì before the third-tone 点"
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú here because the next syllable 再 is fourth tone"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "any more"
+        },
+        {
+          "text": "只",
+          "pinyin": "zhǐ",
+          "gloss": "only"
+        },
+        {
+          "text": "靠",
+          "pinyin": "kào",
+          "gloss": "rely on"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "phone"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "After work, Xiao Wang bought two jin of apples at a fruit shop beside the subway station, and they cost twenty yuan. He took out his phone to pay, but it kept spinning and he could not pay at all. It turned out that the connection here was very poor.\n\nThe aunt at the fruit shop looked at his phone and said, “Why don't you try going to the door? The network there may be a bit better.” Xiao Wang carried the apples to the door and stood there for a long time, but the phone was still spinning. The customers behind him were waiting very anxiously, and Xiao Wang became even more nervous.\n\nSeeing how anxious he was, the aunt smiled and said, “Don't panic, take it slowly, it will be sorted out soon.” Xiao Wang stopped for a moment, tried the phone a few more times, and finally finished paying. The aunt smiled and said, “From now on, when you go out, it's best to carry some money on you.”\n\nOn the way home, Xiao Wang thought, “Phones are convenient, but you can't rely on them completely.” From now on, when he goes out, he will carry more money and no longer rely only on his phone.",
+  "vocabulary": [
+    {
+      "word": "付钱",
+      "pinyin": "fù qián",
+      "meaning": "to pay money",
+      "partOfSpeech": "verb",
+      "contextMeaning": "to pay for the apples using a phone",
+      "hskLevel": null,
+      "hskSource": "none",
+      "introduction": "new",
+      "example": {
+        "chinese": "我用手机付钱。",
+        "pinyin": "Wǒ yòng shǒu jī fù qián.",
+        "english": "I pay with my phone."
+      },
+      "characterBreakdown": [
+        {
+          "character": "付",
+          "meaning": "to pay"
+        },
+        {
+          "character": "钱",
+          "meaning": "money"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, worried",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "anxious, because the customers were waiting and the phone would not work",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "孩子还没回家，妈妈很着急。",
+        "pinyin": "Háizi hái méi huí jiā, māma hěn zháo jí.",
+        "english": "The child has not come home yet, and Mum is very worried."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, to attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious, urgent"
+        }
+      ]
+    },
+    {
+      "word": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "nervous, tense",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "nervous because the payment kept failing in front of others",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "考试前，我有点紧张。",
+        "pinyin": "Kǎo shì qián, wǒ yǒu diǎn jǐn zhāng.",
+        "english": "I feel a bit nervous before the exam."
+      },
+      "characterBreakdown": [
+        {
+          "character": "紧",
+          "meaning": "tight"
+        },
+        {
+          "character": "张",
+          "meaning": "to open, to stretch"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally, at last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "after several tries, the payment finally went through",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们终于到家了。",
+        "pinyin": "Wǒmen zhōng yú dào jiā le.",
+        "english": "We finally got home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end"
+        },
+        {
+          "character": "于",
+          "meaning": "at, to (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "方便",
+      "pinyin": "fāng biàn",
+      "meaning": "convenient",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "convenient to use, but not always reliable",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "这家超市离我家很近，很方便。",
+        "pinyin": "Zhè jiā chāo shì lí wǒ jiā hěn jìn, hěn fāng biàn.",
+        "english": "This supermarket is very close to my home, so it is very convenient."
+      },
+      "characterBreakdown": [
+        {
+          "character": "方",
+          "meaning": "square, direction (meaning not obvious in this word)"
+        },
+        {
+          "character": "便",
+          "meaning": "convenient, plain"
+        }
+      ]
+    },
+    {
+      "word": "出门",
+      "pinyin": "chū mén",
+      "meaning": "to go out",
+      "partOfSpeech": "verb",
+      "contextMeaning": "leaving home or the shop to go somewhere",
+      "hskLevel": null,
+      "hskSource": "none",
+      "introduction": "new",
+      "example": {
+        "chinese": "明天我要早点出门。",
+        "pinyin": "Míngtiān wǒ yào zǎo diǎn chū mén.",
+        "english": "Tomorrow I need to leave early."
+      },
+      "characterBreakdown": [
+        {
+          "character": "出",
+          "meaning": "to go out"
+        },
+        {
+          "character": "门",
+          "meaning": "door, gate"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "付",
+      "pinyin": [
+        "fù"
+      ],
+      "meanings": [
+        "to pay",
+        "to hand over"
+      ],
+      "commonWords": [
+        {
+          "word": "付钱",
+          "pinyin": "fù qián",
+          "meaning": "to pay money"
+        },
+        {
+          "word": "付费",
+          "pinyin": "fù fèi",
+          "meaning": "to pay a fee"
+        }
+      ]
+    },
+    {
+      "character": "钱",
+      "pinyin": [
+        "qián"
+      ],
+      "meanings": [
+        "money"
+      ],
+      "commonWords": [
+        {
+          "word": "钱包",
+          "pinyin": "qián bāo",
+          "meaning": "wallet"
+        },
+        {
+          "word": "没钱",
+          "pinyin": "méi qián",
+          "meaning": "no money"
+        },
+        {
+          "word": "赚钱",
+          "pinyin": "zhuàn qián",
+          "meaning": "to earn money"
+        }
+      ]
+    },
+    {
+      "character": "便",
+      "pinyin": [
+        "biàn",
+        "pián"
+      ],
+      "meanings": [
+        "convenient",
+        "plain, cheap"
+      ],
+      "commonWords": [
+        {
+          "word": "方便",
+          "pinyin": "fāng biàn",
+          "meaning": "convenient"
+        },
+        {
+          "word": "便宜",
+          "pinyin": "pián yi",
+          "meaning": "cheap"
+        },
+        {
+          "word": "随便",
+          "pinyin": "suí biàn",
+          "meaning": "casual, as you like"
+        }
+      ]
+    },
+    {
+      "character": "紧",
+      "pinyin": [
+        "jǐn"
+      ],
+      "meanings": [
+        "tight",
+        "close, urgent"
+      ],
+      "commonWords": [
+        {
+          "word": "紧张",
+          "pinyin": "jǐn zhāng",
+          "meaning": "nervous, tense"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent"
+        }
+      ]
+    },
+    {
+      "character": "张",
+      "pinyin": [
+        "zhāng"
+      ],
+      "meanings": [
+        "to open, to stretch",
+        "measure for flat things"
+      ],
+      "commonWords": [
+        {
+          "word": "紧张",
+          "pinyin": "jǐn zhāng",
+          "meaning": "nervous, tense"
+        },
+        {
+          "word": "张开",
+          "pinyin": "zhāng kāi",
+          "meaning": "to open (eyes, mouth)"
+        }
+      ]
+    },
+    {
+      "character": "急",
+      "pinyin": [
+        "jí"
+      ],
+      "meanings": [
+        "anxious, hurried",
+        "urgent"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "anxious, worried"
+        },
+        {
+          "word": "急忙",
+          "pinyin": "jí máng",
+          "meaning": "hurriedly"
+        },
+        {
+          "word": "急事",
+          "pinyin": "jí shì",
+          "meaning": "urgent matter"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "Verb + 完",
+      "name": "Result complement 完 (finished)",
+      "explanation": "完 placed after a verb shows that the action is completed. Put 完 directly after the verb; 了 can follow it when the action is done.",
+      "usage": "Use it to say that something has been finished: 吃完, 做完, 付完.",
+      "storyExample": {
+        "chinese": "小王停了停，又用手机试了几次，终于付完了钱。",
+        "pinyin": "Xiǎo Wáng tíng le ting, yòu yòng shǒu jī shì le jǐ cì, zhōng yú fù wán le qián.",
+        "english": "Xiao Wang stopped for a moment, tried the phone a few more times, and finally finished paying."
+      },
+      "extraExample": {
+        "chinese": "我吃完了饭。",
+        "pinyin": "Wǒ chī wán le fàn.",
+        "english": "I finished eating my meal."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小王在哪里买了苹果？",
+      "questionEnglish": "Where did Xiao Wang buy the apples?",
+      "options": [
+        "在超市",
+        "在地铁站旁边的水果店",
+        "在饭店"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The first sentence says he bought two jin of apples at a fruit shop beside the subway station."
+    },
+    {
+      "question": "手机为什么付不了钱？",
+      "questionEnglish": "Why could Xiao Wang not pay with his phone?",
+      "options": [
+        "阿姨不收钱",
+        "手机没电了",
+        "这里的网很差"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The story says 原来这里的网很差, so the phone kept spinning because the connection there was poor."
+    },
+    {
+      "question": "小王最后明白了什么？",
+      "questionEnglish": "What did Xiao Wang understand in the end?",
+      "options": [
+        "以后出门最好带一点钱",
+        "以后不再买水果了",
+        "以后要买很多苹果"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "After the aunt's advice, he decided to carry more money when he goes out and not rely only on his phone."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "paying with a phone when the signal is weak",
+    "generatedAt": "2026-12-12T23:57:50.823Z",
+    "warnings": [
+      "pinyin tone differs for \"看了看\": story \"kàn le kan\", pinyin-pro \"kàn le kàn\"",
+      "pinyin tone differs for \"试试\": story \"shì shi\", pinyin-pro \"shì shì\"",
+      "pinyin tone differs for \"慢慢来\": story \"màn man lái\", pinyin-pro \"màn màn lái\"",
+      "pinyin tone differs for \"停了停\": story \"tíng le ting\", pinyin-pro \"tíng le tíng\"",
+      "pinyin tone differs for \"笑了笑\": story \"xiào le xiao\", pinyin-pro \"xiào le xiào\""
+    ]
+  }
+}
