@@ -96,16 +96,35 @@ describe('learning data', () => {
     expect(screen.getByText(/2 reviews done/)).toBeInTheDocument();
   });
 
-  it('brings an "Again" card back only once it is due', async () => {
+  it('shows an "Again" card again at once when no other card is left', async () => {
     const { user } = await renderAt(STORY);
     await saveWordFromStory(user, '紧张, jǐn zhāng');
     await go('#/review');
     await user.click(await screen.findByRole('button', { name: 'Show answer' }));
     await user.click(within(screen.getByRole('group', { name: 'How well did you remember?' })).getByRole('button', { name: /Again/ }));
-    expect(await screen.findByRole('status')).toHaveTextContent('Next card in 1 min');
-    expect(screen.queryByRole('button', { name: 'Show answer' })).not.toBeInTheDocument();
-    await user.click(screen.getByRole('button', { name: 'End session' }));
+    // No waiting screen: the only remaining card comes straight back.
+    await user.click(await screen.findByRole('button', { name: 'Show answer' }));
+    await user.keyboard('4');
     expect(await screen.findByText('Session complete')).toBeInTheDocument();
+  });
+
+  it('shows other due cards before an "Again" card comes back', async () => {
+    const { user } = await renderAt(STORY);
+    await saveWordFromStory(user, '紧张, jǐn zhāng');
+    await saveWordFromStory(user, '原来, yuán lái');
+    await go('#/review');
+    const shown = async () => {
+      await screen.findByRole('button', { name: 'Show answer' });
+      return screen.getByRole('main').textContent?.includes('紧张') ? '紧张' : '原来';
+    };
+    const first = await shown();
+    await user.click(screen.getByRole('button', { name: 'Show answer' }));
+    await user.keyboard('1');
+    const second = await shown();
+    expect(second).not.toBe(first);
+    await user.click(screen.getByRole('button', { name: 'Show answer' }));
+    await user.keyboard('4');
+    expect(await shown()).toBe(first);
   });
 
   it('remembers quiz answers and the rating, and counts the story as completed', async () => {

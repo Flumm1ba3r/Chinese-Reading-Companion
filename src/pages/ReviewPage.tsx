@@ -83,19 +83,19 @@ function ReviewCard({ word, onGrade }: { word: SavedWord; onGrade: (grade: Grade
   );
 }
 
-/** The first word in the session queue that is due now; cards in short learning steps wait their turn. */
+/**
+ * The next word of the session: the first one that is due now. When only words in short learning steps
+ * remain (all due within the session window), the one due soonest is shown at once instead of making the
+ * learner wait, like Anki's "learn ahead".
+ */
 export function nextDue(queue: string[], words: SavedWord[], now: Date): SavedWord | undefined {
-  for (const id of queue) {
-    const word = words.find((w) => w.id === id);
-    if (word && isDue(word, now)) return word;
-  }
-  return undefined;
+  const queued = queue.flatMap((id) => words.filter((w) => w.id === id && w.status === 'learning'));
+  return queued.find((w) => isDue(w, now)) ?? [...queued].sort((a, b) => a.card.due.localeCompare(b.card.due))[0];
 }
 
 export function ReviewPage() {
   const { status, data, now, reviewWord } = useLearningData();
   const [session, setSession] = useState<Session | null>(null);
-  const [, setTick] = useState(0);
 
   useEffect(() => {
     if (status === 'ready' && session === null) {
@@ -107,14 +107,6 @@ export function ReviewPage() {
   const queue = (session?.queue ?? []).filter((id) => data.words.some((w) => w.id === id && w.status === 'learning'));
   const at = now();
   const current = nextDue(queue, data.words, at);
-  const waiting = !current && queue.length > 0;
-
-  // While only not-yet-due learning cards remain, re-check every few seconds.
-  useEffect(() => {
-    if (!waiting) return;
-    const timer = setInterval(() => setTick((t) => t + 1), 5000);
-    return () => clearInterval(timer);
-  }, [waiting]);
 
   if (status === 'loading' || session === null) return <Loading />;
 
@@ -129,30 +121,6 @@ export function ReviewPage() {
       return { queue: comesBack ? [...rest, current.id] : rest, done: s.done + 1, again: s.again + (g === 1 ? 1 : 0) };
     });
   };
-
-  if (waiting) {
-    const nextAt = queue
-      .map((id) => data.words.find((w) => w.id === id)!.card.due)
-      .sort()[0]!;
-    return (
-      <>
-        <PageTitle subtitle={`${session.done} done · ${queue.length} coming back soon`}>Review</PageTitle>
-        <div role="status" className="rounded-xl border border-stone-200 bg-white p-6 text-center dark:border-stone-800 dark:bg-stone-900">
-          <p className="font-medium">Next card in {formatInterval(at, new Date(nextAt))}</p>
-          <p className="mt-1 text-sm text-stone-600 dark:text-stone-400">
-            Words you are still learning come back after a short pause. Stay on this page, or come back later.
-          </p>
-          <button
-            type="button"
-            onClick={() => setSession((s) => (s ? { ...s, queue: [] } : s))}
-            className="mt-4 rounded-lg border border-stone-300 px-3 py-2 text-sm font-medium hover:bg-stone-100 dark:border-stone-700 dark:hover:bg-stone-800"
-          >
-            End session
-          </button>
-        </div>
-      </>
-    );
-  }
 
   if (!current) {
     const learning = data.words.filter((w) => w.status === 'learning');
