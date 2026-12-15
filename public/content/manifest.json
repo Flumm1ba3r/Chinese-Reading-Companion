@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T23:57:50.823Z",
+  "updatedAt": "2026-12-15T00:02:25.699Z",
   "stories": [
+    {
+      "id": "2026-12-14-travel",
+      "date": "2026-12-14",
+      "file": "stories/2026-12-14-travel.json",
+      "title": "住错了房间",
+      "titleEnglish": "The Wrong Room",
+      "topic": "travel",
+      "pathId": "travel-in-china",
+      "pathStep": 2,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 231,
+      "generatedAt": "2026-12-15T00:02:25.699Z"
+    },
     {
       "id": "2026-12-12-shopping",
       "date": "2026-12-12",

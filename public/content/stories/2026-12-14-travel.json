@@ -1,0 +1,1377 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-14-travel",
+  "date": "2026-12-14",
+  "title": "住错了房间",
+  "titlePinyin": "Zhù cuò le fángjiān",
+  "titleEnglish": "The Wrong Room",
+  "topic": "travel",
+  "pathId": "travel-in-china",
+  "pathStep": 2,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "王敏来北京工作，晚上十点才到酒店。",
+      "english": "Wang Min came to Beijing for work and only reached the hotel at ten at night.",
+      "tokens": [
+        {
+          "text": "王敏",
+          "pinyin": "Wáng Mǐn",
+          "gloss": "Wang Min (name)"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "北京",
+          "pinyin": "Běi jīng",
+          "gloss": "Beijing"
+        },
+        {
+          "text": "工作",
+          "pinyin": "gōng zuò",
+          "gloss": "to work"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "十点",
+          "pinyin": "shí diǎn",
+          "gloss": "ten o'clock"
+        },
+        {
+          "text": "才",
+          "pinyin": "cái",
+          "gloss": "not until; only then"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "to arrive at"
+        },
+        {
+          "text": "酒店",
+          "pinyin": "jiǔ diàn",
+          "gloss": "hotel"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她提前在网上选了一间安静的房间，窗户对着花园。",
+      "english": "She had booked a quiet room in advance online, with a window facing the garden.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "提前",
+          "pinyin": "tí qián",
+          "gloss": "in advance",
+          "vocab": "提前"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on; at"
+        },
+        {
+          "text": "网上",
+          "pinyin": "wǎng shàng",
+          "gloss": "online"
+        },
+        {
+          "text": "选",
+          "pinyin": "xuǎn",
+          "gloss": "to choose"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is read yì before the first-tone 间 (jiān)."
+        },
+        {
+          "text": "间",
+          "pinyin": "jiān",
+          "gloss": "(measure word for rooms)"
+        },
+        {
+          "text": "安静",
+          "pinyin": "ān jìng",
+          "gloss": "quiet",
+          "vocab": "安静"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(linking particle)"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fáng jiān",
+          "gloss": "room"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "窗户",
+          "pinyin": "chuāng hu",
+          "gloss": "window"
+        },
+        {
+          "text": "对着",
+          "pinyin": "duì zhe",
+          "gloss": "facing"
+        },
+        {
+          "text": "花园",
+          "pinyin": "huā yuán",
+          "gloss": "garden"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "服务员给了她一把钥匙，说：“您的房间在三层。”",
+      "english": "The clerk handed her a key and said, “Your room is on the third floor.”",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "clerk; receptionist"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to give"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is read yì before the third-tone 把 (bǎ)."
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(measure word for keys)"
+        },
+        {
+          "text": "钥匙",
+          "pinyin": "yào shi",
+          "gloss": "key"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fáng jiān",
+          "gloss": "room"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on; at"
+        },
+        {
+          "text": "三层",
+          "pinyin": "sān céng",
+          "gloss": "third floor"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "王敏很累，没有仔细看，就上楼了。",
+      "english": "Wang Min was very tired, did not look carefully, and just went upstairs.",
+      "tokens": [
+        {
+          "text": "王敏",
+          "pinyin": "Wáng Mǐn",
+          "gloss": "Wang Min (name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "累",
+          "pinyin": "lèi",
+          "gloss": "tired"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "did not"
+        },
+        {
+          "text": "仔细",
+          "pinyin": "zǐ xì",
+          "gloss": "carefully",
+          "vocab": "仔细"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then; so"
+        },
+        {
+          "text": "上楼",
+          "pinyin": "shàng lóu",
+          "gloss": "to go upstairs"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "她打开门一看，房间旁边就是电梯，声音很大。",
+      "english": "When she opened the door and looked, the room was right next to the lift, and the noise was loud.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎ kāi",
+          "gloss": "to open"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "gloss": "door"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "as soon as",
+          "pinyinNote": "一 is read yí before the fourth-tone 看 (kàn)."
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fáng jiān",
+          "gloss": "room"
+        },
+        {
+          "text": "旁边",
+          "pinyin": "páng biān",
+          "gloss": "beside"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "exactly"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "电梯",
+          "pinyin": "diàn tī",
+          "gloss": "lift; elevator"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "声音",
+          "pinyin": "shēng yīn",
+          "gloss": "noise; sound"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "gloss": "loud"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她发现这不是自己选的房间，窗外是一条大马路。",
+      "english": "She realised this was not the room she had chosen; outside the window was a big road.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "to realise",
+          "vocab": "发现"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "gloss": "this"
+        },
+        {
+          "text": "不是",
+          "pinyin": "bù shì",
+          "gloss": "is not",
+          "pinyinNote": "不 is read bú here because the next syllable 是 is fourth tone."
+        },
+        {
+          "text": "自己",
+          "pinyin": "zì jǐ",
+          "gloss": "oneself"
+        },
+        {
+          "text": "选",
+          "pinyin": "xuǎn",
+          "gloss": "to choose"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(linking particle)"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fáng jiān",
+          "gloss": "room"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "窗外",
+          "pinyin": "chuāng wài",
+          "gloss": "outside the window"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is read yì before the second-tone 条 (tiáo)."
+        },
+        {
+          "text": "条",
+          "pinyin": "tiáo",
+          "gloss": "(measure word for roads)"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "gloss": "big"
+        },
+        {
+          "text": "马路",
+          "pinyin": "mǎ lù",
+          "gloss": "road"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她很担心今晚睡不好，只好下楼去找服务员。",
+      "english": "She was worried she would not sleep well tonight, so she had no choice but to go downstairs to find the clerk.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "担心",
+          "pinyin": "dān xīn",
+          "gloss": "to worry"
+        },
+        {
+          "text": "今晚",
+          "pinyin": "jīn wǎn",
+          "gloss": "tonight"
+        },
+        {
+          "text": "睡",
+          "pinyin": "shuì",
+          "gloss": "to sleep"
+        },
+        {
+          "text": "不好",
+          "pinyin": "bù hǎo",
+          "gloss": "not well"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "只好",
+          "pinyin": "zhǐ hǎo",
+          "gloss": "have no choice but to",
+          "vocab": "只好"
+        },
+        {
+          "text": "下楼",
+          "pinyin": "xià lóu",
+          "gloss": "to go downstairs"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "gloss": "to look for"
+        },
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "clerk; receptionist"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "服务员看了看电脑，终于说：“对不起，是我们的错，系统把房间号写错了。”",
+      "english": "The clerk looked at the computer, and finally said, “Sorry, it's our mistake; the system wrote the room number wrong.”",
+      "tokens": [
+        {
+          "text": "服务员",
+          "pinyin": "fú wù yuán",
+          "gloss": "clerk; receptionist"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to look"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to look"
+        },
+        {
+          "text": "电脑",
+          "pinyin": "diàn nǎo",
+          "gloss": "computer"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "对不起",
+          "pinyin": "duì bu qǐ",
+          "gloss": "sorry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒ men",
+          "gloss": "we; our"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "错",
+          "pinyin": "cuò",
+          "gloss": "mistake"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "系统",
+          "pinyin": "xì tǒng",
+          "gloss": "system"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object placed before the verb)"
+        },
+        {
+          "text": "房间号",
+          "pinyin": "fáng jiān hào",
+          "gloss": "room number"
+        },
+        {
+          "text": "写错",
+          "pinyin": "xiě cuò",
+          "gloss": "to write wrongly"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "他马上说：“我给您换一间更好的，在八楼，窗户对着花园。”",
+      "english": "He quickly said, “I'll move you to a better room, on the eighth floor, with a window facing the garden.”",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "马上",
+          "pinyin": "mǎ shàng",
+          "gloss": "immediately"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "for"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "换",
+          "pinyin": "huàn",
+          "gloss": "to change"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is read yì before the first-tone 间 (jiān)."
+        },
+        {
+          "text": "间",
+          "pinyin": "jiān",
+          "gloss": "(measure word for rooms)"
+        },
+        {
+          "text": "更好的",
+          "pinyin": "gèng hǎo de",
+          "gloss": "better one"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on; at"
+        },
+        {
+          "text": "八楼",
+          "pinyin": "bā lóu",
+          "gloss": "eighth floor"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "窗户",
+          "pinyin": "chuāng hu",
+          "gloss": "window"
+        },
+        {
+          "text": "对着",
+          "pinyin": "duì zhe",
+          "gloss": "facing"
+        },
+        {
+          "text": "花园",
+          "pinyin": "huā yuán",
+          "gloss": "garden"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "王敏放心了，她说：“谢谢您，麻烦您了。”",
+      "english": "Wang Min felt relieved and said, “Thank you, sorry to trouble you.”",
+      "tokens": [
+        {
+          "text": "王敏",
+          "pinyin": "Wáng Mǐn",
+          "gloss": "Wang Min (name)"
+        },
+        {
+          "text": "放心",
+          "pinyin": "fàng xīn",
+          "gloss": "to feel relieved",
+          "vocab": "放心"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed change)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "谢谢",
+          "pinyin": "xiè xie",
+          "gloss": "thank you"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "麻烦",
+          "pinyin": "má fan",
+          "gloss": "to trouble"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "她拿着新钥匙上楼，房间果然很安静，她躺在床上，很快就睡着了。",
+      "english": "She went upstairs holding the new key; the room was indeed very quiet, and she lay on the bed and soon fell asleep.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "拿着",
+          "pinyin": "ná zhe",
+          "gloss": "holding"
+        },
+        {
+          "text": "新",
+          "pinyin": "xīn",
+          "gloss": "new"
+        },
+        {
+          "text": "钥匙",
+          "pinyin": "yào shi",
+          "gloss": "key"
+        },
+        {
+          "text": "上楼",
+          "pinyin": "shàng lóu",
+          "gloss": "to go upstairs"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fáng jiān",
+          "gloss": "room"
+        },
+        {
+          "text": "果然",
+          "pinyin": "guǒ rán",
+          "gloss": "sure enough"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "安静",
+          "pinyin": "ān jìng",
+          "gloss": "quiet",
+          "vocab": "安静"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "躺",
+          "pinyin": "tǎng",
+          "gloss": "to lie down"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on"
+        },
+        {
+          "text": "床上",
+          "pinyin": "chuáng shang",
+          "gloss": "on the bed"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "很快",
+          "pinyin": "hěn kuài",
+          "gloss": "soon"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "睡着",
+          "pinyin": "shuì zháo",
+          "gloss": "to fall asleep"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "从那以后，她拿到钥匙都会先仔细看房间号。",
+      "english": "From then on, whenever she got a key, she always checked the room number carefully first.",
+      "tokens": [
+        {
+          "text": "从那以后",
+          "pinyin": "cóng nà yǐ hòu",
+          "gloss": "from then on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "拿到",
+          "pinyin": "ná dào",
+          "gloss": "to get hold of"
+        },
+        {
+          "text": "钥匙",
+          "pinyin": "yào shi",
+          "gloss": "key"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "always"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "will"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "仔细",
+          "pinyin": "zǐ xì",
+          "gloss": "carefully",
+          "vocab": "仔细"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to look"
+        },
+        {
+          "text": "房间号",
+          "pinyin": "fáng jiān hào",
+          "gloss": "room number"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Wang Min came to Beijing for work and only reached the hotel at ten at night. She had booked a quiet room in advance online, with a window facing the garden. The clerk handed her a key and said, “Your room is on the third floor.” Wang Min was very tired, did not look carefully, and just went upstairs.\n\nWhen she opened the door and looked, the room was right next to the lift, and the noise was loud. She realised this was not the room she had chosen; outside the window was a big road. She was worried she would not sleep well tonight, so she had no choice but to go downstairs to find the clerk.\n\nThe clerk looked at the computer, and finally said, “Sorry, it's our mistake; the system wrote the room number wrong.” He quickly said, “I'll move you to a better room, on the eighth floor, with a window facing the garden.” Wang Min felt relieved and said, “Thank you, sorry to trouble you.”\n\nShe went upstairs holding the new key; the room was indeed very quiet, and she lay on the bed and soon fell asleep. From then on, whenever she got a key, she always checked the room number carefully first.",
+  "vocabulary": [
+    {
+      "word": "安静",
+      "pinyin": "ān jìng",
+      "meaning": "quiet; peaceful",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "quiet; the room she had booked was meant to be quiet",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "图书馆很安静。",
+        "pinyin": "Tú shū guǎn hěn ān jìng.",
+        "english": "The library is very quiet."
+      },
+      "characterBreakdown": [
+        {
+          "character": "安",
+          "meaning": "peaceful; safe"
+        },
+        {
+          "character": "静",
+          "meaning": "quiet; still"
+        }
+      ]
+    },
+    {
+      "word": "放心",
+      "pinyin": "fàng xīn",
+      "meaning": "to feel relieved; to set one's mind at rest",
+      "partOfSpeech": "verb",
+      "contextMeaning": "felt relieved once the room problem was solved",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "你放心，我会回来。",
+        "pinyin": "Nǐ fàng xīn, wǒ huì huí lái.",
+        "english": "Don't worry, I'll be back."
+      },
+      "characterBreakdown": [
+        {
+          "character": "放",
+          "meaning": "to put; to let go"
+        },
+        {
+          "character": "心",
+          "meaning": "heart; mind"
+        }
+      ]
+    },
+    {
+      "word": "提前",
+      "pinyin": "tí qián",
+      "meaning": "in advance; earlier than planned",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "in advance; she had chosen the room before arriving",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们提前十分钟到了。",
+        "pinyin": "Wǒmen tí qián shí fēn zhōng dào le.",
+        "english": "We arrived ten minutes early."
+      },
+      "characterBreakdown": [
+        {
+          "character": "提",
+          "meaning": "to lift; to bring up"
+        },
+        {
+          "character": "前",
+          "meaning": "front; before"
+        }
+      ]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "to discover; to find out",
+      "partOfSpeech": "verb",
+      "contextMeaning": "realised that this was not the room she had chosen",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我发现了一个小问题。",
+        "pinyin": "Wǒ fā xiàn le yī gè xiǎo wèntí.",
+        "english": "I discovered a small problem."
+      },
+      "characterBreakdown": [
+        {
+          "character": "发",
+          "meaning": "send out; emit (meaning not obvious in this word)"
+        },
+        {
+          "character": "现",
+          "meaning": "appear; now"
+        }
+      ]
+    },
+    {
+      "word": "只好",
+      "pinyin": "zhǐ hǎo",
+      "meaning": "have no choice but to",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "had no choice but to go downstairs to find the clerk",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "雨太大了，我们只好在家看电视。",
+        "pinyin": "Yǔ tài dà le, wǒmen zhǐ hǎo zài jiā kàn diànshì.",
+        "english": "It rained too hard, so we had no choice but to watch TV at home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "只",
+          "meaning": "only; merely"
+        },
+        {
+          "character": "好",
+          "meaning": "good; well (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally; at last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "at last, the clerk admitted the mistake",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们终于到家了。",
+        "pinyin": "Wǒmen zhōng yú dào jiā le.",
+        "english": "We finally got home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end; final"
+        },
+        {
+          "character": "于",
+          "meaning": "at; in (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "仔细",
+      "pinyin": "zǐ xì",
+      "meaning": "careful; carefully",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "carefully; she had not looked closely at the room number",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "请仔细听老师的话。",
+        "pinyin": "Qǐng zǐ xì tīng lǎo shī de huà.",
+        "english": "Please listen carefully to what the teacher says."
+      },
+      "characterBreakdown": [
+        {
+          "character": "仔",
+          "meaning": "child; young animal (meaning not obvious in this word)"
+        },
+        {
+          "character": "细",
+          "meaning": "fine; thin; detailed"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "静",
+      "pinyin": [
+        "jìng"
+      ],
+      "meanings": [
+        "quiet; still",
+        "calm"
+      ],
+      "commonWords": [
+        {
+          "word": "安静",
+          "pinyin": "ān jìng",
+          "meaning": "quiet"
+        },
+        {
+          "word": "冷静",
+          "pinyin": "lěng jìng",
+          "meaning": "calm; composed"
+        },
+        {
+          "word": "静静",
+          "pinyin": "jìng jìng",
+          "meaning": "quietly"
+        }
+      ]
+    },
+    {
+      "character": "放",
+      "pinyin": [
+        "fàng"
+      ],
+      "meanings": [
+        "to put; to place",
+        "to let go; to release"
+      ],
+      "commonWords": [
+        {
+          "word": "放心",
+          "pinyin": "fàng xīn",
+          "meaning": "to feel relieved"
+        },
+        {
+          "word": "放假",
+          "pinyin": "fàng jià",
+          "meaning": "to have a holiday"
+        },
+        {
+          "word": "放学",
+          "pinyin": "fàng xué",
+          "meaning": "school is out"
+        }
+      ]
+    },
+    {
+      "character": "提",
+      "pinyin": [
+        "tí"
+      ],
+      "meanings": [
+        "to lift; to carry",
+        "to mention; to bring up"
+      ],
+      "commonWords": [
+        {
+          "word": "提前",
+          "pinyin": "tí qián",
+          "meaning": "in advance"
+        },
+        {
+          "word": "提醒",
+          "pinyin": "tí xǐng",
+          "meaning": "to remind"
+        },
+        {
+          "word": "提高",
+          "pinyin": "tí gāo",
+          "meaning": "to raise; to improve"
+        }
+      ]
+    },
+    {
+      "character": "终",
+      "pinyin": [
+        "zhōng"
+      ],
+      "meanings": [
+        "end; final"
+      ],
+      "commonWords": [
+        {
+          "word": "终于",
+          "pinyin": "zhōng yú",
+          "meaning": "finally"
+        },
+        {
+          "word": "终点",
+          "pinyin": "zhōng diǎn",
+          "meaning": "finish; destination"
+        },
+        {
+          "word": "终身",
+          "pinyin": "zhōng shēn",
+          "meaning": "lifelong"
+        }
+      ]
+    },
+    {
+      "character": "好",
+      "pinyin": [
+        "hǎo",
+        "hào"
+      ],
+      "meanings": [
+        "good; well",
+        "to like"
+      ],
+      "commonWords": [
+        {
+          "word": "只好",
+          "pinyin": "zhǐ hǎo",
+          "meaning": "have no choice but to"
+        },
+        {
+          "word": "好像",
+          "pinyin": "hǎo xiàng",
+          "meaning": "seems like"
+        },
+        {
+          "word": "爱好",
+          "pinyin": "ài hào",
+          "meaning": "hobby"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "主语 + 把 + 宾语 + 动词 + 结果/了",
+      "name": "把 sentence with a result word",
+      "explanation": "With 把, the thing you are talking about comes before the verb. The verb must be followed by something that completes the action, such as a result word (错, 好) or 了. In the story, the clerk says the system wrote the room number wrong: 写错了.",
+      "usage": "Use it to say what happened to a specific thing and how it ended up. The subject comes before 把, the object comes between 把 and the verb, and the verb needs an ending like 错了 or 好了.",
+      "storyExample": {
+        "chinese": "系统把房间号写错了。",
+        "pinyin": "Xì tǒng bǎ fáng jiān hào xiě cuò le.",
+        "english": "The system wrote the room number wrong."
+      },
+      "extraExample": {
+        "chinese": "我把行李放好了。",
+        "pinyin": "Wǒ bǎ xíng lǐ fàng hǎo le.",
+        "english": "I have put the luggage away properly."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "王敏为什么很担心？",
+      "questionEnglish": "Why was Wang Min worried?",
+      "options": [
+        "她的钥匙丢了。",
+        "房间很吵，她今晚可能睡不好。",
+        "她没有订到房间。"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Her room was right next to the lift and the noise was loud, so she worried she would not sleep well that night (sentences 5 and 7)."
+    },
+    {
+      "question": "服务员后来怎么解决了这个问题？",
+      "questionEnglish": "How did the clerk solve the problem in the end?",
+      "options": [
+        "服务员给她换了一间八楼的更好房间。",
+        "服务员让她去别的酒店住。",
+        "服务员让她自己去找房间。"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The clerk apologised, admitted the system had written the wrong room number, and offered her a better room on the eighth floor with a window facing the garden (sentences 8 and 9)."
+    },
+    {
+      "question": "从那以后，王敏拿到钥匙会怎么做？",
+      "questionEnglish": "From then on, what does Wang Min do when she gets a key?",
+      "options": [
+        "她一拿到钥匙就上楼。",
+        "她先去问服务员房间在哪里。",
+        "她先仔细看房间号。"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The story ends by saying that from then on she always checks the room number carefully first, because she did not look carefully the first time (sentences 4 and 12)."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a hotel room that is not the one that was booked",
+    "generatedAt": "2026-12-15T00:02:25.699Z",
+    "warnings": [
+      "pinyin tone differs for \"床上\": story \"chuáng shang\", pinyin-pro \"chuáng shàng\""
+    ]
+  }
+}
