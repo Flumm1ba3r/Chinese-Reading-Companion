@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:02:25.699Z",
+  "updatedAt": "2026-12-16T23:43:22.641Z",
   "stories": [
+    {
+      "id": "2026-12-16-family-friends",
+      "date": "2026-12-16",
+      "file": "stories/2026-12-16-family-friends.json",
+      "title": "没问就拿",
+      "titleEnglish": "Took It Without Asking",
+      "topic": "family-friends",
+      "pathId": "everyday-life",
+      "pathStep": 3,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 234,
+      "generatedAt": "2026-12-16T23:43:22.641Z"
+    },
     {
       "id": "2026-12-14-travel",
       "date": "2026-12-14",

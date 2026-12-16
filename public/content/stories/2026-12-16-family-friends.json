@@ -1,0 +1,1389 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-16-family-friends",
+  "date": "2026-12-16",
+  "title": "没问就拿",
+  "titlePinyin": "Méi wèn jiù ná",
+  "titleEnglish": "Took It Without Asking",
+  "topic": "family-friends",
+  "pathId": "everyday-life",
+  "pathStep": 3,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "小林买了一台新相机，每天都带在身上。",
+      "english": "Xiao Lin bought a new camera and carried it with him everywhere.",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "to buy"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "一台",
+          "pinyin": "yī tái",
+          "gloss": "one (unit for machines)",
+          "pinyinNote": "一 is read yì here because 台 is second tone."
+        },
+        {
+          "text": "新",
+          "pinyin": "xīn",
+          "gloss": "new"
+        },
+        {
+          "text": "相机",
+          "pinyin": "xiàng jī",
+          "gloss": "camera"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měi tiān",
+          "gloss": "every day"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "always"
+        },
+        {
+          "text": "带",
+          "pinyin": "dài",
+          "gloss": "to carry"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on"
+        },
+        {
+          "text": "身上",
+          "pinyin": "shēn shang",
+          "gloss": "on one's person"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "星期六他去打篮球，小红的朋友要过生日，小红想拍很多照片，可是她的相机坏了。",
+      "english": "On Saturday he went to play basketball. Xiao Hong's friend was having a birthday, and Xiao Hong wanted to take lots of photos, but her own camera was broken.",
+      "tokens": [
+        {
+          "text": "星期六",
+          "pinyin": "xīng qī liù",
+          "gloss": "Saturday"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "打篮球",
+          "pinyin": "dǎ lán qiú",
+          "gloss": "to play basketball"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "'s"
+        },
+        {
+          "text": "朋友",
+          "pinyin": "péng you",
+          "gloss": "friend"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "is going to"
+        },
+        {
+          "text": "过生日",
+          "pinyin": "guò shēng rì",
+          "gloss": "to celebrate a birthday"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to want to"
+        },
+        {
+          "text": "拍",
+          "pinyin": "pāi",
+          "gloss": "to take (photos)"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "many"
+        },
+        {
+          "text": "照片",
+          "pinyin": "zhào piàn",
+          "gloss": "photos"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive)"
+        },
+        {
+          "text": "相机",
+          "pinyin": "xiàng jī",
+          "gloss": "camera"
+        },
+        {
+          "text": "坏",
+          "pinyin": "huài",
+          "gloss": "broken"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她没有问小林，就把他的相机拿走了。",
+      "english": "She didn't ask Xiao Lin, and just took his camera away.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "did not"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "simply, just"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object before the verb)"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive)"
+        },
+        {
+          "text": "相机",
+          "pinyin": "xiàng jī",
+          "gloss": "camera"
+        },
+        {
+          "text": "拿走",
+          "pinyin": "ná zǒu",
+          "gloss": "to take away"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "星期天晚上，小林找不到相机，就打电话给小红。",
+      "english": "On Sunday evening, Xiao Lin couldn't find the camera, so he called Xiao Hong.",
+      "tokens": [
+        {
+          "text": "星期天",
+          "pinyin": "xīng qī tiān",
+          "gloss": "Sunday"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "找不到",
+          "pinyin": "zhǎo bù dào",
+          "gloss": "cannot find",
+          "pinyinNote": "不 is read neutral (bu) in this potential form."
+        },
+        {
+          "text": "相机",
+          "pinyin": "xiàng jī",
+          "gloss": "camera"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "so"
+        },
+        {
+          "text": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "gloss": "to make a phone call"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to"
+        },
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小红说：“对不起，我下楼时不小心摔坏了相机。”",
+      "english": "Xiao Hong said, \"Sorry, when I was going downstairs I accidentally broke the camera.\"",
+      "tokens": [
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "对不起",
+          "pinyin": "duì bù qǐ",
+          "gloss": "sorry",
+          "pinyinNote": "不 is read neutral (bu) in this word."
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "下楼",
+          "pinyin": "xià lóu",
+          "gloss": "to go downstairs"
+        },
+        {
+          "text": "时",
+          "pinyin": "shí",
+          "gloss": "when"
+        },
+        {
+          "text": "不小心",
+          "pinyin": "bù xiǎo xīn",
+          "gloss": "accidentally",
+          "vocab": "小心"
+        },
+        {
+          "text": "摔坏",
+          "pinyin": "shuāi huài",
+          "gloss": "to break by dropping"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "相机",
+          "pinyin": "xiàng jī",
+          "gloss": "camera"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小林很生气：“你为什么不先问我？”",
+      "english": "Xiao Lin was very angry: \"Why didn't you ask me first?\"",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "生气",
+          "pinyin": "shēng qì",
+          "gloss": "angry"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "为什么",
+          "pinyin": "wèi shén me",
+          "gloss": "why"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "me"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小红很后悔，一直跟他道歉。",
+      "english": "Xiao Hong regretted it deeply and kept apologising to him.",
+      "tokens": [
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "后悔",
+          "pinyin": "hòu huǐ",
+          "gloss": "to regret",
+          "vocab": "后悔"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yī zhí",
+          "gloss": "all along",
+          "vocab": "一直",
+          "pinyinNote": "一 is read yì here because 直 is second tone."
+        },
+        {
+          "text": "跟",
+          "pinyin": "gēn",
+          "gloss": "to"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "him"
+        },
+        {
+          "text": "道歉",
+          "pinyin": "dào qiàn",
+          "gloss": "to apologise",
+          "vocab": "道歉"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "第二天，两人一起去修理店。",
+      "english": "The next day, the two of them went to a repair shop together.",
+      "tokens": [
+        {
+          "text": "第二天",
+          "pinyin": "dì èr tiān",
+          "gloss": "the next day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "两人",
+          "pinyin": "liǎng rén",
+          "gloss": "two people"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yī qǐ",
+          "gloss": "together",
+          "pinyinNote": "一 is read yì here because 起 is third tone."
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "修理",
+          "pinyin": "xiū lǐ",
+          "gloss": "to repair",
+          "vocab": "修理"
+        },
+        {
+          "text": "店",
+          "pinyin": "diàn",
+          "gloss": "shop"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "师傅说可以修，但是要三天，还要三百块钱。",
+      "english": "The repairman said it could be fixed, but it would take three days and cost three hundred yuan.",
+      "tokens": [
+        {
+          "text": "师傅",
+          "pinyin": "shī fu",
+          "gloss": "repairman"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kě yǐ",
+          "gloss": "can"
+        },
+        {
+          "text": "修",
+          "pinyin": "xiū",
+          "gloss": "to fix"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "to take (time)"
+        },
+        {
+          "text": "三天",
+          "pinyin": "sān tiān",
+          "gloss": "three days"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "还要",
+          "pinyin": "hái yào",
+          "gloss": "also needs"
+        },
+        {
+          "text": "三百",
+          "pinyin": "sān bǎi",
+          "gloss": "three hundred"
+        },
+        {
+          "text": "块钱",
+          "pinyin": "kuài qián",
+          "gloss": "yuan"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小红说：“钱我来付。”",
+      "english": "Xiao Hong said, \"I'll pay for it.\"",
+      "tokens": [
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "will (do it)"
+        },
+        {
+          "text": "付",
+          "pinyin": "fù",
+          "gloss": "to pay"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小林说：“以后借东西，一定要先问我。”",
+      "english": "Xiao Lin said, \"From now on, if you want to borrow things, you must ask me first.\"",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "借",
+          "pinyin": "jiè",
+          "gloss": "to borrow",
+          "vocab": "借"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōng xi",
+          "gloss": "things"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一定",
+          "pinyin": "yī dìng",
+          "gloss": "must",
+          "pinyinNote": "一 is read yí here because 定 is fourth tone."
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "must"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "me"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小红说：“好，我记住了。”",
+      "english": "Xiao Hong said, \"OK, I'll remember.\"",
+      "tokens": [
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "OK"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "记住",
+          "pinyin": "jì zhù",
+          "gloss": "to remember"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "三天后，相机修好了。",
+      "english": "Three days later, the camera was fixed.",
+      "tokens": [
+        {
+          "text": "三天后",
+          "pinyin": "sān tiān hòu",
+          "gloss": "three days later"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "相机",
+          "pinyin": "xiàng jī",
+          "gloss": "camera"
+        },
+        {
+          "text": "修好",
+          "pinyin": "xiū hǎo",
+          "gloss": "fixed"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小红把生日照片发给小林，有一张拍得特别好，大家都笑得很开心。",
+      "english": "Xiao Hong sent the birthday photos to Xiao Lin. One of them had come out really well, and everyone in it was laughing happily.",
+      "tokens": [
+        {
+          "text": "小红",
+          "pinyin": "Xiǎo Hóng",
+          "gloss": "Xiao Hong (a name)"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object before the verb)"
+        },
+        {
+          "text": "生日",
+          "pinyin": "shēng rì",
+          "gloss": "birthday"
+        },
+        {
+          "text": "照片",
+          "pinyin": "zhào piàn",
+          "gloss": "photos"
+        },
+        {
+          "text": "发",
+          "pinyin": "fā",
+          "gloss": "to send"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to"
+        },
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "一张",
+          "pinyin": "yī zhāng",
+          "gloss": "one (photo)",
+          "pinyinNote": "一 is read yì here because 张 is first tone."
+        },
+        {
+          "text": "拍",
+          "pinyin": "pāi",
+          "gloss": "to take"
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "gloss": "(result marker)"
+        },
+        {
+          "text": "特别",
+          "pinyin": "tè bié",
+          "gloss": "especially"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "well"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dà jiā",
+          "gloss": "everyone"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to laugh"
+        },
+        {
+          "text": "得",
+          "pinyin": "de",
+          "gloss": "(result marker)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "开心",
+          "pinyin": "kāi xīn",
+          "gloss": "happy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小林终于笑了：“照片很好看，以后要先问我。”",
+      "english": "Xiao Lin finally smiled: \"The photos are really nice. From now on, ask me first.\"",
+      "tokens": [
+        {
+          "text": "小林",
+          "pinyin": "Xiǎo Lín",
+          "gloss": "Xiao Lin (a name)"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to smile"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "照片",
+          "pinyin": "zhào piàn",
+          "gloss": "photos"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "好看",
+          "pinyin": "hǎo kàn",
+          "gloss": "nice-looking"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "should"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "me"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Xiao Lin bought a new camera and carried it with him everywhere. On Saturday he went to play basketball. Xiao Hong's friend was having a birthday, and Xiao Hong wanted to take lots of photos, but her own camera was broken. She didn't ask Xiao Lin, and just took his camera away.\n\nOn Sunday evening, Xiao Lin couldn't find the camera, so he called Xiao Hong. Xiao Hong said, \"Sorry, when I was going downstairs I accidentally broke the camera.\" Xiao Lin was very angry: \"Why didn't you ask me first?\" Xiao Hong regretted it deeply and kept apologising to him.\n\nThe next day, the two of them went to a repair shop together. The repairman said it could be fixed, but it would take three days and cost three hundred yuan. Xiao Hong said, \"I'll pay for it.\" Xiao Lin said, \"From now on, if you want to borrow things, you must ask me first.\" Xiao Hong said, \"OK, I'll remember.\"\n\nThree days later, the camera was fixed. Xiao Hong sent the birthday photos to Xiao Lin. One of them had come out really well, and everyone in it was laughing happily. Xiao Lin finally smiled: \"The photos are really nice. From now on, ask me first.\"",
+  "vocabulary": [
+    {
+      "word": "借",
+      "pinyin": "jiè",
+      "meaning": "to borrow; to lend",
+      "partOfSpeech": "verb",
+      "contextMeaning": "to borrow something from someone",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我想借你的书。",
+        "pinyin": "Wǒ xiǎng jiè nǐ de shū.",
+        "english": "I want to borrow your book."
+      }
+    },
+    {
+      "word": "小心",
+      "pinyin": "xiǎo xīn",
+      "meaning": "to be careful",
+      "partOfSpeech": "verb",
+      "contextMeaning": "by accident, without meaning to (不小心)",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "过马路的时候要小心。",
+        "pinyin": "Guò mǎ lù de shíhou yào xiǎo xīn.",
+        "english": "Be careful when you cross the road."
+      },
+      "characterBreakdown": [
+        {
+          "character": "小",
+          "meaning": "small; little"
+        },
+        {
+          "character": "心",
+          "meaning": "heart; mind"
+        }
+      ]
+    },
+    {
+      "word": "修理",
+      "pinyin": "xiū lǐ",
+      "meaning": "to repair; to fix",
+      "partOfSpeech": "verb",
+      "contextMeaning": "to have the broken camera repaired",
+      "hskLevel": 6,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "空调坏了，我们要找人修理。",
+        "pinyin": "Kōng tiáo huài le, wǒmen yào zhǎo rén xiū lǐ.",
+        "english": "The air conditioner is broken, so we need to find someone to fix it."
+      },
+      "characterBreakdown": [
+        {
+          "character": "修",
+          "meaning": "to repair; to fix"
+        },
+        {
+          "character": "理",
+          "meaning": "to manage; to put in order"
+        }
+      ]
+    },
+    {
+      "word": "道歉",
+      "pinyin": "dào qiàn",
+      "meaning": "to apologise",
+      "partOfSpeech": "verb",
+      "contextMeaning": "to say sorry to someone for a mistake",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他迟到了，向老师道歉。",
+        "pinyin": "Tā chí dào le, xiàng lǎoshī dào qiàn.",
+        "english": "He was late and apologised to the teacher."
+      },
+      "characterBreakdown": [
+        {
+          "character": "道",
+          "meaning": "road; way (meaning not obvious in this word)"
+        },
+        {
+          "character": "歉",
+          "meaning": "apology; regret"
+        }
+      ]
+    },
+    {
+      "word": "后悔",
+      "pinyin": "hòu huǐ",
+      "meaning": "to regret",
+      "partOfSpeech": "verb",
+      "contextMeaning": "regretted what she had done",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我很后悔没有早点睡。",
+        "pinyin": "Wǒ hěn hòu huǐ méi yǒu zǎo diǎn shuì.",
+        "english": "I regret not going to bed earlier."
+      },
+      "characterBreakdown": [
+        {
+          "character": "后",
+          "meaning": "after; behind"
+        },
+        {
+          "character": "悔",
+          "meaning": "regret"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally; in the end",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "Xiao Lin finally smiled after the camera was fixed",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们等了两个小时，火车终于来了。",
+        "pinyin": "Wǒmen děng le liǎng gè xiǎoshí, huǒchē zhōng yú lái le.",
+        "english": "We waited for two hours, and the train finally arrived."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end; finish"
+        },
+        {
+          "character": "于",
+          "meaning": "at; in (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "一直",
+      "pinyin": "yī zhí",
+      "meaning": "continuously; all along",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "kept apologising to him",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他一直在家等你。",
+        "pinyin": "Tā yī zhí zài jiā děng nǐ.",
+        "english": "He has been waiting for you at home all along."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one (meaning not obvious in this word)"
+        },
+        {
+          "character": "直",
+          "meaning": "straight; direct"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "借",
+      "pinyin": [
+        "jiè"
+      ],
+      "meanings": [
+        "to borrow",
+        "to lend"
+      ],
+      "commonWords": [
+        {
+          "word": "借书",
+          "pinyin": "jiè shū",
+          "meaning": "to borrow a book"
+        },
+        {
+          "word": "借钱",
+          "pinyin": "jiè qián",
+          "meaning": "to borrow money"
+        },
+        {
+          "word": "借给",
+          "pinyin": "jiè gěi",
+          "meaning": "to lend to"
+        }
+      ]
+    },
+    {
+      "character": "修",
+      "pinyin": [
+        "xiū"
+      ],
+      "meanings": [
+        "to repair",
+        "to fix"
+      ],
+      "commonWords": [
+        {
+          "word": "修理",
+          "pinyin": "xiū lǐ",
+          "meaning": "to repair"
+        },
+        {
+          "word": "修好",
+          "pinyin": "xiū hǎo",
+          "meaning": "to fix into working order"
+        },
+        {
+          "word": "修车",
+          "pinyin": "xiū chē",
+          "meaning": "to repair a vehicle"
+        }
+      ]
+    },
+    {
+      "character": "歉",
+      "pinyin": [
+        "qiàn"
+      ],
+      "meanings": [
+        "apology",
+        "regret"
+      ],
+      "commonWords": [
+        {
+          "word": "道歉",
+          "pinyin": "dào qiàn",
+          "meaning": "to apologise"
+        },
+        {
+          "word": "抱歉",
+          "pinyin": "bào qiàn",
+          "meaning": "sorry"
+        }
+      ]
+    },
+    {
+      "character": "心",
+      "pinyin": [
+        "xīn"
+      ],
+      "meanings": [
+        "heart",
+        "mind"
+      ],
+      "commonWords": [
+        {
+          "word": "小心",
+          "pinyin": "xiǎo xīn",
+          "meaning": "careful"
+        },
+        {
+          "word": "开心",
+          "pinyin": "kāi xīn",
+          "meaning": "happy"
+        },
+        {
+          "word": "放心",
+          "pinyin": "fàng xīn",
+          "meaning": "to feel relieved"
+        }
+      ]
+    },
+    {
+      "character": "后",
+      "pinyin": [
+        "hòu"
+      ],
+      "meanings": [
+        "after",
+        "behind",
+        "later"
+      ],
+      "commonWords": [
+        {
+          "word": "以后",
+          "pinyin": "yǐ hòu",
+          "meaning": "from now on"
+        },
+        {
+          "word": "后天",
+          "pinyin": "hòu tiān",
+          "meaning": "the day after tomorrow"
+        },
+        {
+          "word": "后面",
+          "pinyin": "hòu miàn",
+          "meaning": "behind"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "把 + object + verb + result",
+      "name": "把 sentences (moving the object before the verb)",
+      "explanation": "In a 把 sentence, the thing being handled comes right after 把 and before the verb. The verb is then followed by something that shows the result, such as 走, 好, 上 or 了.",
+      "usage": "Use 把 when you want to say what someone did to a specific thing, for example taking it away or fixing it.",
+      "storyExample": {
+        "chinese": "她没有问小林，就把他的相机拿走了。",
+        "pinyin": "Tā méi yǒu wèn Xiǎo Lín, jiù bǎ tā de xiàng jī ná zǒu le.",
+        "english": "She didn't ask Xiao Lin, and just took his camera away."
+      },
+      "extraExample": {
+        "chinese": "请把门关上。",
+        "pinyin": "Qǐng bǎ mén guān shang.",
+        "english": "Please close the door."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小红为什么拿了小林的相机？",
+      "questionEnglish": "Why did Xiao Hong take Xiao Lin's camera?",
+      "options": [
+        "她的相机坏了。",
+        "她想把相机卖掉。",
+        "小林借给她了。"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The story says Xiao Hong wanted to take many photos at her friend's birthday, but her own camera was broken, so she took Xiao Lin's camera without asking him."
+    },
+    {
+      "question": "小林的相机是怎么坏的？",
+      "questionEnglish": "How did Xiao Lin's camera get broken?",
+      "options": [
+        "小林自己不小心摔坏了。",
+        "相机掉进了水里。",
+        "小红下楼时不小心摔坏了。"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "On the phone, Xiao Hong says she accidentally broke the camera when she was going downstairs."
+    },
+    {
+      "question": "小林为什么终于笑了？",
+      "questionEnglish": "Why did Xiao Lin finally smile?",
+      "options": [
+        "小红给他买了一台新相机。",
+        "相机修好了，照片也拍得很好。",
+        "小红请他吃了一顿饭。"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "After three days the camera was repaired, and the birthday photos came out well, so Xiao Lin finally smiled."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a sibling borrows something without asking",
+    "generatedAt": "2026-12-16T23:43:22.641Z",
+    "warnings": []
+  }
+}
