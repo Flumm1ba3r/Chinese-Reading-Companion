@@ -1,0 +1,1521 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-17-culture-social",
+  "date": "2026-12-17",
+  "title": "去同事家吃饭",
+  "titlePinyin": "Qù tóng shì jiā chī fàn",
+  "titleEnglish": "Dinner at a Colleague's Home",
+  "topic": "culture-social",
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "周伟是我的同事，他请我周六去他家吃晚饭。",
+      "english": "Zhou Wei is my colleague, and he invited me to have dinner at his home on Saturday.",
+      "tokens": [
+        {
+          "text": "周伟",
+          "pinyin": "Zhōu Wěi",
+          "gloss": "Zhou Wei (name)"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "my; I"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "同事",
+          "pinyin": "tóng shì",
+          "gloss": "colleague",
+          "vocab": "同事"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "gloss": "to invite"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "me"
+        },
+        {
+          "text": "周六",
+          "pinyin": "zhōu liù",
+          "gloss": "Saturday"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "his"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "gloss": "home"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "to eat"
+        },
+        {
+          "text": "晚饭",
+          "pinyin": "wǎn fàn",
+          "gloss": "dinner"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "我很高兴，但是我不知道应该带什么礼物。",
+      "english": "I was happy, but I did not know what gift I should bring.",
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāo xìng",
+          "gloss": "happy"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhī dao",
+          "gloss": "to know"
+        },
+        {
+          "text": "应该",
+          "pinyin": "yīng gāi",
+          "gloss": "should"
+        },
+        {
+          "text": "带",
+          "pinyin": "dài",
+          "gloss": "to bring"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shén me",
+          "gloss": "what"
+        },
+        {
+          "text": "礼物",
+          "pinyin": "lǐ wù",
+          "gloss": "gift; present",
+          "vocab": "礼物"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "我问了同事小李，她说带一盒茶就可以了。",
+      "english": "I asked my colleague Xiao Li, and she said bringing a box of tea would be fine.",
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(past particle)"
+        },
+        {
+          "text": "同事",
+          "pinyin": "tóng shì",
+          "gloss": "colleague",
+          "vocab": "同事"
+        },
+        {
+          "text": "小李",
+          "pinyin": "Xiǎo Lǐ",
+          "gloss": "Xiao Li (name)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "带",
+          "pinyin": "dài",
+          "gloss": "to bring"
+        },
+        {
+          "text": "一盒",
+          "pinyin": "yī hé",
+          "gloss": "a box of",
+          "pinyinNote": "一 is read yì here because the next syllable is second tone."
+        },
+        {
+          "text": "茶",
+          "pinyin": "chá",
+          "gloss": "tea"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "just; simply"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kě yǐ",
+          "gloss": "will do; be fine"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "我以前没去过同事家，有点紧张。",
+      "english": "I had never been to a colleague's home before, so I was a little nervous.",
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "以前",
+          "pinyin": "yǐ qián",
+          "gloss": "before; previously"
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "gloss": "not"
+        },
+        {
+          "text": "去过",
+          "pinyin": "qù guo",
+          "gloss": "have been to"
+        },
+        {
+          "text": "同事",
+          "pinyin": "tóng shì",
+          "gloss": "colleague",
+          "vocab": "同事"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "gloss": "home"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有点",
+          "pinyin": "yǒu diǎn",
+          "gloss": "a little"
+        },
+        {
+          "text": "紧张",
+          "pinyin": "jǐn zhāng",
+          "gloss": "nervous",
+          "vocab": "紧张"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "周六晚上，我提前十分钟到了。",
+      "english": "On Saturday evening I arrived ten minutes early.",
+      "tokens": [
+        {
+          "text": "周六",
+          "pinyin": "zhōu liù",
+          "gloss": "Saturday"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "提前",
+          "pinyin": "tí qián",
+          "gloss": "early; ahead of time",
+          "vocab": "提前"
+        },
+        {
+          "text": "十分钟",
+          "pinyin": "shí fēn zhōng",
+          "gloss": "ten minutes"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "to arrive"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "周伟的妈妈开门，热情地请我进去。",
+      "english": "Zhou Wei's mum opened the door and warmly invited me in.",
+      "tokens": [
+        {
+          "text": "周伟",
+          "pinyin": "Zhōu Wěi",
+          "gloss": "Zhou Wei (name)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "开门",
+          "pinyin": "kāi mén",
+          "gloss": "to open the door"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "热情",
+          "pinyin": "rè qíng",
+          "gloss": "warm; friendly",
+          "vocab": "热情"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "gloss": "(adverb particle)"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "gloss": "to invite"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "me"
+        },
+        {
+          "text": "进去",
+          "pinyin": "jìn qù",
+          "gloss": "to come in"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她说：“快进来，别客气！”",
+      "english": "She said, “Come in quickly, don't be polite!”",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "快",
+          "pinyin": "kuài",
+          "gloss": "quickly"
+        },
+        {
+          "text": "进来",
+          "pinyin": "jìn lai",
+          "gloss": "come in"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don't"
+        },
+        {
+          "text": "客气",
+          "pinyin": "kè qi",
+          "gloss": "polite; formal"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "我一边换鞋，一边说：“阿姨好，这是一盒茶，请您收下。”",
+      "english": "I changed my shoes while saying, “Hello, Auntie, this is a box of tea, please accept it.”",
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while; at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "换鞋",
+          "pinyin": "huàn xié",
+          "gloss": "to change shoes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while; at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "阿姨",
+          "pinyin": "ā yí",
+          "gloss": "auntie"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "hello"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "这是",
+          "pinyin": "zhè shì",
+          "gloss": "this is"
+        },
+        {
+          "text": "一盒",
+          "pinyin": "yī hé",
+          "gloss": "a box of",
+          "pinyinNote": "一 is read yì here because the next syllable is second tone."
+        },
+        {
+          "text": "茶",
+          "pinyin": "chá",
+          "gloss": "tea"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "gloss": "please"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "收下",
+          "pinyin": "shōu xià",
+          "gloss": "to accept"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "桌上的菜很多，有鱼，有鸡肉，还有一盘我最喜欢的饺子。",
+      "english": "On the table there were many dishes: fish, chicken, and my favourite dumplings.",
+      "tokens": [
+        {
+          "text": "桌上",
+          "pinyin": "zhuō shang",
+          "gloss": "on the table"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "菜",
+          "pinyin": "cài",
+          "gloss": "dishes; food"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "a lot"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "鱼",
+          "pinyin": "yú",
+          "gloss": "fish"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "鸡肉",
+          "pinyin": "jī ròu",
+          "gloss": "chicken"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "also"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "一盘",
+          "pinyin": "yī pán",
+          "gloss": "a plate of",
+          "pinyinNote": "一 is read yì here because the next syllable is second tone."
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "my"
+        },
+        {
+          "text": "最",
+          "pinyin": "zuì",
+          "gloss": "most"
+        },
+        {
+          "text": "喜欢",
+          "pinyin": "xǐ huan",
+          "gloss": "to like"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumplings"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "周伟的妈妈总是给我夹菜，我说：“够了，谢谢！”",
+      "english": "Zhou Wei's mum kept putting food on my plate, and I said, “That's enough, thank you!”",
+      "tokens": [
+        {
+          "text": "周伟",
+          "pinyin": "Zhōu Wěi",
+          "gloss": "Zhou Wei (name)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "总是",
+          "pinyin": "zǒng shì",
+          "gloss": "always"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to; for"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "me"
+        },
+        {
+          "text": "夹菜",
+          "pinyin": "jiā cài",
+          "gloss": "to put food on someone's plate"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "够了",
+          "pinyin": "gòu le",
+          "gloss": "that's enough"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "谢谢",
+          "pinyin": "xiè xie",
+          "gloss": "thank you"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "她又说：“别客气，多吃一点！”",
+      "english": "She said again, “Don't be polite, have a little more!”",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "again"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don't"
+        },
+        {
+          "text": "客气",
+          "pinyin": "kè qi",
+          "gloss": "polite; formal"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "more"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "to eat"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a little",
+          "pinyinNote": "一 is read yì here because the next syllable is third tone."
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "我不好意思，只好又吃了一块饺子。",
+      "english": "I felt embarrassed, so I had no choice but to eat another dumpling.",
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "不好意思",
+          "pinyin": "bù hǎo yì si",
+          "gloss": "embarrassed"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "只好",
+          "pinyin": "zhǐ hǎo",
+          "gloss": "have no choice but to",
+          "vocab": "只好"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "again"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "to eat"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "一块",
+          "pinyin": "yī kuài",
+          "gloss": "a piece of",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumpling"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "吃完饭，我主动去厨房洗碗。",
+      "english": "After dinner, I took the initiative to go to the kitchen and wash the dishes.",
+      "tokens": [
+        {
+          "text": "吃完",
+          "pinyin": "chī wán",
+          "gloss": "to finish eating"
+        },
+        {
+          "text": "饭",
+          "pinyin": "fàn",
+          "gloss": "meal"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "主动",
+          "pinyin": "zhǔ dòng",
+          "gloss": "on my own initiative"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "厨房",
+          "pinyin": "chú fáng",
+          "gloss": "kitchen"
+        },
+        {
+          "text": "洗碗",
+          "pinyin": "xǐ wǎn",
+          "gloss": "to wash dishes"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "周伟的妈妈笑着说：“你真好！”",
+      "english": "Zhou Wei's mum smiled and said, “You are really nice!”",
+      "tokens": [
+        {
+          "text": "周伟",
+          "pinyin": "Zhōu Wěi",
+          "gloss": "Zhou Wei (name)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "真",
+          "pinyin": "zhēn",
+          "gloss": "really"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "nice; good"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "我终于放心了，原来中国人的家里也很热情。",
+      "english": "I finally felt relieved; it turns out that Chinese people's homes are also very warm.",
+      "tokens": [
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally"
+        },
+        {
+          "text": "放心",
+          "pinyin": "fàng xīn",
+          "gloss": "to feel relieved",
+          "vocab": "放心"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "原来",
+          "pinyin": "yuán lái",
+          "gloss": "it turns out"
+        },
+        {
+          "text": "中国人",
+          "pinyin": "Zhōng guó rén",
+          "gloss": "Chinese people"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "家里",
+          "pinyin": "jiā lǐ",
+          "gloss": "at home"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "gloss": "also"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "热情",
+          "pinyin": "rè qíng",
+          "gloss": "warm; friendly",
+          "vocab": "热情"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "周伟在旁边说：“下次你一定要再来！”",
+      "english": "Zhou Wei said from the side, “Next time you must come again!”",
+      "tokens": [
+        {
+          "text": "周伟",
+          "pinyin": "Zhōu Wěi",
+          "gloss": "Zhou Wei (name)"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at; beside"
+        },
+        {
+          "text": "旁边",
+          "pinyin": "páng biān",
+          "gloss": "side"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "下次",
+          "pinyin": "xià cì",
+          "gloss": "next time"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "一定",
+          "pinyin": "yī dìng",
+          "gloss": "definitely",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "must"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "again"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Zhou Wei is my colleague, and he invited me to have dinner at his home on Saturday. I was happy, but I did not know what gift I should bring. I asked my colleague Xiao Li, and she said bringing a box of tea would be fine. I had never been to a colleague's home before, so I was a little nervous.\n\nOn Saturday evening I arrived ten minutes early. Zhou Wei's mum opened the door and warmly invited me in. She said, “Come in quickly, don't be polite!” I changed my shoes while saying, “Hello, Auntie, this is a box of tea, please accept it.”\n\nOn the table there were many dishes: fish, chicken, and my favourite dumplings. Zhou Wei's mum kept putting food on my plate, and I said, “That's enough, thank you!” She said again, “Don't be polite, have a little more!” I felt embarrassed, so I had no choice but to eat another dumpling.\n\nAfter dinner, I took the initiative to go to the kitchen and wash the dishes. Zhou Wei's mum smiled and said, “You are really nice!” I finally felt relieved; it turns out that Chinese people's homes are also very warm. Zhou Wei said from the side, “Next time you must come again!”",
+  "vocabulary": [
+    {
+      "word": "同事",
+      "pinyin": "tóng shì",
+      "meaning": "colleague; coworker",
+      "partOfSpeech": "noun",
+      "contextMeaning": "the narrator's coworker at the company who invites her to dinner",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我和同事在公司吃午饭。",
+        "pinyin": "Wǒ hé tóng shì zài gōng sī chī wǔ fàn.",
+        "english": "I have lunch with my colleagues at the company."
+      },
+      "characterBreakdown": [
+        {
+          "character": "同",
+          "meaning": "same; together"
+        },
+        {
+          "character": "事",
+          "meaning": "matter; affair; work"
+        }
+      ]
+    },
+    {
+      "word": "礼物",
+      "pinyin": "lǐ wù",
+      "meaning": "gift; present",
+      "partOfSpeech": "noun",
+      "contextMeaning": "the gift the narrator wants to bring to her colleague's home",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "这是给你的礼物。",
+        "pinyin": "Zhè shì gěi nǐ de lǐ wù.",
+        "english": "This is a gift for you."
+      },
+      "characterBreakdown": [
+        {
+          "character": "礼",
+          "meaning": "courtesy; ceremony; gift"
+        },
+        {
+          "character": "物",
+          "meaning": "thing; object"
+        }
+      ]
+    },
+    {
+      "word": "热情",
+      "pinyin": "rè qíng",
+      "meaning": "warm; enthusiastic; friendly",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "warm and welcoming towards guests",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "服务员很热情。",
+        "pinyin": "Fú wù yuán hěn rè qíng.",
+        "english": "The waiter is very friendly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "热",
+          "meaning": "hot; warm"
+        },
+        {
+          "character": "情",
+          "meaning": "feeling; emotion"
+        }
+      ]
+    },
+    {
+      "word": "提前",
+      "pinyin": "tí qián",
+      "meaning": "to do something ahead of time",
+      "partOfSpeech": "verb",
+      "contextMeaning": "the narrator arrived ten minutes before the planned time",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "请你提前十分钟到。",
+        "pinyin": "Qǐng nǐ tí qián shí fēn zhōng dào.",
+        "english": "Please arrive ten minutes early."
+      },
+      "characterBreakdown": [
+        {
+          "character": "提",
+          "meaning": "to lift; raise"
+        },
+        {
+          "character": "前",
+          "meaning": "front; before"
+        }
+      ]
+    },
+    {
+      "word": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "nervous; tense",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "feeling nervous about visiting a colleague's home for the first time",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "考试前我很紧张。",
+        "pinyin": "Kǎo shì qián wǒ hěn jǐn zhāng.",
+        "english": "I was very nervous before the exam."
+      },
+      "characterBreakdown": [
+        {
+          "character": "紧",
+          "meaning": "tight"
+        },
+        {
+          "character": "张",
+          "meaning": "to stretch; open (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "只好",
+      "pinyin": "zhǐ hǎo",
+      "meaning": "to have no choice but to; have to",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "had no choice but to eat one more dumpling to be polite",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "火车票卖完了，我只好坐飞机。",
+        "pinyin": "Huǒ chē piào mài wán le, wǒ zhǐ hǎo zuò fēi jī.",
+        "english": "The train tickets were sold out, so I had no choice but to fly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "只",
+          "meaning": "only; just"
+        },
+        {
+          "character": "好",
+          "meaning": "good; well (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "放心",
+      "pinyin": "fàng xīn",
+      "meaning": "to feel relieved; to be at ease",
+      "partOfSpeech": "verb",
+      "contextMeaning": "the narrator finally felt relaxed after seeing the warm welcome",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "你放心，我会来。",
+        "pinyin": "Nǐ fàng xīn, wǒ huì lái.",
+        "english": "Don't worry, I will come."
+      },
+      "characterBreakdown": [
+        {
+          "character": "放",
+          "meaning": "to put; let go (meaning not obvious in this word)"
+        },
+        {
+          "character": "心",
+          "meaning": "heart; mind"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "while; at the same time",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "doing two actions together: changing shoes and greeting the host's mum",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我一边听音乐，一边做饭。",
+        "pinyin": "Wǒ yī biān tīng yīn yuè, yī biān zuò fàn.",
+        "english": "I listen to music while I cook."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one (meaning not obvious in this word)"
+        },
+        {
+          "character": "边",
+          "meaning": "side; edge"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "同",
+      "pinyin": [
+        "tóng"
+      ],
+      "meanings": [
+        "same; together"
+      ],
+      "commonWords": [
+        {
+          "word": "同学",
+          "pinyin": "tóng xué",
+          "meaning": "classmate"
+        },
+        {
+          "word": "同时",
+          "pinyin": "tóng shí",
+          "meaning": "at the same time"
+        },
+        {
+          "word": "同意",
+          "pinyin": "tóng yì",
+          "meaning": "to agree"
+        }
+      ]
+    },
+    {
+      "character": "事",
+      "pinyin": [
+        "shì"
+      ],
+      "meanings": [
+        "matter; affair; thing"
+      ],
+      "commonWords": [
+        {
+          "word": "事情",
+          "pinyin": "shì qing",
+          "meaning": "matter; thing"
+        },
+        {
+          "word": "故事",
+          "pinyin": "gù shi",
+          "meaning": "story"
+        },
+        {
+          "word": "有事",
+          "pinyin": "yǒu shì",
+          "meaning": "to have something to do"
+        }
+      ]
+    },
+    {
+      "character": "礼",
+      "pinyin": [
+        "lǐ"
+      ],
+      "meanings": [
+        "courtesy; ceremony; gift"
+      ],
+      "commonWords": [
+        {
+          "word": "礼貌",
+          "pinyin": "lǐ mào",
+          "meaning": "polite; politeness"
+        },
+        {
+          "word": "礼拜",
+          "pinyin": "lǐ bài",
+          "meaning": "week"
+        },
+        {
+          "word": "婚礼",
+          "pinyin": "hūn lǐ",
+          "meaning": "wedding"
+        }
+      ]
+    },
+    {
+      "character": "物",
+      "pinyin": [
+        "wù"
+      ],
+      "meanings": [
+        "thing; object"
+      ],
+      "commonWords": [
+        {
+          "word": "东西",
+          "pinyin": "dōng xi",
+          "meaning": "thing; stuff"
+        },
+        {
+          "word": "动物",
+          "pinyin": "dòng wù",
+          "meaning": "animal"
+        },
+        {
+          "word": "食物",
+          "pinyin": "shí wù",
+          "meaning": "food"
+        }
+      ]
+    },
+    {
+      "character": "热",
+      "pinyin": [
+        "rè"
+      ],
+      "meanings": [
+        "hot; warm"
+      ],
+      "commonWords": [
+        {
+          "word": "热水",
+          "pinyin": "rè shuǐ",
+          "meaning": "hot water"
+        },
+        {
+          "word": "热闹",
+          "pinyin": "rè nao",
+          "meaning": "lively; bustling"
+        },
+        {
+          "word": "热情",
+          "pinyin": "rè qíng",
+          "meaning": "warm; friendly"
+        }
+      ]
+    },
+    {
+      "character": "情",
+      "pinyin": [
+        "qíng"
+      ],
+      "meanings": [
+        "feeling; emotion; situation"
+      ],
+      "commonWords": [
+        {
+          "word": "心情",
+          "pinyin": "xīn qíng",
+          "meaning": "mood"
+        },
+        {
+          "word": "感情",
+          "pinyin": "gǎn qíng",
+          "meaning": "feelings; affection"
+        },
+        {
+          "word": "表情",
+          "pinyin": "biǎo qíng",
+          "meaning": "facial expression"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "Put 一边 before each of two verbs or verb phrases to show that one person does both actions at the same time. The subject normally comes before the first 一边.",
+      "usage": "Use it when the same person is doing two actions together, such as changing shoes while greeting someone.",
+      "storyExample": {
+        "chinese": "我一边换鞋，一边说：“阿姨好，这是一盒茶，请您收下。”",
+        "pinyin": "Wǒ yī biān huàn xié, yī biān shuō: “Ā yí hǎo, zhè shì yī hé chá, qǐng nín shōu xià.”",
+        "english": "I changed my shoes while saying, “Hello, Auntie, this is a box of tea, please accept it.”"
+      },
+      "extraExample": {
+        "chinese": "我一边听音乐，一边做饭。",
+        "pinyin": "Wǒ yī biān tīng yīn yuè, yī biān zuò fàn.",
+        "english": "I listen to music while I cook."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "周伟请我做什么？",
+      "questionEnglish": "What did Zhou Wei invite me to do?",
+      "options": [
+        "去他家吃晚饭",
+        "去他家修电脑",
+        "去公司开会"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "In the first paragraph, Zhou Wei invites the narrator to have dinner at his home on Saturday."
+    },
+    {
+      "question": "我为什么带了一盒茶？",
+      "questionEnglish": "Why did I bring a box of tea?",
+      "options": [
+        "周伟说他家没有茶",
+        "我自己很喜欢喝茶",
+        "同事小李说带一盒茶就可以了"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The narrator did not know what gift to bring, so she asked colleague Xiao Li, who said a box of tea would be fine."
+    },
+    {
+      "question": "吃完饭以后，我做了什么？",
+      "questionEnglish": "What did I do after dinner?",
+      "options": [
+        "我先回家了",
+        "我主动去厨房洗碗",
+        "我请周伟的妈妈吃饭"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "After dinner the narrator offers to go to the kitchen and wash the dishes, and Zhou Wei's mum praises her for it."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "being invited to a colleague’s home for dinner",
+    "generatedAt": "2026-12-17T23:26:14.488Z",
+    "warnings": [
+      "pinyin tone differs for \"知道\": story \"zhī dao\", pinyin-pro \"zhī dào\"",
+      "pinyin tone differs for \"去过\": story \"qù guo\", pinyin-pro \"qù guò\"",
+      "pinyin tone differs for \"进来\": story \"jìn lai\", pinyin-pro \"jìn lái\"",
+      "pinyin tone differs for \"桌上\": story \"zhuō shang\", pinyin-pro \"zhuō shàng\"",
+      "pinyin tone differs for \"夹菜\": story \"jiā cài\", pinyin-pro \"jiá cài\""
+    ]
+  }
+}

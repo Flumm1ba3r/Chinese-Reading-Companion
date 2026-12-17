@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T23:43:22.641Z",
+  "updatedAt": "2026-12-17T23:26:14.488Z",
   "stories": [
+    {
+      "id": "2026-12-17-culture-social",
+      "date": "2026-12-17",
+      "file": "stories/2026-12-17-culture-social.json",
+      "title": "去同事家吃饭",
+      "titleEnglish": "Dinner at a Colleague's Home",
+      "topic": "culture-social",
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 236,
+      "generatedAt": "2026-12-17T23:26:14.488Z"
+    },
     {
       "id": "2026-12-16-family-friends",
       "date": "2026-12-16",
