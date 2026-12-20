@@ -1,0 +1,1420 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-20-food",
+  "date": "2026-12-20",
+  "title": "第一次做菜",
+  "titlePinyin": "Dì yī cì zuò cài",
+  "titleEnglish": "Cooking for the First Time",
+  "topic": "food",
+  "pathId": "at-the-restaurant",
+  "pathStep": 3,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "周末的早上，小吴打开妈妈发来的菜谱。",
+      "english": "On a weekend morning, Xiao Wu opened the recipe that his mum had sent him.",
+      "tokens": [
+        {
+          "text": "周末",
+          "pinyin": "zhōu mò",
+          "gloss": "weekend"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎ kāi",
+          "gloss": "to open"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "发来",
+          "pinyin": "fā lái",
+          "gloss": "sent (to him)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "菜谱",
+          "pinyin": "cài pǔ",
+          "gloss": "recipe"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他想第一次做妈妈的番茄炒鸡蛋。",
+      "english": "He wanted to make his mum's tomato and egg stir-fry for the first time.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "want to"
+        },
+        {
+          "text": "第一次",
+          "pinyin": "dì yī cì",
+          "gloss": "the first time"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "gloss": "to make"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "番茄",
+          "pinyin": "fān qié",
+          "gloss": "tomato",
+          "vocab": "番茄"
+        },
+        {
+          "text": "炒",
+          "pinyin": "chǎo",
+          "gloss": "to stir-fry"
+        },
+        {
+          "text": "鸡蛋",
+          "pinyin": "jī dàn",
+          "gloss": "egg"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "菜谱上写着：“先炒鸡蛋，再放番茄，最后放一点糖和盐。”",
+      "english": "The recipe said: “First stir-fry the eggs, then add the tomatoes, and finally add a little sugar and salt.”",
+      "tokens": [
+        {
+          "text": "菜谱",
+          "pinyin": "cài pǔ",
+          "gloss": "recipe"
+        },
+        {
+          "text": "上",
+          "pinyin": "shang",
+          "gloss": "(written) in"
+        },
+        {
+          "text": "写着",
+          "pinyin": "xiě zhe",
+          "gloss": "written"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "炒",
+          "pinyin": "chǎo",
+          "gloss": "to stir-fry"
+        },
+        {
+          "text": "鸡蛋",
+          "pinyin": "jī dàn",
+          "gloss": "eggs"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "then"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "to add"
+        },
+        {
+          "text": "番茄",
+          "pinyin": "fān qié",
+          "gloss": "tomatoes",
+          "vocab": "番茄"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "最后",
+          "pinyin": "zuì hòu",
+          "gloss": "finally"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "to add"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a little"
+        },
+        {
+          "text": "糖",
+          "pinyin": "táng",
+          "gloss": "sugar"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "gloss": "and"
+        },
+        {
+          "text": "盐",
+          "pinyin": "yán",
+          "gloss": "salt"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小吴有点紧张，一点到底是多少呢？",
+      "english": "Xiao Wu felt a little nervous: exactly how much is “a little”?",
+      "tokens": [
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "有点",
+          "pinyin": "yǒu diǎn",
+          "gloss": "a bit"
+        },
+        {
+          "text": "紧张",
+          "pinyin": "jǐn zhāng",
+          "gloss": "nervous",
+          "vocab": "紧张"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a little (amount)"
+        },
+        {
+          "text": "到底",
+          "pinyin": "dào dǐ",
+          "gloss": "exactly"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "is"
+        },
+        {
+          "text": "多少",
+          "pinyin": "duō shao",
+          "gloss": "how much"
+        },
+        {
+          "text": "呢",
+          "pinyin": "ne",
+          "gloss": "(question particle)"
+        },
+        {
+          "text": "？"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "下午，他买了番茄和鸡蛋，回到家就开始做。",
+      "english": "In the afternoon he bought tomatoes and eggs, and as soon as he got home he started cooking.",
+      "tokens": [
+        {
+          "text": "下午",
+          "pinyin": "xià wǔ",
+          "gloss": "afternoon"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "to buy"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "番茄",
+          "pinyin": "fān qié",
+          "gloss": "tomatoes",
+          "vocab": "番茄"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "gloss": "and"
+        },
+        {
+          "text": "鸡蛋",
+          "pinyin": "jī dàn",
+          "gloss": "eggs"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "回到家",
+          "pinyin": "huí dào jiā",
+          "gloss": "get home"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "right away"
+        },
+        {
+          "text": "开始",
+          "pinyin": "kāi shǐ",
+          "gloss": "to start"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "gloss": "to cook"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他一边看视频，一边把鸡蛋打进碗里。",
+      "english": "He watched a video while he beat the eggs into a bowl.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "at the same time",
+          "vocab": "一边"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to watch"
+        },
+        {
+          "text": "视频",
+          "pinyin": "shì pín",
+          "gloss": "video"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "at the same time",
+          "vocab": "一边"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "鸡蛋",
+          "pinyin": "jī dàn",
+          "gloss": "eggs"
+        },
+        {
+          "text": "打进",
+          "pinyin": "dǎ jìn",
+          "gloss": "beat into"
+        },
+        {
+          "text": "碗里",
+          "pinyin": "wǎn lǐ",
+          "gloss": "in the bowl"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "锅里的油太多，鸡蛋很快就变黑了。",
+      "english": "There was too much oil in the pan, and the eggs quickly turned black.",
+      "tokens": [
+        {
+          "text": "锅里",
+          "pinyin": "guō lǐ",
+          "gloss": "in the pan"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "油",
+          "pinyin": "yóu",
+          "gloss": "oil"
+        },
+        {
+          "text": "太多",
+          "pinyin": "tài duō",
+          "gloss": "too much"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "鸡蛋",
+          "pinyin": "jī dàn",
+          "gloss": "eggs"
+        },
+        {
+          "text": "很快",
+          "pinyin": "hěn kuài",
+          "gloss": "quickly"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "(emphasis)"
+        },
+        {
+          "text": "变",
+          "pinyin": "biàn",
+          "gloss": "to become"
+        },
+        {
+          "text": "黑",
+          "pinyin": "hēi",
+          "gloss": "black"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他很着急，马上把鸡蛋拿出来。",
+      "english": "He panicked and immediately took the eggs out of the pan.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "马上",
+          "pinyin": "mǎ shàng",
+          "gloss": "immediately"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "鸡蛋",
+          "pinyin": "jī dàn",
+          "gloss": "eggs"
+        },
+        {
+          "text": "拿出来",
+          "pinyin": "ná chū lái",
+          "gloss": "take out"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "番茄炒好了，他尝了一口，太咸了。",
+      "english": "When the dish was done, he tasted a spoonful and it was far too salty.",
+      "tokens": [
+        {
+          "text": "番茄",
+          "pinyin": "fān qié",
+          "gloss": "tomatoes",
+          "vocab": "番茄"
+        },
+        {
+          "text": "炒好",
+          "pinyin": "chǎo hǎo",
+          "gloss": "cooked"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "尝",
+          "pinyin": "cháng",
+          "gloss": "to taste",
+          "vocab": "尝"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "一口",
+          "pinyin": "yī kǒu",
+          "gloss": "a mouthful"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "咸",
+          "pinyin": "xián",
+          "gloss": "salty"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他打电话给妈妈，妈妈说：“放盐以前，要先尝尝味道。”",
+      "english": "He called his mum, and she said: “Before you add salt, taste it first.”",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "gloss": "make a phone call"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "mum"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "放",
+          "pinyin": "fàng",
+          "gloss": "to add"
+        },
+        {
+          "text": "盐",
+          "pinyin": "yán",
+          "gloss": "salt"
+        },
+        {
+          "text": "以前",
+          "pinyin": "yǐ qián",
+          "gloss": "before"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "should"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "尝尝",
+          "pinyin": "cháng cháng",
+          "gloss": "have a taste",
+          "vocab": "尝"
+        },
+        {
+          "text": "味道",
+          "pinyin": "wèi dào",
+          "gloss": "taste, flavour",
+          "vocab": "味道"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小吴这才明白，菜谱上的一点要自己试。",
+      "english": "Only then did Xiao Wu understand that he had to judge “a little” himself.",
+      "tokens": [
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "这才",
+          "pinyin": "zhè cái",
+          "gloss": "only then"
+        },
+        {
+          "text": "明白",
+          "pinyin": "míng bai",
+          "gloss": "to understand"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "菜谱",
+          "pinyin": "cài pǔ",
+          "gloss": "recipe"
+        },
+        {
+          "text": "上",
+          "pinyin": "shang",
+          "gloss": "(in the) on"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a little (amount)"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "must"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zì jǐ",
+          "gloss": "oneself"
+        },
+        {
+          "text": "试",
+          "pinyin": "shì",
+          "gloss": "to taste, try"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他加了一点水，番茄变软了。",
+      "english": "He added a little water, and the tomatoes softened.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "加",
+          "pinyin": "jiā",
+          "gloss": "to add"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a little"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "gloss": "water"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "番茄",
+          "pinyin": "fān qié",
+          "gloss": "tomatoes",
+          "vocab": "番茄"
+        },
+        {
+          "text": "变",
+          "pinyin": "biàn",
+          "gloss": "to become"
+        },
+        {
+          "text": "软",
+          "pinyin": "ruǎn",
+          "gloss": "soft"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "一个小时后，他终于把菜端上桌。",
+      "english": "One hour later, he finally carried the dish to the table.",
+      "tokens": [
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one (unit)"
+        },
+        {
+          "text": "小时",
+          "pinyin": "xiǎo shí",
+          "gloss": "hour"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "gloss": "later"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "菜",
+          "pinyin": "cài",
+          "gloss": "dish"
+        },
+        {
+          "text": "端",
+          "pinyin": "duān",
+          "gloss": "to carry"
+        },
+        {
+          "text": "上桌",
+          "pinyin": "shàng zhuō",
+          "gloss": "serve at the table"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "爸爸尝了一口，笑着说：“好吃，你进步了！”",
+      "english": "Dad took a bite, smiled and said: “Delicious, you’ve improved!”",
+      "tokens": [
+        {
+          "text": "爸爸",
+          "pinyin": "bà ba",
+          "gloss": "Dad"
+        },
+        {
+          "text": "尝",
+          "pinyin": "cháng",
+          "gloss": "to taste",
+          "vocab": "尝"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "一口",
+          "pinyin": "yī kǒu",
+          "gloss": "a bite"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "好吃",
+          "pinyin": "hǎo chī",
+          "gloss": "delicious"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "进步",
+          "pinyin": "jìn bù",
+          "gloss": "improved"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小吴笑了，以后要把菜谱写清楚。",
+      "english": "Xiao Wu smiled and decided that next time he would write the recipe more clearly.",
+      "tokens": [
+        {
+          "text": "小吴",
+          "pinyin": "Xiǎo Wú",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to smile"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "will"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "菜谱",
+          "pinyin": "cài pǔ",
+          "gloss": "recipe"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "to write"
+        },
+        {
+          "text": "清楚",
+          "pinyin": "qīng chu",
+          "gloss": "clearly",
+          "vocab": "清楚"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "On a weekend morning, Xiao Wu opened the recipe that his mum had sent him. He wanted to make his mum's tomato and egg stir-fry for the first time. The recipe said: “First stir-fry the eggs, then add the tomatoes, and finally add a little sugar and salt.” Xiao Wu felt a little nervous: exactly how much is “a little”?\n\nIn the afternoon he bought tomatoes and eggs, and as soon as he got home he started cooking. He watched a video while he beat the eggs into a bowl. There was too much oil in the pan, and the eggs quickly turned black. He panicked and immediately took the eggs out of the pan.\n\nWhen the dish was done, he tasted a spoonful and it was far too salty. He called his mum, and she said: “Before you add salt, taste it first.” Only then did Xiao Wu understand that he had to judge “a little” himself. He added a little water, and the tomatoes softened. One hour later, he finally carried the dish to the table.\n\nDad took a bite, smiled and said: “Delicious, you’ve improved!” Xiao Wu smiled and decided that next time he would write the recipe more clearly.",
+  "vocabulary": [
+    {
+      "word": "番茄",
+      "pinyin": "fān qié",
+      "meaning": "tomato",
+      "partOfSpeech": "noun",
+      "contextMeaning": "the tomatoes Xiao Wu cooks with the eggs",
+      "hskLevel": null,
+      "hskSource": "none",
+      "introduction": "new",
+      "example": {
+        "chinese": "我喜欢吃番茄。",
+        "pinyin": "wǒ xǐ huan chī fān qié.",
+        "english": "I like eating tomatoes."
+      },
+      "characterBreakdown": [
+        {
+          "character": "番",
+          "meaning": "foreign (meaning not obvious in this word)"
+        },
+        {
+          "character": "茄",
+          "meaning": "eggplant"
+        }
+      ]
+    },
+    {
+      "word": "尝",
+      "pinyin": "cháng",
+      "meaning": "to taste",
+      "partOfSpeech": "verb",
+      "contextMeaning": "to taste the food to check the flavour",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "你尝尝这个汤吧。",
+        "pinyin": "nǐ cháng cháng zhè ge tāng ba.",
+        "english": "Please taste this soup."
+      },
+      "characterBreakdown": [
+        {
+          "character": "尝",
+          "meaning": "to taste"
+        }
+      ]
+    },
+    {
+      "word": "味道",
+      "pinyin": "wèi dao",
+      "meaning": "taste, flavour",
+      "partOfSpeech": "noun",
+      "contextMeaning": "how the dish tastes, which he must check while cooking",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "这个菜的味道很好。",
+        "pinyin": "zhè ge cài de wèi dào hěn hǎo.",
+        "english": "This dish tastes very good."
+      },
+      "characterBreakdown": [
+        {
+          "character": "味",
+          "meaning": "taste, flavour"
+        },
+        {
+          "character": "道",
+          "meaning": "way, road (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "nervous, tense",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Xiao Wu feels nervous because the recipe is unclear",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "明天考试，我有点紧张。",
+        "pinyin": "míng tiān kǎo shì, wǒ yǒu diǎn jǐn zhāng.",
+        "english": "I'm a bit nervous about tomorrow's exam."
+      },
+      "characterBreakdown": [
+        {
+          "character": "紧",
+          "meaning": "tight"
+        },
+        {
+          "character": "张",
+          "meaning": "to stretch, open (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, worried",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "he panics when the eggs turn black",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，慢慢说。",
+        "pinyin": "bié zháo jí, màn màn shuō.",
+        "english": "Don't worry, take your time and speak slowly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "urgent, anxious"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "at the same time",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "he watches a video and cracks the eggs at the same time",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我一边喝咖啡，一边看书。",
+        "pinyin": "wǒ yī biān hē kā fēi, yī biān kàn shū.",
+        "english": "I drink coffee while I read."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side, edge"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally, at last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "after a long wait he finally serves the dish",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们终于到了！",
+        "pinyin": "wǒ men zhōng yú dào le!",
+        "english": "We finally arrived!"
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end"
+        },
+        {
+          "character": "于",
+          "meaning": "at, in (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "清楚",
+      "pinyin": "qīng chu",
+      "meaning": "clear",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "he decides to write the recipe more clearly next time",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "老师解释得很清楚。",
+        "pinyin": "lǎo shī jiě shì de hěn qīng chu.",
+        "english": "The teacher explained it very clearly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "清",
+          "meaning": "clear"
+        },
+        {
+          "character": "楚",
+          "meaning": "clear (meaning not obvious in this word)"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "番",
+      "pinyin": [
+        "fān"
+      ],
+      "meanings": [
+        "foreign"
+      ],
+      "commonWords": [
+        {
+          "word": "番茄",
+          "pinyin": "fān qié",
+          "meaning": "tomato"
+        },
+        {
+          "word": "番茄酱",
+          "pinyin": "fān qié jiàng",
+          "meaning": "tomato sauce"
+        },
+        {
+          "word": "番茄汁",
+          "pinyin": "fān qié zhī",
+          "meaning": "tomato juice"
+        }
+      ]
+    },
+    {
+      "character": "尝",
+      "pinyin": [
+        "cháng"
+      ],
+      "meanings": [
+        "to taste",
+        "to try"
+      ],
+      "commonWords": [
+        {
+          "word": "尝试",
+          "pinyin": "cháng shì",
+          "meaning": "to try"
+        },
+        {
+          "word": "尝尝",
+          "pinyin": "cháng cháng",
+          "meaning": "have a taste"
+        },
+        {
+          "word": "品尝",
+          "pinyin": "pǐn cháng",
+          "meaning": "to taste (food)"
+        }
+      ]
+    },
+    {
+      "character": "味",
+      "pinyin": [
+        "wèi"
+      ],
+      "meanings": [
+        "taste",
+        "flavour"
+      ],
+      "commonWords": [
+        {
+          "word": "味道",
+          "pinyin": "wèi dao",
+          "meaning": "taste, flavour"
+        },
+        {
+          "word": "口味",
+          "pinyin": "kǒu wèi",
+          "meaning": "taste preference"
+        },
+        {
+          "word": "美味",
+          "pinyin": "měi wèi",
+          "meaning": "delicious"
+        }
+      ]
+    },
+    {
+      "character": "紧",
+      "pinyin": [
+        "jǐn"
+      ],
+      "meanings": [
+        "tight",
+        "urgent"
+      ],
+      "commonWords": [
+        {
+          "word": "紧张",
+          "pinyin": "jǐn zhāng",
+          "meaning": "nervous, tense"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent"
+        },
+        {
+          "word": "抓紧",
+          "pinyin": "zhuā jǐn",
+          "meaning": "to hurry up"
+        }
+      ]
+    },
+    {
+      "character": "清",
+      "pinyin": [
+        "qīng"
+      ],
+      "meanings": [
+        "clear",
+        "clean"
+      ],
+      "commonWords": [
+        {
+          "word": "清楚",
+          "pinyin": "qīng chu",
+          "meaning": "clear"
+        },
+        {
+          "word": "清洁",
+          "pinyin": "qīng jié",
+          "meaning": "clean"
+        },
+        {
+          "word": "清晨",
+          "pinyin": "qīng chén",
+          "meaning": "early morning"
+        }
+      ]
+    },
+    {
+      "character": "终",
+      "pinyin": [
+        "zhōng"
+      ],
+      "meanings": [
+        "end",
+        "finally"
+      ],
+      "commonWords": [
+        {
+          "word": "终于",
+          "pinyin": "zhōng yú",
+          "meaning": "finally"
+        },
+        {
+          "word": "终点",
+          "pinyin": "zhōng diǎn",
+          "meaning": "finish line"
+        },
+        {
+          "word": "终生",
+          "pinyin": "zhōng shēng",
+          "meaning": "lifelong"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "Use 一边 before each of two action verbs to show that one person does two things at the same time. The subject normally comes before the first 一边.",
+      "usage": "Subject + 一边 + verb phrase, + 一边 + verb phrase. Both actions happen together.",
+      "storyExample": {
+        "chinese": "他一边看视频，一边把鸡蛋打进碗里。",
+        "pinyin": "tā yī biān kàn shì pín, yī biān bǎ jī dàn dǎ jìn wǎn lǐ.",
+        "english": "He watched a video while he beat the eggs into a bowl."
+      },
+      "extraExample": {
+        "chinese": "他一边听音乐，一边做饭。",
+        "pinyin": "tā yī biān tīng yīn yuè, yī biān zuò fàn.",
+        "english": "He listens to music while he cooks."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小吴今天想做什么菜？",
+      "questionEnglish": "What dish does Xiao Wu want to make today?",
+      "options": [
+        "饺子",
+        "番茄炒鸡蛋",
+        "米饭"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The story says he wants to make his mum's tomato and egg stir-fry (番茄炒鸡蛋) for the first time."
+    },
+    {
+      "question": "小吴为什么有点紧张？",
+      "questionEnglish": "Why is Xiao Wu a little nervous?",
+      "options": [
+        "他不知道一点是多少",
+        "他忘了买鸡蛋",
+        "他没有时间做饭"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The recipe says to add 一点 sugar and salt, but he does not know how much 一点 means. He bought the eggs and had enough time."
+    },
+    {
+      "question": "妈妈为什么让小吴放盐以前先尝尝味道？",
+      "questionEnglish": "Why does Mum tell Xiao Wu to taste the dish before adding salt?",
+      "options": [
+        "因为盐很贵",
+        "因为菜谱上没有放盐",
+        "因为一点盐是多少要自己试"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The recipe only says 一点 salt, so the amount has to be judged by tasting while cooking. The recipe does mention salt."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "trying to cook a dish from a parent’s recipe for the first time",
+    "generatedAt": "2026-12-20T01:03:29.623Z",
+    "warnings": [
+      "pinyin tone differs for \"上\": story \"shang\", pinyin-pro \"shàng\"",
+      "pinyin tone differs for \"一个\": story \"yī gè\", pinyin-pro \"yí gè\""
+    ]
+  }
+}

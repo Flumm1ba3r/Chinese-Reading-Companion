@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T23:26:14.488Z",
+  "updatedAt": "2026-12-20T01:03:29.623Z",
   "stories": [
+    {
+      "id": "2026-12-20-food",
+      "date": "2026-12-20",
+      "file": "stories/2026-12-20-food.json",
+      "title": "第一次做菜",
+      "titleEnglish": "Cooking for the First Time",
+      "topic": "food",
+      "pathId": "at-the-restaurant",
+      "pathStep": 3,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 224,
+      "generatedAt": "2026-12-20T01:03:29.623Z"
+    },
     {
       "id": "2026-12-17-culture-social",
       "date": "2026-12-17",
