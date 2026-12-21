@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-21-problem-solving",
+  "date": "2026-12-21",
+  "title": "没电了",
+  "titlePinyin": "Méi diàn le",
+  "titleEnglish": "Out of Battery",
+  "topic": "problem-solving",
+  "pathId": "shopping-and-services",
+  "pathStep": 4,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "周末下午，马丽去城市公园见朋友王鹏。",
+      "english": "On a weekend afternoon, Ma Li went to City Park to meet her friend Wang Peng.",
+      "tokens": [
+        {
+          "text": "周末",
+          "pinyin": "zhōu mò",
+          "gloss": "weekend"
+        },
+        {
+          "text": "下午",
+          "pinyin": "xià wǔ",
+          "gloss": "afternoon"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "马丽",
+          "pinyin": "Mǎ Lì",
+          "gloss": "Ma Li (name)"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "城市",
+          "pinyin": "chéng shì",
+          "gloss": "city"
+        },
+        {
+          "text": "公园",
+          "pinyin": "gōng yuán",
+          "gloss": "park"
+        },
+        {
+          "text": "见",
+          "pinyin": "jiàn",
+          "gloss": "to meet"
+        },
+        {
+          "text": "朋友",
+          "pinyin": "péng you",
+          "gloss": "friend"
+        },
+        {
+          "text": "王鹏",
+          "pinyin": "Wáng Péng",
+          "gloss": "Wang Peng (name)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他们约好三点在西门见面。",
+      "english": "They had agreed to meet at the west gate at three o'clock.",
+      "tokens": [
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "they"
+        },
+        {
+          "text": "约好",
+          "pinyin": "yuē hǎo",
+          "gloss": "arranged in advance"
+        },
+        {
+          "text": "三点",
+          "pinyin": "sān diǎn",
+          "gloss": "three o'clock"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "西门",
+          "pinyin": "xī mén",
+          "gloss": "west gate"
+        },
+        {
+          "text": "见面",
+          "pinyin": "jiàn miàn",
+          "gloss": "to meet"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "出门的时候，她的手机只剩下百分之十的电，因为起床太晚，所以没有充电。",
+      "english": "When she went out, her phone had only ten percent battery left, and because she had got up late, she had not charged it.",
+      "tokens": [
+        {
+          "text": "出门",
+          "pinyin": "chū mén",
+          "gloss": "to go out"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "时候",
+          "pinyin": "shí hou",
+          "gloss": "time, moment"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive)"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "只剩下",
+          "pinyin": "zhǐ shèng xià",
+          "gloss": "only had left"
+        },
+        {
+          "text": "百分之十",
+          "pinyin": "bǎi fēn zhī shí",
+          "gloss": "ten percent"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "电",
+          "pinyin": "diàn",
+          "gloss": "battery power"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "起床",
+          "pinyin": "qǐ chuáng",
+          "gloss": "get up"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "晚",
+          "pinyin": "wǎn",
+          "gloss": "late"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "所以",
+          "pinyin": "suǒ yǐ",
+          "gloss": "so"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "did not"
+        },
+        {
+          "text": "充电",
+          "pinyin": "chōng diàn",
+          "gloss": "to charge",
+          "vocab": "充电"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "马丽一边走一边看地图，手机突然没电了。",
+      "english": "Ma Li kept walking and looking at the map, and then her phone suddenly ran out of battery.",
+      "tokens": [
+        {
+          "text": "马丽",
+          "pinyin": "Mǎ Lì",
+          "gloss": "Ma Li (name)"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "gloss": "walk"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look at"
+        },
+        {
+          "text": "地图",
+          "pinyin": "dì tú",
+          "gloss": "map"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "突然",
+          "pinyin": "tū rán",
+          "gloss": "suddenly"
+        },
+        {
+          "text": "没电",
+          "pinyin": "méi diàn",
+          "gloss": "ran out of battery"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她按了好几次，这才发现手机真的关机了。",
+      "english": "She pressed the button several times, and only then realised that the phone had really switched off.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "按",
+          "pinyin": "àn",
+          "gloss": "press"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "好几",
+          "pinyin": "hǎo jǐ",
+          "gloss": "several"
+        },
+        {
+          "text": "次",
+          "pinyin": "cì",
+          "gloss": "times"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "这才",
+          "pinyin": "zhè cái",
+          "gloss": "only then"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "to realise, to find out",
+          "vocab": "发现"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "真的",
+          "pinyin": "zhēn de",
+          "gloss": "really"
+        },
+        {
+          "text": "关机",
+          "pinyin": "guān jī",
+          "gloss": "switched off"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她记不住王鹏的号码，很着急。",
+      "english": "She could not remember Wang Peng's number, and she was very anxious.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "记不住",
+          "pinyin": "jì bù zhù",
+          "gloss": "cannot remember",
+          "pinyinNote": "不 is read bú here because the next syllable is fourth tone."
+        },
+        {
+          "text": "王鹏",
+          "pinyin": "Wáng Péng",
+          "gloss": "Wang Peng (name)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive)"
+        },
+        {
+          "text": "号码",
+          "pinyin": "hào mǎ",
+          "gloss": "number"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious, worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她四处看了看，只好走到游客服务台。",
+      "english": "She looked around, and in the end had no choice but to go to the tourist service desk.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "四处",
+          "pinyin": "sì chù",
+          "gloss": "everywhere"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "只好",
+          "pinyin": "zhǐ hǎo",
+          "gloss": "had no choice but to",
+          "vocab": "只好"
+        },
+        {
+          "text": "走到",
+          "pinyin": "zǒu dào",
+          "gloss": "walk to"
+        },
+        {
+          "text": "游客",
+          "pinyin": "yóu kè",
+          "gloss": "tourist"
+        },
+        {
+          "text": "服务台",
+          "pinyin": "fú wù tái",
+          "gloss": "service desk"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "工作人员看她没办法，就把手机借给她。",
+      "english": "Seeing that she had no way out, the staff member lent her his phone.",
+      "tokens": [
+        {
+          "text": "工作人员",
+          "pinyin": "gōng zuò rén yuán",
+          "gloss": "staff member"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "seeing"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "没办法",
+          "pinyin": "méi bàn fǎ",
+          "gloss": "had no way out"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(object marker)"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "借",
+          "pinyin": "jiè",
+          "gloss": "to lend",
+          "vocab": "借"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "马丽终于打通了王鹏的电话。",
+      "english": "Ma Li finally got through to Wang Peng.",
+      "tokens": [
+        {
+          "text": "马丽",
+          "pinyin": "Mǎ Lì",
+          "gloss": "Ma Li (name)"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "打通",
+          "pinyin": "dǎ tōng",
+          "gloss": "get through"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "王鹏",
+          "pinyin": "Wáng Péng",
+          "gloss": "Wang Peng (name)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive)"
+        },
+        {
+          "text": "电话",
+          "pinyin": "diàn huà",
+          "gloss": "phone call"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "王鹏说：“我在西门等了半个小时，你在哪里？”",
+      "english": "Wang Peng said, “I've been waiting at the west gate for half an hour. Where are you?”",
+      "tokens": [
+        {
+          "text": "王鹏",
+          "pinyin": "Wáng Péng",
+          "gloss": "Wang Peng (name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "西门",
+          "pinyin": "xī mén",
+          "gloss": "west gate"
+        },
+        {
+          "text": "等",
+          "pinyin": "děng",
+          "gloss": "wait"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "半个小时",
+          "pinyin": "bàn ge xiǎo shí",
+          "gloss": "half an hour"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "哪里",
+          "pinyin": "nǎ lǐ",
+          "gloss": "where"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "原来她走到了北门。",
+      "english": "It turned out that she had walked to the north gate.",
+      "tokens": [
+        {
+          "text": "原来",
+          "pinyin": "yuán lái",
+          "gloss": "it turned out"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "走到",
+          "pinyin": "zǒu dào",
+          "gloss": "walk to"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "北门",
+          "pinyin": "běi mén",
+          "gloss": "north gate"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她一边说对不起，一边跑向西门。",
+      "english": "She apologised as she ran, and hurried towards the west gate.",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "对不起",
+          "pinyin": "duì bu qǐ",
+          "gloss": "sorry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "跑",
+          "pinyin": "pǎo",
+          "gloss": "run"
+        },
+        {
+          "text": "向",
+          "pinyin": "xiàng",
+          "gloss": "towards"
+        },
+        {
+          "text": "西门",
+          "pinyin": "xī mén",
+          "gloss": "west gate"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "王鹏笑着说：“没关系。”",
+      "english": "Wang Peng smiled and said, “That's all right.”",
+      "tokens": [
+        {
+          "text": "王鹏",
+          "pinyin": "Wáng Péng",
+          "gloss": "Wang Peng (name)"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "没关系",
+          "pinyin": "méi guān xi",
+          "gloss": "that's all right"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "马丽不好意思地笑了，觉得自己太粗心了。",
+      "english": "Ma Li laughed, a little embarrassed, and felt she had been too careless.",
+      "tokens": [
+        {
+          "text": "马丽",
+          "pinyin": "Mǎ Lì",
+          "gloss": "Ma Li (name)"
+        },
+        {
+          "text": "不好意思",
+          "pinyin": "bù hǎo yì si",
+          "gloss": "embarrassed"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "gloss": "(adverb particle)"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "laugh"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "jué de",
+          "gloss": "felt"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zì jǐ",
+          "gloss": "herself"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "粗心",
+          "pinyin": "cū xīn",
+          "gloss": "careless"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "回家后，她把手机充满电，还把王鹏的电话写在纸上。",
+      "english": "Back home, she charged her phone fully and also wrote Wang Peng's number down on paper.",
+      "tokens": [
+        {
+          "text": "回家",
+          "pinyin": "huí jiā",
+          "gloss": "go home"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "gloss": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(object marker)"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "充满电",
+          "pinyin": "chōng mǎn diàn",
+          "gloss": "fully charged"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "also"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(object marker)"
+        },
+        {
+          "text": "王鹏",
+          "pinyin": "Wáng Péng",
+          "gloss": "Wang Peng (name)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive)"
+        },
+        {
+          "text": "电话",
+          "pinyin": "diàn huà",
+          "gloss": "phone number"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on"
+        },
+        {
+          "text": "纸上",
+          "pinyin": "zhǐ shàng",
+          "gloss": "on paper"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "以后出门前要提前充电。",
+      "english": "From now on, she must charge her phone in advance before going out.",
+      "tokens": [
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "出门",
+          "pinyin": "chū mén",
+          "gloss": "go out"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "gloss": "before"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "should"
+        },
+        {
+          "text": "提前",
+          "pinyin": "tí qián",
+          "gloss": "in advance",
+          "vocab": "提前"
+        },
+        {
+          "text": "充电",
+          "pinyin": "chōng diàn",
+          "gloss": "to charge",
+          "vocab": "充电"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "On a weekend afternoon, Ma Li went to City Park to meet her friend Wang Peng. They had agreed to meet at the west gate at three o'clock. When she went out, her phone had only ten percent battery left, and because she had got up late, she had not charged it.\n\nMa Li kept walking and looking at the map, and then her phone suddenly ran out of battery. She pressed the button several times, and only then realised that the phone had really switched off. She could not remember Wang Peng's number, and she was very anxious. She looked around, and in the end had no choice but to go to the tourist service desk.\n\nSeeing that she had no way out, the staff member lent her his phone. Ma Li finally got through to Wang Peng. Wang Peng said, “I've been waiting at the west gate for half an hour. Where are you?” It turned out that she had walked to the north gate. She apologised as she ran, and hurried towards the west gate.\n\nWang Peng smiled and said, “That's all right.” Ma Li laughed, a little embarrassed, and felt she had been too careless. Back home, she charged her phone fully and also wrote Wang Peng's number down on paper. From now on, she must charge her phone in advance before going out.",
+  "vocabulary": [
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "to be anxious, to worry",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "anxious because she could not remember her friend's number",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，我们还有时间。",
+        "pinyin": "Bié zháo jí, wǒmen hái yǒu shíjiān.",
+        "english": "Don't worry, we still have time."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, to attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious, urgent"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally, at last",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "she finally got through to Wang Peng on the staff member's phone",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们终于到家了。",
+        "pinyin": "Wǒmen zhōng yú dào jiā le.",
+        "english": "We have finally got home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end, final"
+        },
+        {
+          "character": "于",
+          "meaning": "at, in, to (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "at the same time, while",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "she walked and looked at the map at the same time",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "他一边听音乐，一边写作业。",
+        "pinyin": "Tā yī biān tīng yīn yuè, yī biān xiě zuò yè.",
+        "english": "He listens to music while doing his homework."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "只好",
+      "pinyin": "zhǐ hǎo",
+      "meaning": "to have no choice but to",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "with no other option, she went to the service desk for help",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "下雨了，我们只好坐出租车。",
+        "pinyin": "Xià yǔ le, wǒmen zhǐ hǎo zuò chūzūchē.",
+        "english": "It started raining, so we had no choice but to take a taxi."
+      },
+      "characterBreakdown": [
+        {
+          "character": "只",
+          "meaning": "only"
+        },
+        {
+          "character": "好",
+          "meaning": "good (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "to discover, to realise",
+      "partOfSpeech": "verb",
+      "contextMeaning": "she only realised the phone was really off after pressing it several times",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我发现了一个好办法。",
+        "pinyin": "Wǒ fā xiàn le yí ge hǎo bàn fǎ.",
+        "english": "I found a good way."
+      },
+      "characterBreakdown": [
+        {
+          "character": "发",
+          "meaning": "to send out"
+        },
+        {
+          "character": "现",
+          "meaning": "to appear, now"
+        }
+      ]
+    },
+    {
+      "word": "借",
+      "pinyin": "jiè",
+      "meaning": "to borrow, to lend",
+      "partOfSpeech": "verb",
+      "contextMeaning": "the staff member lent her his phone",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我可以借你的雨伞吗？",
+        "pinyin": "Wǒ kěyǐ jiè nǐ de yǔ sǎn ma?",
+        "english": "Can I borrow your umbrella?"
+      }
+    },
+    {
+      "word": "充电",
+      "pinyin": "chōng diàn",
+      "meaning": "to charge (a battery)",
+      "partOfSpeech": "verb",
+      "contextMeaning": "she had not charged her phone before going out",
+      "hskLevel": null,
+      "hskSource": "none",
+      "introduction": "new",
+      "example": {
+        "chinese": "我的电脑需要充电。",
+        "pinyin": "Wǒ de diànnǎo xūyào chōng diàn.",
+        "english": "My laptop needs charging."
+      },
+      "characterBreakdown": [
+        {
+          "character": "充",
+          "meaning": "to fill"
+        },
+        {
+          "character": "电",
+          "meaning": "electricity"
+        }
+      ]
+    },
+    {
+      "word": "提前",
+      "pinyin": "tí qián",
+      "meaning": "in advance, ahead of time",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "she will charge her phone before going out, not after",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "请你提前十分钟到。",
+        "pinyin": "Qǐng nǐ tí qián shí fēn zhōng dào.",
+        "english": "Please arrive ten minutes early."
+      },
+      "characterBreakdown": [
+        {
+          "character": "提",
+          "meaning": "to lift, to bring forward"
+        },
+        {
+          "character": "前",
+          "meaning": "front, before"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "急",
+      "pinyin": [
+        "jí"
+      ],
+      "meanings": [
+        "anxious, urgent"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "to be anxious"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent"
+        },
+        {
+          "word": "急忙",
+          "pinyin": "jí máng",
+          "meaning": "hurriedly"
+        }
+      ]
+    },
+    {
+      "character": "边",
+      "pinyin": [
+        "biān"
+      ],
+      "meanings": [
+        "side, edge"
+      ],
+      "commonWords": [
+        {
+          "word": "旁边",
+          "pinyin": "páng biān",
+          "meaning": "beside"
+        },
+        {
+          "word": "海边",
+          "pinyin": "hǎi biān",
+          "meaning": "seaside"
+        },
+        {
+          "word": "两边",
+          "pinyin": "liǎng biān",
+          "meaning": "both sides"
+        }
+      ]
+    },
+    {
+      "character": "终",
+      "pinyin": [
+        "zhōng"
+      ],
+      "meanings": [
+        "end, final"
+      ],
+      "commonWords": [
+        {
+          "word": "终于",
+          "pinyin": "zhōng yú",
+          "meaning": "finally"
+        },
+        {
+          "word": "终点",
+          "pinyin": "zhōng diǎn",
+          "meaning": "finish line, terminal"
+        },
+        {
+          "word": "最终",
+          "pinyin": "zuì zhōng",
+          "meaning": "in the end"
+        }
+      ]
+    },
+    {
+      "character": "充",
+      "pinyin": [
+        "chōng"
+      ],
+      "meanings": [
+        "to fill, to charge"
+      ],
+      "commonWords": [
+        {
+          "word": "充电",
+          "pinyin": "chōng diàn",
+          "meaning": "to charge a battery"
+        },
+        {
+          "word": "充满",
+          "pinyin": "chōng mǎn",
+          "meaning": "to fill up"
+        },
+        {
+          "word": "充分",
+          "pinyin": "chōng fèn",
+          "meaning": "fully, sufficiently"
+        }
+      ]
+    },
+    {
+      "character": "前",
+      "pinyin": [
+        "qián"
+      ],
+      "meanings": [
+        "front, before"
+      ],
+      "commonWords": [
+        {
+          "word": "以前",
+          "pinyin": "yǐ qián",
+          "meaning": "before, in the past"
+        },
+        {
+          "word": "前面",
+          "pinyin": "qián miàn",
+          "meaning": "in front"
+        },
+        {
+          "word": "提前",
+          "pinyin": "tí qián",
+          "meaning": "in advance"
+        }
+      ]
+    },
+    {
+      "character": "发",
+      "pinyin": [
+        "fā"
+      ],
+      "meanings": [
+        "to send out, to emit"
+      ],
+      "commonWords": [
+        {
+          "word": "发现",
+          "pinyin": "fā xiàn",
+          "meaning": "to discover"
+        },
+        {
+          "word": "发生",
+          "pinyin": "fā shēng",
+          "meaning": "to happen"
+        },
+        {
+          "word": "发音",
+          "pinyin": "fā yīn",
+          "meaning": "pronunciation"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边 A，一边 B",
+      "name": "Doing two actions at the same time",
+      "explanation": "Use 一边 before each of two verbs or verb phrases that the same person does at the same time. The subject normally comes first, before the first 一边.",
+      "usage": "Use it for two ongoing activities happening together, such as walking and looking, or listening and studying.",
+      "storyExample": {
+        "chinese": "马丽一边走一边看地图，手机突然没电了。",
+        "pinyin": "Mǎ Lì yī biān zǒu yī biān kàn dì tú, shǒu jī tū rán méi diàn le.",
+        "english": "Ma Li kept walking and looking at the map, and then her phone suddenly ran out of battery."
+      },
+      "extraExample": {
+        "chinese": "他一边听音乐，一边写作业。",
+        "pinyin": "Tā yī biān tīng yīn yuè, yī biān xiě zuò yè.",
+        "english": "He listens to music while doing his homework."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "马丽去城市公园做什么？",
+      "questionEnglish": "What did Ma Li go to City Park to do?",
+      "options": [
+        "买东西",
+        "见朋友",
+        "上班"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The first paragraph says she went to City Park to meet her friend Wang Peng."
+    },
+    {
+      "question": "马丽的手机为什么没电了？",
+      "questionEnglish": "Why did Ma Li's phone run out of battery?",
+      "options": [
+        "她一直在看地图，又没有充电",
+        "她把手机借给了别人",
+        "工作人员把手机关了"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The phone had only ten percent left, she had not charged it because she got up late, and she kept using it for the map while walking."
+    },
+    {
+      "question": "这件事以后，马丽决定怎么做？",
+      "questionEnglish": "What does Ma Li decide to do after this?",
+      "options": [
+        "以后不再去公园了",
+        "以后不用带手机了",
+        "以后出门前要提前充电"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "In the last paragraph she decides that before going out in future she must charge her phone in advance."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a phone battery dying while trying to find a friend",
+    "generatedAt": "2026-12-21T00:32:23.791Z",
+    "warnings": [
+      "pinyin tone differs for \"只剩下\": story \"zhǐ shèng xià\", pinyin-pro \"zhī shèng xià\"",
+      "pinyin tone differs for \"半个小时\": story \"bàn ge xiǎo shí\", pinyin-pro \"bàn gè xiǎo shí\""
+    ]
+  }
+}

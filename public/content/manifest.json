@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:03:29.623Z",
+  "updatedAt": "2026-12-21T00:32:23.791Z",
   "stories": [
+    {
+      "id": "2026-12-21-problem-solving",
+      "date": "2026-12-21",
+      "file": "stories/2026-12-21-problem-solving.json",
+      "title": "没电了",
+      "titleEnglish": "Out of Battery",
+      "topic": "problem-solving",
+      "pathId": "shopping-and-services",
+      "pathStep": 4,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 240,
+      "generatedAt": "2026-12-21T00:32:23.791Z"
+    },
     {
       "id": "2026-12-20-food",
       "date": "2026-12-20",
