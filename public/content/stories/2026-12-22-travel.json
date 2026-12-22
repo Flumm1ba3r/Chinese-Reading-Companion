@@ -1,0 +1,1424 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-22-travel",
+  "date": "2026-12-22",
+  "title": "好吃的饭馆",
+  "titlePinyin": "Hǎo chī de fànguǎn",
+  "titleEnglish": "A Tasty Little Restaurant",
+  "topic": "travel",
+  "pathId": "travel-in-china",
+  "pathStep": 3,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "林涛第一次来西安出差。",
+      "english": "Lin Tao came to Xi'an on a business trip for the first time.",
+      "tokens": [
+        {
+          "text": "林涛",
+          "pinyin": "Lín Tāo",
+          "gloss": "Lin Tao (name)"
+        },
+        {
+          "text": "第一次",
+          "pinyin": "dì yī cì",
+          "gloss": "the first time"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "西安",
+          "pinyin": "Xī ān",
+          "gloss": "Xi'an (city)"
+        },
+        {
+          "text": "出差",
+          "pinyin": "chū chāi",
+          "gloss": "to go on a business trip",
+          "vocab": "出差"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他下了火车，坐上一辆出租车去酒店。",
+      "english": "He got off the train and took a taxi to the hotel.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he; him"
+        },
+        {
+          "text": "下",
+          "pinyin": "xià",
+          "gloss": "get off"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "火车",
+          "pinyin": "huǒ chē",
+          "gloss": "train"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "坐",
+          "pinyin": "zuò",
+          "gloss": "to sit; to take (a vehicle)"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "gloss": "onto; into (a vehicle)"
+        },
+        {
+          "text": "一辆",
+          "pinyin": "yī liàng",
+          "gloss": "one (vehicle)",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "出租车",
+          "pinyin": "chū zū chē",
+          "gloss": "taxi",
+          "vocab": "出租车"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go to"
+        },
+        {
+          "text": "酒店",
+          "pinyin": "jiǔ diàn",
+          "gloss": "hotel"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "司机老张很热情，一边开车，一边问他：“你是第一次来西安吗？”",
+      "english": "The driver, Lao Zhang, was friendly; while driving, he asked him: “Is this your first time in Xi'an?”",
+      "tokens": [
+        {
+          "text": "司机",
+          "pinyin": "sī jī",
+          "gloss": "driver"
+        },
+        {
+          "text": "老张",
+          "pinyin": "Lǎo Zhāng",
+          "gloss": "Lao Zhang (name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "热情",
+          "pinyin": "rè qíng",
+          "gloss": "friendly; warm",
+          "vocab": "热情"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (doing two things)",
+          "vocab": "一边"
+        },
+        {
+          "text": "开车",
+          "pinyin": "kāi chē",
+          "gloss": "to drive"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (doing two things)",
+          "vocab": "一边"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "him"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "第一次",
+          "pinyin": "dì yī cì",
+          "gloss": "the first time"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "西安",
+          "pinyin": "Xī ān",
+          "gloss": "Xi'an (city)"
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "gloss": "(question particle)"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "林涛说：“是的。我很饿，可是不知道去哪里吃饭。”",
+      "english": "Lin Tao said: “Yes. I'm very hungry, but I don't know where to eat.”",
+      "tokens": [
+        {
+          "text": "林涛",
+          "pinyin": "Lín Tāo",
+          "gloss": "Lin Tao (name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "是的",
+          "pinyin": "shì de",
+          "gloss": "yes; that's right"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I; me"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "饿",
+          "pinyin": "è",
+          "gloss": "hungry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhī dao",
+          "gloss": "to know"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "哪里",
+          "pinyin": "nǎ lǐ",
+          "gloss": "where"
+        },
+        {
+          "text": "吃饭",
+          "pinyin": "chī fàn",
+          "gloss": "to eat a meal"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "老张说：“我给你介绍一家小饭馆吧。那里的饺子很好吃，很多本地人都去。这家店开了二十年了。”",
+      "english": "Lao Zhang said: “Let me introduce a small restaurant to you. The dumplings there are very good, and many locals go there. The shop has been open for twenty years.”",
+      "tokens": [
+        {
+          "text": "老张",
+          "pinyin": "Lǎo Zhāng",
+          "gloss": "Lao Zhang (name)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I; me"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "to; for"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "介绍",
+          "pinyin": "jiè shào",
+          "gloss": "to introduce; to recommend",
+          "vocab": "介绍"
+        },
+        {
+          "text": "一家",
+          "pinyin": "yī jiā",
+          "gloss": "one (shop)"
+        },
+        {
+          "text": "小饭馆",
+          "pinyin": "xiǎo fàn guǎn",
+          "gloss": "small restaurant"
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "gloss": "(suggestion particle)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "那里",
+          "pinyin": "nà lǐ",
+          "gloss": "there"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumplings"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "好吃",
+          "pinyin": "hǎo chī",
+          "gloss": "tasty"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "many"
+        },
+        {
+          "text": "本地人",
+          "pinyin": "běn dì rén",
+          "gloss": "local people"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "all; also"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "这家",
+          "pinyin": "zhè jiā",
+          "gloss": "this (shop)"
+        },
+        {
+          "text": "店",
+          "pinyin": "diàn",
+          "gloss": "shop"
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "gloss": "to open (a business)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "二十年",
+          "pinyin": "èr shí nián",
+          "gloss": "twenty years"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change-of-state particle)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "林涛很高兴，就让老张把车开过去。",
+      "english": "Lin Tao was happy, so he asked Lao Zhang to drive the car over there.",
+      "tokens": [
+        {
+          "text": "林涛",
+          "pinyin": "Lín Tāo",
+          "gloss": "Lin Tao (name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāo xìng",
+          "gloss": "happy"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then; so"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "gloss": "to ask (someone to do)"
+        },
+        {
+          "text": "老张",
+          "pinyin": "Lǎo Zhāng",
+          "gloss": "Lao Zhang (name)"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object before the verb)"
+        },
+        {
+          "text": "车",
+          "pinyin": "chē",
+          "gloss": "car"
+        },
+        {
+          "text": "开",
+          "pinyin": "kāi",
+          "gloss": "to drive"
+        },
+        {
+          "text": "过去",
+          "pinyin": "guò qù",
+          "gloss": "over (there)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "车子在一条小巷子前停下，饭馆门口有很多人排队，林涛有一点着急，因为他已经很累了。",
+      "english": "The car stopped in front of a small alley. There were many people queuing at the restaurant entrance, and Lin Tao was a little anxious because he was already very tired.",
+      "tokens": [
+        {
+          "text": "车子",
+          "pinyin": "chē zi",
+          "gloss": "car"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at; in"
+        },
+        {
+          "text": "一条",
+          "pinyin": "yī tiáo",
+          "gloss": "one (alley)",
+          "pinyinNote": "一 is read yí here because the next syllable is second tone."
+        },
+        {
+          "text": "小巷子",
+          "pinyin": "xiǎo xiàng zi",
+          "gloss": "small alley"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "gloss": "in front of"
+        },
+        {
+          "text": "停下",
+          "pinyin": "tíng xià",
+          "gloss": "to stop"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "饭馆",
+          "pinyin": "fàn guǎn",
+          "gloss": "restaurant"
+        },
+        {
+          "text": "门口",
+          "pinyin": "mén kǒu",
+          "gloss": "entrance"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "many"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "排队",
+          "pinyin": "pái duì",
+          "gloss": "to queue up",
+          "vocab": "排队"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "林涛",
+          "pinyin": "Lín Tāo",
+          "gloss": "Lin Tao (name)"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "gloss": "to have"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yī diǎn",
+          "gloss": "a little"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious; worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīn wèi",
+          "gloss": "because"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "累",
+          "pinyin": "lèi",
+          "gloss": "tired"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change-of-state particle)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "老张看了看，笑着说：“别担心，我跟老板是老朋友。”",
+      "english": "Lao Zhang took a look, smiled and said: “Don't worry, I'm an old friend of the boss.”",
+      "tokens": [
+        {
+          "text": "老张",
+          "pinyin": "Lǎo Zhāng",
+          "gloss": "Lao Zhang (name)"
+        },
+        {
+          "text": "看了看",
+          "pinyin": "kàn le kàn",
+          "gloss": "to take a look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to smile"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(continuous particle)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don't"
+        },
+        {
+          "text": "担心",
+          "pinyin": "dān xīn",
+          "gloss": "to worry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I; me"
+        },
+        {
+          "text": "跟",
+          "pinyin": "gēn",
+          "gloss": "with"
+        },
+        {
+          "text": "老板",
+          "pinyin": "lǎo bǎn",
+          "gloss": "boss"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "老朋友",
+          "pinyin": "lǎo péng you",
+          "gloss": "old friend"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "他走进去和老板说了几句话，老板就给他们安排了一个靠窗的小桌子。",
+      "english": "He went in and exchanged a few words with the boss, and the boss then arranged a small table by the window for them.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "走进去",
+          "pinyin": "zǒu jìn qù",
+          "gloss": "to walk in"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "gloss": "with"
+        },
+        {
+          "text": "老板",
+          "pinyin": "lǎo bǎn",
+          "gloss": "boss"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "几句话",
+          "pinyin": "jǐ jù huà",
+          "gloss": "a few words"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "老板",
+          "pinyin": "lǎo bǎn",
+          "gloss": "boss"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "gloss": "for"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tā men",
+          "gloss": "them"
+        },
+        {
+          "text": "安排",
+          "pinyin": "ān pái",
+          "gloss": "to arrange",
+          "vocab": "安排"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one (measure word)",
+          "pinyinNote": "一 is read yí here because the next syllable is second tone. 一 is usually read yí here before 个 (gè). The dictionary tone is yī."
+        },
+        {
+          "text": "靠窗",
+          "pinyin": "kào chuāng",
+          "gloss": "by the window"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(modifier particle)"
+        },
+        {
+          "text": "小桌子",
+          "pinyin": "xiǎo zhuō zi",
+          "gloss": "small table"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "林涛吃了一碗饺子，味道非常好，他吃得很开心。",
+      "english": "Lin Tao ate a bowl of dumplings; they tasted very good, and he ate happily.",
+      "tokens": [
+        {
+          "text": "林涛",
+          "pinyin": "Lín Tāo",
+          "gloss": "Lin Tao (name)"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "to eat"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completion particle)"
+        },
+        {
+          "text": "一碗",
+          "pinyin": "yī wǎn",
+          "gloss": "one bowl"
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumplings"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "味道",
+          "pinyin": "wèi dao",
+          "gloss": "taste"
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēi cháng",
+          "gloss": "very"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "good"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "吃得",
+          "pinyin": "chī de",
+          "gloss": "(eats to the extent of)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "开心",
+          "pinyin": "kāi xīn",
+          "gloss": "happy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他一边吃，一边想：以后来西安，我也要多问本地人。",
+      "english": "While eating, he thought: in the future, when I come to Xi'an, I will also ask local people more.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (doing two things)",
+          "vocab": "一边"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "to eat"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (doing two things)",
+          "vocab": "一边"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to think"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "in the future"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "西安",
+          "pinyin": "Xī ān",
+          "gloss": "Xi'an (city)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I; me"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "gloss": "also"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "should"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "more"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "本地人",
+          "pinyin": "běn dì rén",
+          "gloss": "local people"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Lin Tao came to Xi'an on a business trip for the first time. He got off the train and took a taxi to the hotel. The driver, Lao Zhang, was friendly; while driving, he asked him: “Is this your first time in Xi'an?” Lin Tao said: “Yes. I'm very hungry, but I don't know where to eat.”\n\nLao Zhang said: “Let me introduce a small restaurant to you. The dumplings there are very good, and many locals go there. The shop has been open for twenty years.” Lin Tao was happy, so he asked Lao Zhang to drive the car over there. The car stopped in front of a small alley. There were many people queuing at the restaurant entrance, and Lin Tao was a little anxious because he was already very tired.\n\nLao Zhang took a look, smiled and said: “Don't worry, I'm an old friend of the boss.” He went in and exchanged a few words with the boss, and the boss then arranged a small table by the window for them. Lin Tao ate a bowl of dumplings; they tasted very good, and he ate happily. While eating, he thought: in the future, when I come to Xi'an, I will also ask local people more.",
+  "vocabulary": [
+    {
+      "word": "出差",
+      "pinyin": "chū chāi",
+      "meaning": "to go on a business trip",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Lin Tao travelled to Xi'an for work.",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我下个月要去上海出差。",
+        "pinyin": "Wǒ xià ge yuè yào qù Shànghǎi chūchāi.",
+        "english": "I am going on a business trip to Shanghai next month."
+      },
+      "characterBreakdown": [
+        {
+          "character": "出",
+          "meaning": "out; go out"
+        },
+        {
+          "character": "差",
+          "meaning": "different; not good (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "出租车",
+      "pinyin": "chū zū chē",
+      "meaning": "taxi",
+      "partOfSpeech": "noun",
+      "contextMeaning": "The taxi that took Lin Tao from the station to the hotel.",
+      "hskLevel": 1,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "这辆出租车很干净。",
+        "pinyin": "Zhè liàng chūzūchē hěn gānjìng.",
+        "english": "This taxi is very clean."
+      },
+      "characterBreakdown": [
+        {
+          "character": "出",
+          "meaning": "out (meaning not obvious in this word)"
+        },
+        {
+          "character": "租",
+          "meaning": "to rent; to hire"
+        },
+        {
+          "character": "车",
+          "meaning": "vehicle; car"
+        }
+      ]
+    },
+    {
+      "word": "介绍",
+      "pinyin": "jiè shào",
+      "meaning": "to introduce; to recommend",
+      "partOfSpeech": "verb",
+      "contextMeaning": "The driver told Lin Tao about a small restaurant.",
+      "hskLevel": 2,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "请你介绍一下你的家乡。",
+        "pinyin": "Qǐng nǐ jièshào yíxià nǐ de jiāxiāng.",
+        "english": "Please introduce your hometown to me a little."
+      },
+      "characterBreakdown": [
+        {
+          "character": "介",
+          "meaning": "to be between; to be in the middle (meaning not obvious in this word)"
+        },
+        {
+          "character": "绍",
+          "meaning": "to continue; to connect (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "热情",
+      "pinyin": "rè qíng",
+      "meaning": "warm; enthusiastic",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "The driver was friendly and helpful to Lin Tao.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "服务员很热情。",
+        "pinyin": "Fúwùyuán hěn rèqíng.",
+        "english": "The waiter is very friendly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "热",
+          "meaning": "hot; warm"
+        },
+        {
+          "character": "情",
+          "meaning": "feeling; emotion"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "to be anxious; to worry",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Lin Tao felt a little anxious because the queue was long and he was very tired.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，我们还有时间。",
+        "pinyin": "Bié zháojí, wǒmen hái yǒu shíjiān.",
+        "english": "Don't worry, we still have time."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch; to attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious; urgent"
+        }
+      ]
+    },
+    {
+      "word": "排队",
+      "pinyin": "pái duì",
+      "meaning": "to queue up",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Many people were queuing at the restaurant entrance.",
+      "hskLevel": 5,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "大家都在门口排队买票。",
+        "pinyin": "Dàjiā dōu zài ménkǒu páiduì mǎi piào.",
+        "english": "Everyone is queuing at the entrance to buy tickets."
+      },
+      "characterBreakdown": [
+        {
+          "character": "排",
+          "meaning": "row; line up"
+        },
+        {
+          "character": "队",
+          "meaning": "team; queue"
+        }
+      ]
+    },
+    {
+      "word": "安排",
+      "pinyin": "ān pái",
+      "meaning": "to arrange",
+      "partOfSpeech": "verb",
+      "contextMeaning": "The boss arranged a table by the window for them.",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "老师安排我们明天去博物馆。",
+        "pinyin": "Lǎoshī ānpái wǒmen míngtiān qù bówùguǎn.",
+        "english": "The teacher arranged for us to go to the museum tomorrow."
+      },
+      "characterBreakdown": [
+        {
+          "character": "安",
+          "meaning": "peace; calm (meaning not obvious in this word)"
+        },
+        {
+          "character": "排",
+          "meaning": "row; arrange"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "at the same time; while",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "Used twice: the driver drove while asking questions, and Lin Tao ate while thinking.",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "妈妈一边做饭，一边打电话。",
+        "pinyin": "Māma yī biān zuò fàn, yī biān dǎ diànhuà.",
+        "english": "Mum cooks while making a phone call."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side; edge"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "出",
+      "pinyin": [
+        "chū"
+      ],
+      "meanings": [
+        "out; go out; come out"
+      ],
+      "commonWords": [
+        {
+          "word": "出门",
+          "pinyin": "chū mén",
+          "meaning": "to go out"
+        },
+        {
+          "word": "出现",
+          "pinyin": "chū xiàn",
+          "meaning": "to appear"
+        },
+        {
+          "word": "出去",
+          "pinyin": "chū qù",
+          "meaning": "to go out (away from here)"
+        }
+      ]
+    },
+    {
+      "character": "租",
+      "pinyin": [
+        "zū"
+      ],
+      "meanings": [
+        "to rent; to hire"
+      ],
+      "commonWords": [
+        {
+          "word": "出租车",
+          "pinyin": "chū zū chē",
+          "meaning": "taxi"
+        },
+        {
+          "word": "房租",
+          "pinyin": "fáng zū",
+          "meaning": "house rent"
+        },
+        {
+          "word": "租房",
+          "pinyin": "zū fáng",
+          "meaning": "to rent a flat"
+        }
+      ]
+    },
+    {
+      "character": "介",
+      "pinyin": [
+        "jiè"
+      ],
+      "meanings": [
+        "to be between; to introduce"
+      ],
+      "commonWords": [
+        {
+          "word": "介绍",
+          "pinyin": "jiè shào",
+          "meaning": "to introduce"
+        },
+        {
+          "word": "介意",
+          "pinyin": "jiè yì",
+          "meaning": "to mind; to be bothered by"
+        },
+        {
+          "word": "简介",
+          "pinyin": "jiǎn jiè",
+          "meaning": "brief introduction"
+        }
+      ]
+    },
+    {
+      "character": "排",
+      "pinyin": [
+        "pái"
+      ],
+      "meanings": [
+        "row; line; to arrange"
+      ],
+      "commonWords": [
+        {
+          "word": "排队",
+          "pinyin": "pái duì",
+          "meaning": "to queue up"
+        },
+        {
+          "word": "安排",
+          "pinyin": "ān pái",
+          "meaning": "to arrange"
+        },
+        {
+          "word": "排名",
+          "pinyin": "pái míng",
+          "meaning": "ranking"
+        }
+      ]
+    },
+    {
+      "character": "情",
+      "pinyin": [
+        "qíng"
+      ],
+      "meanings": [
+        "feeling; emotion; situation"
+      ],
+      "commonWords": [
+        {
+          "word": "热情",
+          "pinyin": "rè qíng",
+          "meaning": "warm; enthusiastic"
+        },
+        {
+          "word": "表情",
+          "pinyin": "biǎo qíng",
+          "meaning": "facial expression"
+        },
+        {
+          "word": "情况",
+          "pinyin": "qíng kuàng",
+          "meaning": "situation"
+        }
+      ]
+    },
+    {
+      "character": "热",
+      "pinyin": [
+        "rè"
+      ],
+      "meanings": [
+        "hot; warm; enthusiastic"
+      ],
+      "commonWords": [
+        {
+          "word": "热情",
+          "pinyin": "rè qíng",
+          "meaning": "warm; enthusiastic"
+        },
+        {
+          "word": "热水",
+          "pinyin": "rè shuǐ",
+          "meaning": "hot water"
+        },
+        {
+          "word": "天热",
+          "pinyin": "tiān rè",
+          "meaning": "hot weather"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "Use 一边 before each of two verbs to show that two actions happen at the same time. The subject, if there is one, usually comes before the first 一边.",
+      "usage": "Both parts describe actions done by the same person. Put a comma between the two actions.",
+      "storyExample": {
+        "chinese": "司机老张很热情，一边开车，一边问他：“你是第一次来西安吗？”",
+        "pinyin": "Sījī Lǎo Zhāng hěn rèqíng, yī biān kāi chē, yī biān wèn tā: “Nǐ shì dì yī cì lái Xī ān ma?”",
+        "english": "The driver, Lao Zhang, was friendly; while driving, he asked him: “Is this your first time in Xi'an?”"
+      },
+      "extraExample": {
+        "chinese": "他一边吃饭，一边看电视。",
+        "pinyin": "Tā yī biān chī fàn, yī biān kàn diànshì.",
+        "english": "He eats dinner while watching TV."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "林涛为什么来西安？",
+      "questionEnglish": "Why did Lin Tao come to Xi'an?",
+      "options": [
+        "来旅游",
+        "来出差",
+        "来看朋友"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Paragraph 1 says 林涛第一次来西安出差, so he came to Xi'an on a business trip."
+    },
+    {
+      "question": "老张为什么给林涛介绍那家饭馆？",
+      "questionEnglish": "Why did Lao Zhang introduce that restaurant to Lin Tao?",
+      "options": [
+        "那家饭馆离酒店很近",
+        "那家饭馆很便宜",
+        "那里的饺子很好吃，很多本地人都去"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Lao Zhang says the dumplings there are very good, many locals go there, and the shop has been open for twenty years."
+    },
+    {
+      "question": "林涛他们为什么能很快找到座位？",
+      "questionEnglish": "Why could Lin Tao and the driver get a seat quickly?",
+      "options": [
+        "老张和老板是老朋友，老板给他们安排了座位",
+        "林涛提前打了电话",
+        "饭馆正在打折"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Lao Zhang says he is an old friend of the boss, and after a few words the boss arranges a table by the window for them."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a taxi driver who recommends a local restaurant",
+    "generatedAt": "2026-12-22T00:13:05.737Z",
+    "warnings": [
+      "restored the dictionary tone of 一 in 1 place(s) and added notes on the spoken tone",
+      "pinyin tone differs for \"知道\": story \"zhī dao\", pinyin-pro \"zhī dào\"",
+      "pinyin tone differs for \"一碗\": story \"yī wǎn\", pinyin-pro \"yì wǎn\"",
+      "pinyin tone differs for \"吃得\": story \"chī de\", pinyin-pro \"chī dé\""
+    ]
+  }
+}
