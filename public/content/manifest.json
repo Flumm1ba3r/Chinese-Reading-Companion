@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T00:13:05.737Z",
+  "updatedAt": "2026-12-23T00:57:19.018Z",
   "stories": [
+    {
+      "id": "2026-12-23-hobbies",
+      "date": "2026-12-23",
+      "file": "stories/2026-12-23-hobbies.json",
+      "title": "一笔一笔",
+      "titleEnglish": "One Stroke at a Time",
+      "topic": "hobbies",
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 254,
+      "generatedAt": "2026-12-23T00:57:19.018Z"
+    },
     {
       "id": "2026-12-22-travel",
       "date": "2026-12-22",

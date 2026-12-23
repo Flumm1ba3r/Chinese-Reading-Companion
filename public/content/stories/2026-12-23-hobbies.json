@@ -1,0 +1,1454 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-23-hobbies",
+  "date": "2026-12-23",
+  "title": "一笔一笔",
+  "titlePinyin": "Yī bǐ yī bǐ",
+  "titleEnglish": "One Stroke at a Time",
+  "topic": "hobbies",
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "小方住在三楼，楼下住着陈爷爷。",
+      "english": "Xiao Fang lives on the third floor, and Grandpa Chen lives downstairs.",
+      "tokens": [
+        {
+          "text": "小方",
+          "pinyin": "Xiǎo Fāng",
+          "gloss": "Xiao Fang (name)"
+        },
+        {
+          "text": "住在",
+          "pinyin": "zhù zài",
+          "gloss": "live in"
+        },
+        {
+          "text": "三楼",
+          "pinyin": "sān lóu",
+          "gloss": "third floor"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "楼下",
+          "pinyin": "lóu xià",
+          "gloss": "downstairs"
+        },
+        {
+          "text": "住着",
+          "pinyin": "zhù zhe",
+          "gloss": "lives (there)"
+        },
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "陈爷爷已经不工作了，每天在家写毛笔字。",
+      "english": "Grandpa Chen no longer works, so he writes brush calligraphy at home every day.",
+      "tokens": [
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "工作",
+          "pinyin": "gōng zuò",
+          "gloss": "to work (have a job)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(state change)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měi tiān",
+          "gloss": "every day"
+        },
+        {
+          "text": "在家",
+          "pinyin": "zài jiā",
+          "gloss": "at home"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "毛笔字",
+          "pinyin": "máo bǐ zì",
+          "gloss": "brush calligraphy",
+          "vocab": "毛笔"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "春节快到了，小方想写一个福字贴在门上。",
+      "english": "Spring Festival is coming soon, so Xiao Fang wants to write a 福 character to stick on his door.",
+      "tokens": [
+        {
+          "text": "春节",
+          "pinyin": "chūn jié",
+          "gloss": "Spring Festival"
+        },
+        {
+          "text": "快",
+          "pinyin": "kuài",
+          "gloss": "soon"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "gloss": "to arrive"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小方",
+          "pinyin": "Xiǎo Fāng",
+          "gloss": "Xiao Fang (name)"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "want to"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yī gè",
+          "gloss": "one (a)",
+          "pinyinNote": "一 is read yí before the fourth-tone 个 (gè)."
+        },
+        {
+          "text": "福字",
+          "pinyin": "fú zì",
+          "gloss": "the character 福 (fortune)"
+        },
+        {
+          "text": "贴",
+          "pinyin": "tiē",
+          "gloss": "stick"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on"
+        },
+        {
+          "text": "门上",
+          "pinyin": "mén shàng",
+          "gloss": "on the door"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他去找陈爷爷，请他教自己写字。",
+      "english": "He went to find Grandpa Chen and asked him to teach him to write characters.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "gloss": "look for"
+        },
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "gloss": "ask (someone to)"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "him"
+        },
+        {
+          "text": "教",
+          "pinyin": "jiāo",
+          "gloss": "teach"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zì jǐ",
+          "gloss": "himself"
+        },
+        {
+          "text": "写字",
+          "pinyin": "xiě zì",
+          "gloss": "write characters"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "陈爷爷笑着说：“别着急，慢慢写。”",
+      "english": "Grandpa Chen smiled and said, “Don't worry, write slowly.”",
+      "tokens": [
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don't"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "worried, in a hurry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "慢慢",
+          "pinyin": "màn màn",
+          "gloss": "slowly"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "小方拿起毛笔，一边看纸一边写。",
+      "english": "Xiao Fang picked up the brush and wrote while looking at the paper.",
+      "tokens": [
+        {
+          "text": "小方",
+          "pinyin": "Xiǎo Fāng",
+          "gloss": "Xiao Fang (name)"
+        },
+        {
+          "text": "拿起",
+          "pinyin": "ná qǐ",
+          "gloss": "pick up"
+        },
+        {
+          "text": "毛笔",
+          "pinyin": "máo bǐ",
+          "gloss": "writing brush",
+          "vocab": "毛笔"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (at the same time)",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì before the first-tone 边 (biān)."
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look at"
+        },
+        {
+          "text": "纸",
+          "pinyin": "zhǐ",
+          "gloss": "paper"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while (at the same time)",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì before the first-tone 边 (biān)."
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "第一个福字又大又歪，他很不满意。",
+      "english": "The first 福 character he wrote was big and crooked, and he was not satisfied with it.",
+      "tokens": [
+        {
+          "text": "第一",
+          "pinyin": "dì yī",
+          "gloss": "first"
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "gloss": "(measure word)"
+        },
+        {
+          "text": "福字",
+          "pinyin": "fú zì",
+          "gloss": "the character 福"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "both (and)"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "gloss": "big"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "both (and)"
+        },
+        {
+          "text": "歪",
+          "pinyin": "wāi",
+          "gloss": "crooked"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "不满意",
+          "pinyin": "bù mǎn yì",
+          "gloss": "not satisfied"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "陈爷爷说：“写字要一笔一笔来，先想清楚再写。”",
+      "english": "Grandpa Chen said, “You must write one stroke at a time, and think clearly before you write.”",
+      "tokens": [
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "写字",
+          "pinyin": "xiě zì",
+          "gloss": "write characters"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "gloss": "must"
+        },
+        {
+          "text": "一笔一笔",
+          "pinyin": "yī bǐ yī bǐ",
+          "gloss": "one stroke at a time",
+          "pinyinNote": "Both 一 are read yì before the third-tone 笔 (bǐ)."
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "(do it this way)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "想清楚",
+          "pinyin": "xiǎng qīng chu",
+          "gloss": "think clearly"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "gloss": "then"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "他写了很久，手都酸了，字还是不太好看。",
+      "english": "He had been writing for a long time, his hand ached, and the characters still did not look very good.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "很久",
+          "pinyin": "hěn jiǔ",
+          "gloss": "a long time"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "手",
+          "pinyin": "shǒu",
+          "gloss": "hand"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "even (all)"
+        },
+        {
+          "text": "酸",
+          "pinyin": "suān",
+          "gloss": "sore"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "字",
+          "pinyin": "zì",
+          "gloss": "handwriting"
+        },
+        {
+          "text": "还是",
+          "pinyin": "hái shi",
+          "gloss": "still"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú before the fourth-tone 太 (tài)."
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "好看",
+          "pinyin": "hǎo kàn",
+          "gloss": "nice to look at"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "第二天晚上，他虽然很累，但是又下楼了。",
+      "english": "The next evening, although he was very tired, he went downstairs again.",
+      "tokens": [
+        {
+          "text": "第二天",
+          "pinyin": "dì èr tiān",
+          "gloss": "the next day"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "虽然",
+          "pinyin": "suī rán",
+          "gloss": "although",
+          "vocab": "虽然"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "累",
+          "pinyin": "lèi",
+          "gloss": "tired"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "gloss": "again"
+        },
+        {
+          "text": "下楼",
+          "pinyin": "xià lóu",
+          "gloss": "go downstairs"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "这一次，他放慢速度，每写一笔都想清楚。",
+      "english": "This time he slowed down and thought carefully before every stroke.",
+      "tokens": [
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "gloss": "this"
+        },
+        {
+          "text": "一次",
+          "pinyin": "yī cì",
+          "gloss": "this time (once)",
+          "pinyinNote": "一 is read yí before the fourth-tone 次 (cì)."
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "放慢",
+          "pinyin": "fàng màn",
+          "gloss": "slow down"
+        },
+        {
+          "text": "速度",
+          "pinyin": "sù dù",
+          "gloss": "speed"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "每",
+          "pinyin": "měi",
+          "gloss": "every"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "一笔",
+          "pinyin": "yī bǐ",
+          "gloss": "one stroke",
+          "pinyinNote": "一 is read yì before the third-tone 笔 (bǐ)."
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "every single time"
+        },
+        {
+          "text": "想清楚",
+          "pinyin": "xiǎng qīng chu",
+          "gloss": "think it through clearly"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "陈爷爷看了看，点点头说：“比昨天好多了。”",
+      "english": "Grandpa Chen took a look, nodded and said, “Much better than yesterday.”",
+      "tokens": [
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "看了看",
+          "pinyin": "kàn le kan",
+          "gloss": "took a look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "点点头",
+          "pinyin": "diǎn diǎn tóu",
+          "gloss": "nod"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "比",
+          "pinyin": "bǐ",
+          "gloss": "compared with"
+        },
+        {
+          "text": "昨天",
+          "pinyin": "zuó tiān",
+          "gloss": "yesterday"
+        },
+        {
+          "text": "好多了",
+          "pinyin": "hǎo duō le",
+          "gloss": "much better"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "小方很高兴，决定以后每天练习半个小时。",
+      "english": "Xiao Fang was very happy and decided to practise for half an hour every day from then on.",
+      "tokens": [
+        {
+          "text": "小方",
+          "pinyin": "Xiǎo Fāng",
+          "gloss": "Xiao Fang (name)"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāo xìng",
+          "gloss": "happy"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "决定",
+          "pinyin": "jué dìng",
+          "gloss": "decide",
+          "vocab": "决定"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měi tiān",
+          "gloss": "every day"
+        },
+        {
+          "text": "练习",
+          "pinyin": "liàn xí",
+          "gloss": "practise",
+          "vocab": "练习"
+        },
+        {
+          "text": "半个小时",
+          "pinyin": "bàn ge xiǎo shí",
+          "gloss": "half an hour"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "春节前一天，小方把自己写的福字贴在门上。",
+      "english": "On the day before Spring Festival, Xiao Fang stuck the 福 character he had written on his door.",
+      "tokens": [
+        {
+          "text": "春节",
+          "pinyin": "chūn jié",
+          "gloss": "Spring Festival"
+        },
+        {
+          "text": "前一天",
+          "pinyin": "qián yī tiān",
+          "gloss": "the day before",
+          "pinyinNote": "一 is read yì before the first-tone 天 (tiān)."
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小方",
+          "pinyin": "Xiǎo Fāng",
+          "gloss": "Xiao Fang (name)"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zì jǐ",
+          "gloss": "his own"
+        },
+        {
+          "text": "写",
+          "pinyin": "xiě",
+          "gloss": "write"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(linking particle)"
+        },
+        {
+          "text": "福字",
+          "pinyin": "fú zì",
+          "gloss": "the character 福"
+        },
+        {
+          "text": "贴",
+          "pinyin": "tiē",
+          "gloss": "stick"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on"
+        },
+        {
+          "text": "门上",
+          "pinyin": "mén shàng",
+          "gloss": "on the door"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他还送给陈爷爷一张字，说：“谢谢您，我会继续练习。”",
+      "english": "He also gave Grandpa Chen one piece of calligraphy and said, “Thank you, I will keep practising.”",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "also"
+        },
+        {
+          "text": "送给",
+          "pinyin": "sòng gěi",
+          "gloss": "give (to)"
+        },
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "一张",
+          "pinyin": "yī zhāng",
+          "gloss": "one (sheet)",
+          "pinyinNote": "一 is read yì before the first-tone 张 (zhāng)."
+        },
+        {
+          "text": "字",
+          "pinyin": "zì",
+          "gloss": "piece of calligraphy"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "谢谢",
+          "pinyin": "xiè xie",
+          "gloss": "thank"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "gloss": "you (polite)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "will"
+        },
+        {
+          "text": "继续",
+          "pinyin": "jì xù",
+          "gloss": "continue"
+        },
+        {
+          "text": "练习",
+          "pinyin": "liàn xí",
+          "gloss": "practise",
+          "vocab": "练习"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "陈爷爷把字挂在墙上，笑着说：“坚持就会进步。”",
+      "english": "Grandpa Chen hung it on the wall, smiling, and said, “Keep at it and you will improve.”",
+      "tokens": [
+        {
+          "text": "陈爷爷",
+          "pinyin": "Chén yé ye",
+          "gloss": "Grandpa Chen"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marks the object)"
+        },
+        {
+          "text": "字",
+          "pinyin": "zì",
+          "gloss": "calligraphy piece"
+        },
+        {
+          "text": "挂",
+          "pinyin": "guà",
+          "gloss": "hang"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "on"
+        },
+        {
+          "text": "墙上",
+          "pinyin": "qiáng shang",
+          "gloss": "on the wall"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "笑着",
+          "pinyin": "xiào zhe",
+          "gloss": "smiling"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "坚持",
+          "pinyin": "jiān chí",
+          "gloss": "keep at it",
+          "vocab": "坚持"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "then"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "will"
+        },
+        {
+          "text": "进步",
+          "pinyin": "jìn bù",
+          "gloss": "improve",
+          "vocab": "进步"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "Xiao Fang lives on the third floor, and Grandpa Chen lives downstairs. Grandpa Chen no longer works, so he writes brush calligraphy at home every day. Spring Festival is coming soon, so Xiao Fang wants to write a 福 character to stick on his door. He went to find Grandpa Chen and asked him to teach him to write characters. Grandpa Chen smiled and said, “Don't worry, write slowly.”\n\nXiao Fang picked up the brush and wrote while looking at the paper. The first 福 character he wrote was big and crooked, and he was not satisfied with it. Grandpa Chen said, “You must write one stroke at a time, and think clearly before you write.” He had been writing for a long time, his hand ached, and the characters still did not look very good.\n\nThe next evening, although he was very tired, he went downstairs again. This time he slowed down and thought carefully before every stroke. Grandpa Chen took a look, nodded and said, “Much better than yesterday.” Xiao Fang was very happy and decided to practise for half an hour every day from then on.\n\nOn the day before Spring Festival, Xiao Fang stuck the 福 character he had written on his door. He also gave Grandpa Chen one piece of calligraphy and said, “Thank you, I will keep practising.” Grandpa Chen hung it on the wall, smiling, and said, “Keep at it and you will improve.”",
+  "vocabulary": [
+    {
+      "word": "毛笔",
+      "pinyin": "máo bǐ",
+      "meaning": "writing brush used for Chinese calligraphy",
+      "partOfSpeech": "noun",
+      "contextMeaning": "the brush Xiao Fang picks up to write the 福 character",
+      "hskLevel": null,
+      "hskSource": "none",
+      "introduction": "new",
+      "example": {
+        "chinese": "我买了一支新毛笔。",
+        "pinyin": "Wǒ mǎi le yī zhī xīn máo bǐ.",
+        "english": "I bought a new brush."
+      },
+      "characterBreakdown": [
+        {
+          "character": "毛",
+          "meaning": "hair; fur"
+        },
+        {
+          "character": "笔",
+          "meaning": "pen; brush"
+        }
+      ]
+    },
+    {
+      "word": "决定",
+      "pinyin": "jué dìng",
+      "meaning": "to decide; a decision",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Xiao Fang decides to practise for half an hour every day",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "我决定明年学开车。",
+        "pinyin": "Wǒ jué dìng míng nián xué kāi chē.",
+        "english": "I have decided to learn to drive next year."
+      },
+      "characterBreakdown": [
+        {
+          "character": "决",
+          "meaning": "decide"
+        },
+        {
+          "character": "定",
+          "meaning": "fix; settle"
+        }
+      ]
+    },
+    {
+      "word": "坚持",
+      "pinyin": "jiān chí",
+      "meaning": "to persist; to keep doing something steadily",
+      "partOfSpeech": "verb",
+      "contextMeaning": "keep practising steadily, day after day",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他每天跑步，已经坚持了三年。",
+        "pinyin": "Tā měi tiān pǎo bù, yǐ jīng jiān chí le sān nián.",
+        "english": "He runs every day and has kept it up for three years."
+      },
+      "characterBreakdown": [
+        {
+          "character": "坚",
+          "meaning": "firm; solid"
+        },
+        {
+          "character": "持",
+          "meaning": "hold; keep up"
+        }
+      ]
+    },
+    {
+      "word": "进步",
+      "pinyin": "jìn bù",
+      "meaning": "to improve; progress",
+      "partOfSpeech": "verb",
+      "contextMeaning": "his calligraphy gets better through steady practice",
+      "hskLevel": 5,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "她的汉语进步很快。",
+        "pinyin": "Tā de Hànyǔ jìn bù hěn kuài.",
+        "english": "Her Chinese is improving very fast."
+      },
+      "characterBreakdown": [
+        {
+          "character": "进",
+          "meaning": "advance; go forward"
+        },
+        {
+          "character": "步",
+          "meaning": "step"
+        }
+      ]
+    },
+    {
+      "word": "练习",
+      "pinyin": "liàn xí",
+      "meaning": "to practise; practice",
+      "partOfSpeech": "verb",
+      "contextMeaning": "practise writing characters, and keep practising after thanking Grandpa Chen",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我每天练习二十分钟口语。",
+        "pinyin": "Wǒ měi tiān liàn xí èr shí fēn zhōng kǒu yǔ.",
+        "english": "I practise speaking for twenty minutes every day."
+      },
+      "characterBreakdown": [
+        {
+          "character": "练",
+          "meaning": "practise; train"
+        },
+        {
+          "character": "习",
+          "meaning": "practise; habit"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "at the same time; while doing something",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "he looks at the paper while he writes",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我一边吃饭，一边看新闻。",
+        "pinyin": "Wǒ yī biān chī fàn, yī biān kàn xīn wén.",
+        "english": "I read the news while I eat."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side; edge (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "虽然",
+      "pinyin": "suī rán",
+      "meaning": "although; even though",
+      "partOfSpeech": "conjunction",
+      "contextMeaning": "he goes downstairs again even though he is tired",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "虽然天气不好，我们还是去了公园。",
+        "pinyin": "Suī rán tiān qì bù hǎo, wǒmen hái shi qù le gōng yuán.",
+        "english": "Although the weather was bad, we still went to the park."
+      },
+      "characterBreakdown": [
+        {
+          "character": "虽",
+          "meaning": "although"
+        },
+        {
+          "character": "然",
+          "meaning": "so; like this (meaning not obvious in this word)"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "笔",
+      "pinyin": [
+        "bǐ"
+      ],
+      "meanings": [
+        "pen; writing instrument",
+        "brush"
+      ],
+      "commonWords": [
+        {
+          "word": "毛笔",
+          "pinyin": "máo bǐ",
+          "meaning": "writing brush"
+        },
+        {
+          "word": "铅笔",
+          "pinyin": "qiān bǐ",
+          "meaning": "pencil"
+        },
+        {
+          "word": "笔记",
+          "pinyin": "bǐ jì",
+          "meaning": "notes taken while studying"
+        }
+      ]
+    },
+    {
+      "character": "坚",
+      "pinyin": [
+        "jiān"
+      ],
+      "meanings": [
+        "firm; solid"
+      ],
+      "commonWords": [
+        {
+          "word": "坚持",
+          "pinyin": "jiān chí",
+          "meaning": "to persist"
+        },
+        {
+          "word": "坚强",
+          "pinyin": "jiān qiáng",
+          "meaning": "strong; resilient"
+        },
+        {
+          "word": "坚决",
+          "pinyin": "jiān jué",
+          "meaning": "firm; resolute"
+        }
+      ]
+    },
+    {
+      "character": "持",
+      "pinyin": [
+        "chí"
+      ],
+      "meanings": [
+        "hold; keep up"
+      ],
+      "commonWords": [
+        {
+          "word": "坚持",
+          "pinyin": "jiān chí",
+          "meaning": "to persist"
+        },
+        {
+          "word": "保持",
+          "pinyin": "bǎo chí",
+          "meaning": "to maintain"
+        },
+        {
+          "word": "支持",
+          "pinyin": "zhī chí",
+          "meaning": "to support"
+        }
+      ]
+    },
+    {
+      "character": "进",
+      "pinyin": [
+        "jìn"
+      ],
+      "meanings": [
+        "enter; advance"
+      ],
+      "commonWords": [
+        {
+          "word": "进步",
+          "pinyin": "jìn bù",
+          "meaning": "to improve; progress"
+        },
+        {
+          "word": "进来",
+          "pinyin": "jìn lái",
+          "meaning": "to come in"
+        },
+        {
+          "word": "进入",
+          "pinyin": "jìn rù",
+          "meaning": "to enter"
+        }
+      ]
+    },
+    {
+      "character": "练",
+      "pinyin": [
+        "liàn"
+      ],
+      "meanings": [
+        "practise; train"
+      ],
+      "commonWords": [
+        {
+          "word": "练习",
+          "pinyin": "liàn xí",
+          "meaning": "to practise"
+        },
+        {
+          "word": "训练",
+          "pinyin": "xùn liàn",
+          "meaning": "to train"
+        },
+        {
+          "word": "教练",
+          "pinyin": "jiào liàn",
+          "meaning": "coach"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "虽然…，但是…",
+      "name": "Although… but…",
+      "explanation": "Use 虽然 to admit a fact or difficulty, and 但是 to introduce the main point that still holds. Each part is a full clause.",
+      "usage": "Use it when something is true but the result is still different from what you might expect. 虽然 goes in the first clause and 但是 in the second.",
+      "storyExample": {
+        "chinese": "他虽然很累，但是又下楼了。",
+        "pinyin": "Tā suī rán hěn lèi, dàn shì yòu xià lóu le.",
+        "english": "Although he was very tired, he went downstairs again."
+      },
+      "extraExample": {
+        "chinese": "虽然今天很冷，但是我很高兴。",
+        "pinyin": "Suī rán jīn tiān hěn lěng, dàn shì wǒ hěn gāo xìng.",
+        "english": "Although today is very cold, I am very happy."
+      }
+    },
+    {
+      "pattern": "一边…一边…",
+      "name": "doing two things at the same time",
+      "explanation": "Use 一边 before each of two action verbs to show that the same person does two actions at once. Put the subject before the first 一边.",
+      "usage": "Use it with action verbs such as 看, 写, 听 and 做.",
+      "storyExample": {
+        "chinese": "小方拿起毛笔，一边看纸一边写。",
+        "pinyin": "Xiǎo Fāng ná qǐ máo bǐ, yī biān kàn zhǐ yī biān xiě.",
+        "english": "Xiao Fang picked up the brush and wrote while looking at the paper."
+      },
+      "extraExample": {
+        "chinese": "他一边听音乐一边做饭。",
+        "pinyin": "Tā yī biān tīng yīn yuè yī biān zuò fàn.",
+        "english": "He cooks while listening to music."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小方为什么要学写字？",
+      "questionEnglish": "Why does Xiao Fang want to learn to write characters?",
+      "options": [
+        "他想参加比赛",
+        "春节快到了，他想写福字",
+        "陈爷爷要他帮忙"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "In the first paragraph, Spring Festival is coming soon and Xiao Fang wants to write a 福 character to stick on his door."
+    },
+    {
+      "question": "小方第一次写的福字怎么样？",
+      "questionEnglish": "How was Xiao Fang's first 福 character?",
+      "options": [
+        "很漂亮，陈爷爷很高兴",
+        "写得很快，但是很小",
+        "又大又歪，他很不满意"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The story says the first 福 was big and crooked (又大又歪), and Xiao Fang was not satisfied with it."
+    },
+    {
+      "question": "小方后来为什么进步了？",
+      "questionEnglish": "Why did Xiao Fang improve later?",
+      "options": [
+        "他每天坚持练习",
+        "陈爷爷帮他写字",
+        "他买了一支新毛笔"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "After the second evening he slowed down and thought before each stroke, and he decided to practise for half an hour every day. Grandpa Chen said that persistence brings progress."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "practising calligraphy with a retired neighbour",
+    "generatedAt": "2026-12-23T00:57:19.018Z",
+    "warnings": [
+      "pinyin tone differs for \"想清楚\": story \"xiǎng qīng chu\", pinyin-pro \"xiǎng qīng chǔ\"",
+      "pinyin tone differs for \"看了看\": story \"kàn le kan\", pinyin-pro \"kàn le kàn\"",
+      "pinyin tone differs for \"半个小时\": story \"bàn ge xiǎo shí\", pinyin-pro \"bàn gè xiǎo shí\"",
+      "pinyin tone differs for \"墙上\": story \"qiáng shang\", pinyin-pro \"qiáng shàng\""
+    ]
+  }
+}
