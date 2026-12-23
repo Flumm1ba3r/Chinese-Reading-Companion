@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useLearningData } from '../data/LearningDataContext';
-import { dueWords, formatInterval, GRADES, isDue, previewIntervals, SAME_SESSION_MS, type Grade } from '../data/srs';
+import { dueWords, formatDays, formatDue, GRADES, isDue, previewIntervals, SAME_SESSION_MS, type Grade } from '../data/srs';
 import type { SavedWord } from '../data/types';
 import { EmptyState, Loading, PageTitle } from '../components/Status';
 import { ExampleBlock } from '../components/story/WordPanel';
@@ -13,9 +13,8 @@ interface Session {
 }
 
 function ReviewCard({ word, onGrade }: { word: SavedWord; onGrade: (grade: Grade) => void }) {
-  const { now } = useLearningData();
   const [revealed, setRevealed] = useState(false);
-  const intervals = previewIntervals(word.card, now());
+  const intervals = previewIntervals(word.card);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -72,7 +71,7 @@ function ReviewCard({ word, onGrade }: { word: SavedWord; onGrade: (grade: Grade
                 className="flex flex-col items-center rounded-lg border border-stone-300 px-1 py-2 hover:border-accent-600 hover:bg-accent-50 dark:border-stone-700 dark:hover:bg-accent-700/20"
               >
                 <span className="font-medium">{g.label}</span>
-                <span className="text-xs text-stone-600 dark:text-stone-400">{formatInterval(now(), intervals[g.grade])}</span>
+                <span className="text-xs text-stone-600 dark:text-stone-400">{formatDays(intervals[g.grade])}</span>
               </button>
             ))}
           </div>
@@ -141,7 +140,7 @@ export function ReviewPage() {
             {data.words.length === 0 ? (
               <>Save words while reading and they will be scheduled here.</>
             ) : next ? (
-              <>Next review in {formatInterval(now(), new Date(next))}.</>
+              <>Next review {formatDue(now(), new Date(next))}.</>
             ) : (
               <>All your words are marked as known.</>
             )}

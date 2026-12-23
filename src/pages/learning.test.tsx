@@ -79,7 +79,7 @@ describe('learning data', () => {
     expect(await screen.findByText('No saved words yet')).toBeInTheDocument();
   });
 
-  it('reviews due words with FSRS grades until the session is done', async () => {
+  it('reviews due words with the four grades until the session is done', async () => {
     const { user } = await renderAt(STORY);
     await saveWordFromStory(user, '紧张, jǐn zhāng');
     await saveWordFromStory(user, '原来, yuán lái');
@@ -88,7 +88,7 @@ describe('learning data', () => {
     expect(await screen.findByText(/0 done · 2 to go/)).toBeInTheDocument();
     await user.click(await screen.findByRole('button', { name: 'Show answer' }));
     const grades = screen.getByRole('group', { name: 'How well did you remember?' });
-    expect(within(grades).getAllByRole('button').map((b) => b.textContent?.replace(/\d.*/, ''))).toEqual(['Again', 'Hard', 'Good', 'Easy']);
+    expect(within(grades).getAllByRole('button').map((b) => b.textContent)).toEqual(['Againtoday', 'Hard1 d', 'Good1 d', 'Easy1 d']);
     await user.click(within(grades).getByRole('button', { name: /Easy/ }));
     await user.click(await screen.findByRole('button', { name: 'Show answer' }));
     await user.keyboard('4');

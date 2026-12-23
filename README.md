@@ -43,7 +43,7 @@ src/
   pages/           screens (Today, Explore, Paths, Story, Words, Review, Progress, Settings)
   components/      layout, bottom sheet, story text, word panel, quiz, rating …
   content/         loading and validating published JSON
-  data/            IndexedDB store, FSRS scheduling, learning-data provider
+  data/            IndexedDB store, review scheduling, learning-data provider
   domain/          pinyin helpers, difficulty adaptation, progress stats
   schemas/         story/manifest schema and content checks (shared with the scripts)
 scripts/           generation, validation, manifest and HSK-list scripts
@@ -62,7 +62,16 @@ Everything personal stays in your browser, in IndexedDB: quiz answers, difficult
 
 ### Vocabulary review (spaced repetition)
 
-Saved words are scheduled with **FSRS** (Free Spaced Repetition Scheduler) through the maintained [`ts-fsrs`](https://github.com/open-spaced-repetition/ts-fsrs) library, using its default parameters (90% target retention) with interval fuzzing. After revealing a card you choose **Again, Hard, Good or Easy**; each button shows when the word will come back. Words answered "Again" or still in short learning steps return later in the same session. Words marked "known" are not reviewed. The session size is set in Settings (default 30).
+Saved words are scheduled in whole days with simple rules (`src/data/srs.ts`). After revealing a card you choose **Again, Hard, Good or Easy**; each button shows when the word comes back:
+
+| Grade | Next interval |
+|---|---|
+| Easy | doubles (1 → 2 → 4 → 8 → 16 days …, at most 1 year) |
+| Good | stays the same |
+| Hard | halves (at least 1 day) |
+| Again | resets: the word goes to the end of today's review, then starts again at 1 day |
+
+New words get 1 day for Hard, Good or Easy. A word is due from the start of its day (local time). Words marked "known" are not reviewed. Cards saved under the earlier FSRS scheduler keep their interval and due date. The session size is set in Settings (default 30).
 
 ### Level suggestions
 
@@ -184,7 +193,7 @@ Then open the URL it prints (ends in `/Chinese-Reading-Companion/`).
 
 ## Testing and accessibility
 
-- `npm test` runs about 120 tests: schema and content rules, content loading and error handling (missing files, broken JSON, wrong format, offline), routing, every screen, word and character panels, quiz and rating, IndexedDB storage with export/import/reset, FSRS scheduling, level suggestions, and the generator with a fake model (planning, validation, retries, skipping, dry runs).
+- `npm test` runs about 120 tests: schema and content rules, content loading and error handling (missing files, broken JSON, wrong format, offline), routing, every screen, word and character panels, quiz and rating, IndexedDB storage with export/import/reset, review scheduling, level suggestions, and the generator with a fake model (planning, validation, retries, skipping, dry runs).
 - `src/test/a11y.test.tsx` runs axe-core on every screen and on the open word panel (structure, labels, ARIA). CI runs all of this on every pull request.
 - Colour contrast needs a real browser. It was checked with axe-core in Chromium on every screen in light and dark mode; re-check after changing colours.
 - Keyboard: a skip link, visible focus, every word is a button, the word panel keeps focus inside and returns it to the word on Escape, and review answers have keys (Space, 1–4).
