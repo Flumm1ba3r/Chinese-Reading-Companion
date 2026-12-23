@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useLearningData } from '../data/LearningDataContext';
-import { formatInterval, isDue } from '../data/srs';
+import { formatDue, isDue } from '../data/srs';
 import type { SavedWord } from '../data/types';
 import { BottomSheet } from '../components/BottomSheet';
 import { EmptyState, Loading, PageTitle } from '../components/Status';
@@ -36,7 +36,7 @@ export function matchesSearch(word: SavedWord, query: string): boolean {
 function StatusLabel({ word, now }: { word: SavedWord; now: Date }) {
   if (word.status === 'known') return <span className="text-xs text-emerald-700 dark:text-emerald-300">Known</span>;
   if (isDue(word, now)) return <span className="text-xs font-medium text-accent-700 dark:text-accent-100">Due</span>;
-  return <span className="text-xs text-stone-600 dark:text-stone-400">Review in {formatInterval(now, new Date(word.card.due))}</span>;
+  return <span className="text-xs text-stone-600 dark:text-stone-400">Review {formatDue(now, new Date(word.card.due))}</span>;
 }
 
 const action = 'rounded-lg border border-stone-300 px-3 py-2 text-sm font-medium hover:bg-stone-100 dark:border-stone-700 dark:hover:bg-stone-800';

@@ -44,7 +44,7 @@ export const StoryProgressSchema = z.object({
 });
 export type StoryProgress = z.infer<typeof StoryProgressSchema>;
 
-/** FSRS card state, with dates as ISO strings so it survives JSON export. */
+/** Review card state, with dates as ISO strings so it survives JSON export. `scheduled_days` is the interval; stability, difficulty and learning_steps are kept from the earlier FSRS scheduler for backup compatibility. */
 export const StoredCardSchema = z.object({
   due: isoDateTime,
   stability: z.number(),
@@ -83,7 +83,7 @@ export type SavedWord = z.infer<typeof SavedWordSchema>;
 export const ReviewLogSchema = z.object({
   id: z.int().optional(),
   wordId: z.string().min(1),
-  /** FSRS grade: 1 Again, 2 Hard, 3 Good, 4 Easy. */
+  /** Grade: 1 Again, 2 Hard, 3 Good, 4 Easy. */
   grade: z.int().min(1).max(4),
   reviewedAt: isoDateTime,
   /** Card state before the review (0 new, 1 learning, 2 review, 3 relearning). */
