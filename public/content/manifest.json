@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T00:57:19.018Z",
+  "updatedAt": "2026-12-24T01:55:23.561Z",
   "stories": [
+    {
+      "id": "2026-12-24-culture-social",
+      "date": "2026-12-24",
+      "file": "stories/2026-12-24-culture-social.json",
+      "title": "今天很热闹",
+      "titleEnglish": "It's Very Lively Today",
+      "topic": "culture-social",
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 254,
+      "generatedAt": "2026-12-24T01:55:23.561Z"
+    },
     {
       "id": "2026-12-23-hobbies",
       "date": "2026-12-23",

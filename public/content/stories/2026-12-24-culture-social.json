@@ -1,0 +1,1544 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-24-culture-social",
+  "date": "2026-12-24",
+  "title": "今天很热闹",
+  "titlePinyin": "Jīntiān hěn rè nao",
+  "titleEnglish": "It's Very Lively Today",
+  "topic": "culture-social",
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "周末早上，小武和奶奶一起去庙会。",
+      "english": "On a weekend morning, Xiao Wu and his grandmother went to the temple fair.",
+      "tokens": [
+        {
+          "text": "周末",
+          "pinyin": "zhōu mò",
+          "gloss": "weekend"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小武",
+          "pinyin": "Xiǎo Wǔ",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "gloss": "and"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yī qǐ",
+          "gloss": "together",
+          "pinyinNote": "一 is read yì here because the next syllable is third tone."
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "庙会",
+          "pinyin": "miào huì",
+          "gloss": "temple fair"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "路上人很多，庙会上非常热闹。",
+      "english": "The road was crowded, and the fair was very lively.",
+      "tokens": [
+        {
+          "text": "路上",
+          "pinyin": "lù shang",
+          "gloss": "on the way"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "many"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "庙会",
+          "pinyin": "miào huì",
+          "gloss": "temple fair"
+        },
+        {
+          "text": "上",
+          "pinyin": "shang",
+          "gloss": "at"
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēi cháng",
+          "gloss": "very"
+        },
+        {
+          "text": "热闹",
+          "pinyin": "rè nao",
+          "gloss": "lively, busy",
+          "vocab": "热闹"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "奶奶想买一顶帽子，小武想吃糖葫芦。",
+      "english": "Grandma wanted to buy a hat, and Xiao Wu wanted to eat candied hawthorn on a stick.",
+      "tokens": [
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to want"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "to buy"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "one",
+          "pinyinNote": "一 is read yì here because the next syllable is third tone."
+        },
+        {
+          "text": "顶",
+          "pinyin": "dǐng",
+          "gloss": "(measure word for hats)"
+        },
+        {
+          "text": "帽子",
+          "pinyin": "mào zi",
+          "gloss": "hat"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小武",
+          "pinyin": "Xiǎo Wǔ",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to want"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "gloss": "to eat"
+        },
+        {
+          "text": "糖葫芦",
+          "pinyin": "táng hú lu",
+          "gloss": "candied hawthorn on a stick"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "走到一个卖帽子的摊子前，奶奶停下来挑了很久。",
+      "english": "They reached a stall selling hats, where Grandma stopped to choose for a long time.",
+      "tokens": [
+        {
+          "text": "走到",
+          "pinyin": "zǒu dào",
+          "gloss": "walk to, reach"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "a",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "gloss": "(measure word)"
+        },
+        {
+          "text": "卖",
+          "pinyin": "mài",
+          "gloss": "to sell"
+        },
+        {
+          "text": "帽子",
+          "pinyin": "mào zi",
+          "gloss": "hat"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "摊子",
+          "pinyin": "tān zi",
+          "gloss": "stall"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "gloss": "in front of"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "停下来",
+          "pinyin": "tíng xià lai",
+          "gloss": "stop"
+        },
+        {
+          "text": "挑",
+          "pinyin": "tiāo",
+          "gloss": "to choose"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "很久",
+          "pinyin": "hěn jiǔ",
+          "gloss": "for a long time"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "小武没注意，走到前面买糖葫芦去了。",
+      "english": "Xiao Wu was not paying attention, and he walked ahead to buy candied hawthorn.",
+      "tokens": [
+        {
+          "text": "小武",
+          "pinyin": "Xiǎo Wǔ",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "gloss": "did not"
+        },
+        {
+          "text": "注意",
+          "pinyin": "zhù yì",
+          "gloss": "to pay attention",
+          "vocab": "注意"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "走到",
+          "pinyin": "zǒu dào",
+          "gloss": "walk to"
+        },
+        {
+          "text": "前面",
+          "pinyin": "qián mian",
+          "gloss": "ahead"
+        },
+        {
+          "text": "买",
+          "pinyin": "mǎi",
+          "gloss": "to buy"
+        },
+        {
+          "text": "糖葫芦",
+          "pinyin": "táng hú lu",
+          "gloss": "candied hawthorn on a stick"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "away"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "等他回头一看，奶奶已经不在身边了。",
+      "english": "When he turned around for a quick look, Grandma was no longer beside him.",
+      "tokens": [
+        {
+          "text": "等",
+          "pinyin": "děng",
+          "gloss": "when"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "回头",
+          "pinyin": "huí tóu",
+          "gloss": "turn around"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "a",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "look"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐ jīng",
+          "gloss": "already"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú here because the next syllable is fourth tone."
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "to be at"
+        },
+        {
+          "text": "身边",
+          "pinyin": "shēn biān",
+          "gloss": "beside"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他很担心，赶快到处找。",
+      "english": "He was very worried and quickly searched everywhere.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "担心",
+          "pinyin": "dān xīn",
+          "gloss": "to worry",
+          "vocab": "担心"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "赶快",
+          "pinyin": "gǎn kuài",
+          "gloss": "quickly"
+        },
+        {
+          "text": "到处",
+          "pinyin": "dào chù",
+          "gloss": "everywhere"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "gloss": "to look for"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他一边找，一边叫奶奶，可是人太多，没有人听到。",
+      "english": "He searched and called for her at the same time, but there were too many people and nobody heard him.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "gloss": "to search"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì here because the next syllable is first tone."
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "gloss": "to call"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "多",
+          "pinyin": "duō",
+          "gloss": "many"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méi yǒu",
+          "gloss": "there was no"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "听到",
+          "pinyin": "tīng dào",
+          "gloss": "to hear"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "他越找越着急，眼睛都红了。",
+      "english": "The more he searched, the more anxious he became, and his eyes were red.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "越",
+          "pinyin": "yuè",
+          "gloss": "the more"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "gloss": "search"
+        },
+        {
+          "text": "越",
+          "pinyin": "yuè",
+          "gloss": "the more"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "眼睛",
+          "pinyin": "yǎn jing",
+          "gloss": "eyes"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "gloss": "even"
+        },
+        {
+          "text": "红",
+          "pinyin": "hóng",
+          "gloss": "red"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(change of state)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "他跑到一个卖花的阿姨面前，问她有没有看见一位老人。",
+      "english": "He ran to a flower seller and asked whether she had seen an elderly person.",
+      "tokens": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "跑到",
+          "pinyin": "pǎo dào",
+          "gloss": "run to"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "a",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "gloss": "(measure word)"
+        },
+        {
+          "text": "卖",
+          "pinyin": "mài",
+          "gloss": "to sell"
+        },
+        {
+          "text": "花",
+          "pinyin": "huā",
+          "gloss": "flowers"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "阿姨",
+          "pinyin": "ā yí",
+          "gloss": "lady"
+        },
+        {
+          "text": "面前",
+          "pinyin": "miàn qián",
+          "gloss": "in front of"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "her"
+        },
+        {
+          "text": "有没有",
+          "pinyin": "yǒu méi yǒu",
+          "gloss": "whether or not"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kàn jiàn",
+          "gloss": "to see"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "gloss": "a",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone."
+        },
+        {
+          "text": "位",
+          "pinyin": "wèi",
+          "gloss": "(measure word)"
+        },
+        {
+          "text": "老人",
+          "pinyin": "lǎo rén",
+          "gloss": "elderly person"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "阿姨说：“我没看见，你别着急，慢慢找。”",
+      "english": "The seller said, “I didn't see her. Don't worry, take your time and keep looking.”",
+      "tokens": [
+        {
+          "text": "阿姨",
+          "pinyin": "ā yí",
+          "gloss": "lady"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "gloss": "did not"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kàn jiàn",
+          "gloss": "see"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "别",
+          "pinyin": "bié",
+          "gloss": "don't"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "worry",
+          "vocab": "着急"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "慢慢",
+          "pinyin": "màn màn",
+          "gloss": "slowly"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "gloss": "look"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "过了不久，他终于看到了奶奶。",
+      "english": "After a while, he finally saw Grandma.",
+      "tokens": [
+        {
+          "text": "过了",
+          "pinyin": "guò le",
+          "gloss": "after (time passed)"
+        },
+        {
+          "text": "不久",
+          "pinyin": "bù jiǔ",
+          "gloss": "soon"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "he"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōng yú",
+          "gloss": "finally",
+          "vocab": "终于"
+        },
+        {
+          "text": "看到",
+          "pinyin": "kàn dào",
+          "gloss": "see"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "奶奶还站在那个卖帽子的摊子旁边，正在等他。",
+      "english": "Grandma was still standing beside the hat stall, waiting for him.",
+      "tokens": [
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "still"
+        },
+        {
+          "text": "站",
+          "pinyin": "zhàn",
+          "gloss": "stand"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "那个",
+          "pinyin": "nà ge",
+          "gloss": "that"
+        },
+        {
+          "text": "卖",
+          "pinyin": "mài",
+          "gloss": "to sell"
+        },
+        {
+          "text": "帽子",
+          "pinyin": "mào zi",
+          "gloss": "hat"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "摊子",
+          "pinyin": "tān zi",
+          "gloss": "stall"
+        },
+        {
+          "text": "旁边",
+          "pinyin": "páng biān",
+          "gloss": "beside"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "正在",
+          "pinyin": "zhèng zài",
+          "gloss": "in the middle of"
+        },
+        {
+          "text": "等",
+          "pinyin": "děng",
+          "gloss": "wait for"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "gloss": "him"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "小武跑过去，着急地说：“奶奶，你去了哪里？我好担心你。”",
+      "english": "Xiao Wu ran over and said anxiously, “Grandma, where did you go? I was so worried about you.”",
+      "tokens": [
+        {
+          "text": "小武",
+          "pinyin": "Xiǎo Wǔ",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "跑",
+          "pinyin": "pǎo",
+          "gloss": "run"
+        },
+        {
+          "text": "过去",
+          "pinyin": "guò qù",
+          "gloss": "over (to)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxiously",
+          "vocab": "着急"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "gloss": "(adverb particle)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "go"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(completed action)"
+        },
+        {
+          "text": "哪里",
+          "pinyin": "nǎ lǐ",
+          "gloss": "where"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "gloss": "really"
+        },
+        {
+          "text": "担心",
+          "pinyin": "dān xīn",
+          "gloss": "worried",
+          "vocab": "担心"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "奶奶笑着说：“虽然人很多，但是我一直站在这里等你。”",
+      "english": "Grandma smiled and said, “Although there were many people, I kept waiting for you here.”",
+      "tokens": [
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "smile"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(continuous particle)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "虽然",
+          "pinyin": "suī rán",
+          "gloss": "although",
+          "vocab": "虽然"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "gloss": "people"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "gloss": "many"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dàn shì",
+          "gloss": "but"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yī zhí",
+          "gloss": "all along",
+          "pinyinNote": "一 is read yì here because the next syllable is second tone."
+        },
+        {
+          "text": "站",
+          "pinyin": "zhàn",
+          "gloss": "stay"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "at"
+        },
+        {
+          "text": "这里",
+          "pinyin": "zhè lǐ",
+          "gloss": "here"
+        },
+        {
+          "text": "等",
+          "pinyin": "děng",
+          "gloss": "wait"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "以后出门，小武一定拉着奶奶的手。",
+      "english": "From now on, when going out, Xiao Wu will definitely hold Grandma's hand.",
+      "tokens": [
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "出门",
+          "pinyin": "chū mén",
+          "gloss": "go out"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "小武",
+          "pinyin": "Xiǎo Wǔ",
+          "gloss": "Xiao Wu (name)"
+        },
+        {
+          "text": "一定",
+          "pinyin": "yī dìng",
+          "gloss": "definitely",
+          "pinyinNote": "一 is read yí here because the next syllable is fourth tone. 一 is usually read yí here before 定 (dìng). The dictionary tone is yī."
+        },
+        {
+          "text": "拉",
+          "pinyin": "lā",
+          "gloss": "hold"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(continuous particle)"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandmother"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "手",
+          "pinyin": "shǒu",
+          "gloss": "hand"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "On a weekend morning, Xiao Wu and his grandmother went to the temple fair. The road was crowded, and the fair was very lively. Grandma wanted to buy a hat, and Xiao Wu wanted to eat candied hawthorn on a stick.\n\nThey reached a stall selling hats, where Grandma stopped to choose for a long time. Xiao Wu was not paying attention, and he walked ahead to buy candied hawthorn. When he turned around for a quick look, Grandma was no longer beside him. He was very worried and quickly searched everywhere. He searched and called for her at the same time, but there were too many people and nobody heard him. The more he searched, the more anxious he became, and his eyes were red.\n\nHe ran to a flower seller and asked whether she had seen an elderly person. The seller said, “I didn't see her. Don't worry, take your time and keep looking.” After a while, he finally saw Grandma. Grandma was still standing beside the hat stall, waiting for him.\n\nXiao Wu ran over and said anxiously, “Grandma, where did you go? I was so worried about you.” Grandma smiled and said, “Although there were many people, I kept waiting for you here.” From now on, when going out, Xiao Wu will definitely hold Grandma's hand.",
+  "vocabulary": [
+    {
+      "word": "热闹",
+      "pinyin": "rè nao",
+      "meaning": "lively, busy and noisy",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "the temple fair was full of people and activity",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "今天的公园很热闹。",
+        "pinyin": "Jīntiān de gōngyuán hěn rè nao.",
+        "english": "The park is very lively today."
+      },
+      "characterBreakdown": [
+        {
+          "character": "热",
+          "meaning": "hot, warm"
+        },
+        {
+          "character": "闹",
+          "meaning": "noisy, make a fuss"
+        }
+      ]
+    },
+    {
+      "word": "注意",
+      "pinyin": "zhù yì",
+      "meaning": "to pay attention; to be careful",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Xiao Wu was not paying attention to where his grandmother was",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "过马路的时候要注意安全。",
+        "pinyin": "Guò mǎlù de shíhou yào zhùyì ānquán.",
+        "english": "When crossing the road, you must pay attention to safety."
+      },
+      "characterBreakdown": [
+        {
+          "character": "注",
+          "meaning": "to pour; to focus (meaning not obvious in this word)"
+        },
+        {
+          "character": "意",
+          "meaning": "meaning, intention, mind"
+        }
+      ]
+    },
+    {
+      "word": "担心",
+      "pinyin": "dān xīn",
+      "meaning": "to worry about",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Xiao Wu was worried about his grandmother",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "妈妈很担心我的身体。",
+        "pinyin": "Māma hěn dān xīn wǒ de shēntǐ.",
+        "english": "Mum is very worried about my health."
+      },
+      "characterBreakdown": [
+        {
+          "character": "担",
+          "meaning": "to carry on the shoulder (meaning not obvious in this word)"
+        },
+        {
+          "character": "心",
+          "meaning": "heart, mind"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, worried, in a hurry",
+      "partOfSpeech": "adjective",
+      "contextMeaning": "Xiao Wu became more and more anxious when he could not find his grandmother",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "你别着急，我们还有时间。",
+        "pinyin": "Nǐ bié zháo jí, wǒmen hái yǒu shíjiān.",
+        "english": "Don't worry, we still have time."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, to attach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "anxious, urgent"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "at the same time (as)",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "he searched and called for her at the same time",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "他一边吃饭，一边看书。",
+        "pinyin": "Tā yī biān chī fàn, yī biān kàn shū.",
+        "english": "He reads while he eats."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side, edge"
+        }
+      ]
+    },
+    {
+      "word": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "after a long search, he finally saw his grandmother",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我们终于到家了。",
+        "pinyin": "Wǒmen zhōng yú dào jiā le.",
+        "english": "We finally got home."
+      },
+      "characterBreakdown": [
+        {
+          "character": "终",
+          "meaning": "end, finish"
+        },
+        {
+          "character": "于",
+          "meaning": "at, in (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "虽然",
+      "pinyin": "suī rán",
+      "meaning": "although, even though",
+      "partOfSpeech": "conjunction",
+      "contextMeaning": "although there were many people, Grandma stayed in one place",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "虽然这个菜很辣，但是我很喜欢吃。",
+        "pinyin": "Suīrán zhège cài hěn là, dànshì wǒ hěn xǐhuan chī.",
+        "english": "Although this dish is very spicy, I really like eating it."
+      },
+      "characterBreakdown": [
+        {
+          "character": "虽",
+          "meaning": "although"
+        },
+        {
+          "character": "然",
+          "meaning": "like this, so (meaning not obvious in this word)"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "热",
+      "pinyin": [
+        "rè"
+      ],
+      "meanings": [
+        "hot",
+        "warm",
+        "enthusiastic"
+      ],
+      "commonWords": [
+        {
+          "word": "热水",
+          "pinyin": "rè shuǐ",
+          "meaning": "hot water"
+        },
+        {
+          "word": "热情",
+          "pinyin": "rè qíng",
+          "meaning": "warm, friendly"
+        },
+        {
+          "word": "热闹",
+          "pinyin": "rè nao",
+          "meaning": "lively, busy"
+        }
+      ]
+    },
+    {
+      "character": "闹",
+      "pinyin": [
+        "nào"
+      ],
+      "meanings": [
+        "noisy",
+        "to make a fuss",
+        "to bother"
+      ],
+      "commonWords": [
+        {
+          "word": "热闹",
+          "pinyin": "rè nao",
+          "meaning": "lively, busy"
+        },
+        {
+          "word": "闹钟",
+          "pinyin": "nào zhōng",
+          "meaning": "alarm clock"
+        },
+        {
+          "word": "吵闹",
+          "pinyin": "chǎo nào",
+          "meaning": "noisy, making a racket"
+        }
+      ]
+    },
+    {
+      "character": "担",
+      "pinyin": [
+        "dān",
+        "dàn"
+      ],
+      "meanings": [
+        "to carry on a shoulder pole",
+        "to bear, to take on",
+        "a load"
+      ],
+      "commonWords": [
+        {
+          "word": "担心",
+          "pinyin": "dān xīn",
+          "meaning": "to worry"
+        },
+        {
+          "word": "负担",
+          "pinyin": "fù dān",
+          "meaning": "burden"
+        },
+        {
+          "word": "担任",
+          "pinyin": "dān rèn",
+          "meaning": "to serve as"
+        }
+      ]
+    },
+    {
+      "character": "心",
+      "pinyin": [
+        "xīn"
+      ],
+      "meanings": [
+        "heart",
+        "mind",
+        "feeling"
+      ],
+      "commonWords": [
+        {
+          "word": "小心",
+          "pinyin": "xiǎo xīn",
+          "meaning": "be careful"
+        },
+        {
+          "word": "放心",
+          "pinyin": "fàng xīn",
+          "meaning": "feel at ease"
+        },
+        {
+          "word": "信心",
+          "pinyin": "xìn xīn",
+          "meaning": "confidence"
+        }
+      ]
+    },
+    {
+      "character": "急",
+      "pinyin": [
+        "jí"
+      ],
+      "meanings": [
+        "anxious, worried",
+        "urgent, hasty"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "anxious"
+        },
+        {
+          "word": "急忙",
+          "pinyin": "jí máng",
+          "meaning": "hurriedly"
+        },
+        {
+          "word": "紧急",
+          "pinyin": "jǐn jí",
+          "meaning": "urgent"
+        }
+      ]
+    },
+    {
+      "character": "注",
+      "pinyin": [
+        "zhù"
+      ],
+      "meanings": [
+        "to pour",
+        "to note down",
+        "to focus"
+      ],
+      "commonWords": [
+        {
+          "word": "注意",
+          "pinyin": "zhù yì",
+          "meaning": "to pay attention"
+        },
+        {
+          "word": "关注",
+          "pinyin": "guān zhù",
+          "meaning": "to pay attention to"
+        },
+        {
+          "word": "注册",
+          "pinyin": "zhù cè",
+          "meaning": "to register"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "虽然…，但是…",
+      "name": "Although…, but…",
+      "explanation": "Use 虽然 to admit a fact, and 但是 to introduce the point that contrasts with it. The two words work as a pair within one sentence.",
+      "usage": "Put 虽然 at the start of the first clause and 但是 at the start of the second clause.",
+      "storyExample": {
+        "chinese": "虽然人很多，但是我一直站在这里等你。",
+        "pinyin": "Suīrán rén hěn duō, dànshì wǒ yī zhí zhàn zài zhè lǐ děng nǐ.",
+        "english": "Although there were many people, I kept waiting for you here."
+      },
+      "extraExample": {
+        "chinese": "虽然今天很冷，但是我们还是出门了。",
+        "pinyin": "Suīrán jīntiān hěn lěng, dànshì wǒmen háishi chūmén le.",
+        "english": "Although it was very cold today, we still went out."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "小武找不到奶奶的时候，心里怎么样？",
+      "questionEnglish": "How did Xiao Wu feel when he could not find Grandma?",
+      "options": [
+        "很担心，很着急",
+        "很累，想回家",
+        "很高兴，在买东西"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The story says he was very worried, searched everywhere quickly, and his eyes turned red from anxiety."
+    },
+    {
+      "question": "奶奶一直在哪里等小武？",
+      "questionEnglish": "Where did Grandma wait for Xiao Wu?",
+      "options": [
+        "在庙会门口",
+        "在卖糖葫芦的摊子前",
+        "在卖帽子的摊子旁边"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "After Xiao Wu went ahead, Grandma stayed beside the hat stall where she had been choosing a hat, and he found her there."
+    },
+    {
+      "question": "以后出门，小武打算怎么做？",
+      "questionEnglish": "What does Xiao Wu decide to do when going out from now on?",
+      "options": [
+        "一个人去买东西",
+        "拉着奶奶的手",
+        "不带奶奶去庙会"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The story ends by saying that from now on, when they go out, Xiao Wu will definitely hold Grandma's hand."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "visiting a temple fair",
+    "generatedAt": "2026-12-24T01:55:23.561Z",
+    "warnings": [
+      "restored the dictionary tone of 一 in 1 place(s) and added notes on the spoken tone",
+      "pinyin tone differs for \"上\": story \"shang\", pinyin-pro \"shàng\"",
+      "pinyin tone differs for \"停下来\": story \"tíng xià lai\", pinyin-pro \"tíng xià lái\"",
+      "pinyin tone differs for \"前面\": story \"qián mian\", pinyin-pro \"qián miàn\"",
+      "the story uses 6 words above HSK 4 (at most 5 allowed): 庙会 (HSK 7–9), 顶 (HSK 5), 糖葫芦 (HSK 6), 回头 (HSK 5), 赶快 (HSK 5), 有没有 (HSK 6). Replace most of them with easier words."
+    ]
+  }
+}
