@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T01:55:23.561Z",
+  "updatedAt": "2026-12-27T10:04:15.540Z",
   "stories": [
+    {
+      "id": "2026-12-27-family-friends",
+      "date": "2026-12-27",
+      "file": "stories/2026-12-27-family-friends.json",
+      "title": "一条消息",
+      "titleEnglish": "One Message",
+      "topic": "family-friends",
+      "pathId": "everyday-life",
+      "pathStep": 4,
+      "targetLevel": 3,
+      "estimatedLevel": "HSK 3",
+      "estimatedReadingMinutes": 12,
+      "characterCount": 232,
+      "generatedAt": "2026-12-27T10:04:15.540Z"
+    },
     {
       "id": "2026-12-24-culture-social",
       "date": "2026-12-24",

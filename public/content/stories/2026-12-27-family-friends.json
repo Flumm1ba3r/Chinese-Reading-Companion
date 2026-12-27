@@ -1,0 +1,1412 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-27-family-friends",
+  "date": "2026-12-27",
+  "title": "一条消息",
+  "titlePinyin": "yī tiáo xiāo xi",
+  "titleEnglish": "One Message",
+  "topic": "family-friends",
+  "pathId": "everyday-life",
+  "pathStep": 4,
+  "targetLevel": 3,
+  "estimatedLevel": "HSK 3",
+  "estimatedReadingMinutes": 12,
+  "sentences": [
+    {
+      "chinese": "周六晚上，周丽一边看电视，一边用手机发消息。",
+      "english": "On Saturday evening, Zhou Li watched TV while sending messages on her phone.",
+      "tokens": [
+        {
+          "text": "周六",
+          "pinyin": "zhōu liù",
+          "gloss": "Saturday"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎn shang",
+          "gloss": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "周丽",
+          "pinyin": "Zhōu Lì",
+          "gloss": "Zhou Li (a name)"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì before the first-tone 边 in speech."
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "gloss": "to watch"
+        },
+        {
+          "text": "电视",
+          "pinyin": "diàn shì",
+          "gloss": "TV"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì before the first-tone 边 in speech."
+        },
+        {
+          "text": "用",
+          "pinyin": "yòng",
+          "gloss": "to use"
+        },
+        {
+          "text": "手机",
+          "pinyin": "shǒu jī",
+          "gloss": "mobile phone"
+        },
+        {
+          "text": "发",
+          "pinyin": "fā",
+          "gloss": "to send"
+        },
+        {
+          "text": "消息",
+          "pinyin": "xiāo xi",
+          "gloss": "message"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "她本来想在同事群里说：“明天的饭馆太远了，我不去了。”",
+      "english": "She had meant to tell her colleagues in the group chat: “The restaurant tomorrow is too far, so I'm not going.”",
+      "tokens": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "本来",
+          "pinyin": "běn lái",
+          "gloss": "originally"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to plan, to intend"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "in, at"
+        },
+        {
+          "text": "同事",
+          "pinyin": "tóng shì",
+          "gloss": "colleague",
+          "vocab": "同事"
+        },
+        {
+          "text": "群",
+          "pinyin": "qún",
+          "gloss": "group (chat)"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "in"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "明天",
+          "pinyin": "míng tiān",
+          "gloss": "tomorrow"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "饭馆",
+          "pinyin": "fàn guǎn",
+          "gloss": "restaurant"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "gloss": "too"
+        },
+        {
+          "text": "远",
+          "pinyin": "yuǎn",
+          "gloss": "far"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú before the fourth-tone 去 in speech."
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "gloss": "to go"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "可是她没看清，把这句话发到了家庭群里。",
+      "english": "But she didn't look carefully, and sent this message to the family group.",
+      "tokens": [
+        {
+          "text": "可是",
+          "pinyin": "kě shì",
+          "gloss": "but"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "gloss": "did not"
+        },
+        {
+          "text": "看清",
+          "pinyin": "kàn qīng",
+          "gloss": "to see clearly"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "gloss": "(marker for moving something)"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "gloss": "this"
+        },
+        {
+          "text": "句",
+          "pinyin": "jù",
+          "gloss": "(measure word for sentences)"
+        },
+        {
+          "text": "话",
+          "pinyin": "huà",
+          "gloss": "sentence, words"
+        },
+        {
+          "text": "发到",
+          "pinyin": "fā dào",
+          "gloss": "to send to"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "家庭",
+          "pinyin": "jiā tíng",
+          "gloss": "family"
+        },
+        {
+          "text": "群",
+          "pinyin": "qún",
+          "gloss": "group (chat)"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "in"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "第二天早上，妈妈打来电话，声音很着急：“丽丽，你今天真的不回来吗？奶奶很担心你。”",
+      "english": "The next morning Mum called, sounding anxious: “Lili, are you really not coming back today? Grandma is very worried about you.”",
+      "tokens": [
+        {
+          "text": "第二天",
+          "pinyin": "dì èr tiān",
+          "gloss": "the next day"
+        },
+        {
+          "text": "早上",
+          "pinyin": "zǎo shang",
+          "gloss": "morning"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "打来",
+          "pinyin": "dǎ lái",
+          "gloss": "to call (someone)"
+        },
+        {
+          "text": "电话",
+          "pinyin": "diàn huà",
+          "gloss": "phone call"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "声音",
+          "pinyin": "shēng yīn",
+          "gloss": "voice"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "着急",
+          "pinyin": "zháo jí",
+          "gloss": "anxious, worried",
+          "vocab": "着急"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "丽丽",
+          "pinyin": "Lì Lì",
+          "gloss": "Lili (Zhou Li's nickname)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "今天",
+          "pinyin": "jīn tiān",
+          "gloss": "today"
+        },
+        {
+          "text": "真的",
+          "pinyin": "zhēn de",
+          "gloss": "really"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "回来",
+          "pinyin": "huí lái",
+          "gloss": "to come back"
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "gloss": "(question particle)"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandma"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "gloss": "very"
+        },
+        {
+          "text": "担心",
+          "pinyin": "dān xīn",
+          "gloss": "to worry",
+          "vocab": "担心"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "周丽这才发现自己发错了群。",
+      "english": "Only then did Zhou Li realise she had posted in the wrong group.",
+      "tokens": [
+        {
+          "text": "周丽",
+          "pinyin": "Zhōu Lì",
+          "gloss": "Zhou Li (a name)"
+        },
+        {
+          "text": "这才",
+          "pinyin": "zhè cái",
+          "gloss": "only then"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fā xiàn",
+          "gloss": "to realise, to notice",
+          "vocab": "发现"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zì jǐ",
+          "gloss": "oneself"
+        },
+        {
+          "text": "发错",
+          "pinyin": "fā cuò",
+          "gloss": "to send by mistake"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "群",
+          "pinyin": "qún",
+          "gloss": "group (chat)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "哥哥也发消息问：“姐，你是不是生气了？”",
+      "english": "Her older brother also sent a message asking: “Sis, are you angry?”",
+      "tokens": [
+        {
+          "text": "哥哥",
+          "pinyin": "gē ge",
+          "gloss": "older brother"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "gloss": "also"
+        },
+        {
+          "text": "发",
+          "pinyin": "fā",
+          "gloss": "to send"
+        },
+        {
+          "text": "消息",
+          "pinyin": "xiāo xi",
+          "gloss": "message"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "gloss": "to ask"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "姐",
+          "pinyin": "jiě",
+          "gloss": "big sister (form of address)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "是不是",
+          "pinyin": "shì bu shì",
+          "gloss": "is it that",
+          "pinyinNote": "In this A-not-A question, 不 is neutral: shì bu shì."
+        },
+        {
+          "text": "生气",
+          "pinyin": "shēng qì",
+          "gloss": "to be angry",
+          "vocab": "生气"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "周丽赶紧一边打电话，一边说：“对不起，我发错群了。我今天一定回去，奶奶的生日我不会不来。”",
+      "english": "Zhou Li quickly phoned back, saying: “Sorry, I posted it in the wrong group. I will definitely come back today, and I won't miss Grandma's birthday.”",
+      "tokens": [
+        {
+          "text": "周丽",
+          "pinyin": "Zhōu Lì",
+          "gloss": "Zhou Li (a name)"
+        },
+        {
+          "text": "赶紧",
+          "pinyin": "gǎn jǐn",
+          "gloss": "quickly"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì before the first-tone 边 in speech."
+        },
+        {
+          "text": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "gloss": "to make a phone call"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一边",
+          "pinyin": "yī biān",
+          "gloss": "while, at the same time",
+          "vocab": "一边",
+          "pinyinNote": "一 is read yì before the first-tone 边 in speech."
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "对不起",
+          "pinyin": "duì bu qǐ",
+          "gloss": "sorry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "发错",
+          "pinyin": "fā cuò",
+          "gloss": "to send by mistake"
+        },
+        {
+          "text": "群",
+          "pinyin": "qún",
+          "gloss": "group (chat)"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "今天",
+          "pinyin": "jīn tiān",
+          "gloss": "today"
+        },
+        {
+          "text": "一定",
+          "pinyin": "yī dìng",
+          "gloss": "definitely",
+          "pinyinNote": "一 is read yí before the fourth-tone 定 in speech."
+        },
+        {
+          "text": "回去",
+          "pinyin": "huí qù",
+          "gloss": "to go back"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandma"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "gloss": "(possessive particle)"
+        },
+        {
+          "text": "生日",
+          "pinyin": "shēng rì",
+          "gloss": "birthday"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not",
+          "pinyinNote": "不 is read bú before the fourth-tone 会 in speech."
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "gloss": "will"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "gloss": "to come"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "妈妈听了，松了一口气，笑着说：“没关系，我还以为你不想回家了呢。”",
+      "english": "Mum listened, felt relieved, and said with a smile: “It's all right, I thought you didn't want to come home.”",
+      "tokens": [
+        {
+          "text": "妈妈",
+          "pinyin": "mā ma",
+          "gloss": "Mum"
+        },
+        {
+          "text": "听",
+          "pinyin": "tīng",
+          "gloss": "to listen, to hear"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "松",
+          "pinyin": "sōng",
+          "gloss": "to relax"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "一口气",
+          "pinyin": "yī kǒu qì",
+          "gloss": "a sigh of relief",
+          "pinyinNote": "一 is read yì before the third-tone 口 in speech."
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "gloss": "to smile"
+        },
+        {
+          "text": "着",
+          "pinyin": "zhe",
+          "gloss": "(continuous particle)"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "没关系",
+          "pinyin": "méi guān xi",
+          "gloss": "it doesn't matter"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "gloss": "I"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "gloss": "still, also"
+        },
+        {
+          "text": "以为",
+          "pinyin": "yǐ wéi",
+          "gloss": "to think (wrongly)"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "gloss": "you"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "gloss": "not"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "gloss": "to want"
+        },
+        {
+          "text": "回家",
+          "pinyin": "huí jiā",
+          "gloss": "to go home"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "呢",
+          "pinyin": "ne",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "chinese": "哥哥在群里说：“原来是误会。”",
+      "english": "Her brother wrote in the group: “So it was a misunderstanding.”",
+      "tokens": [
+        {
+          "text": "哥哥",
+          "pinyin": "gē ge",
+          "gloss": "older brother"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "gloss": "in"
+        },
+        {
+          "text": "群",
+          "pinyin": "qún",
+          "gloss": "group (chat)"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "gloss": "in"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "gloss": "to say"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "原来",
+          "pinyin": "yuán lái",
+          "gloss": "so, it turns out"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "误会",
+          "pinyin": "wù huì",
+          "gloss": "misunderstanding",
+          "vocab": "误会"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ],
+      "paragraphEnd": true
+    },
+    {
+      "chinese": "周丽以后发消息前，一定先看清楚是哪个群。",
+      "english": "From now on, before sending a message, Zhou Li will make sure to check carefully which group she is in.",
+      "tokens": [
+        {
+          "text": "周丽",
+          "pinyin": "Zhōu Lì",
+          "gloss": "Zhou Li (a name)"
+        },
+        {
+          "text": "以后",
+          "pinyin": "yǐ hòu",
+          "gloss": "from now on"
+        },
+        {
+          "text": "发",
+          "pinyin": "fā",
+          "gloss": "to send"
+        },
+        {
+          "text": "消息",
+          "pinyin": "xiāo xi",
+          "gloss": "message"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "gloss": "before"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一定",
+          "pinyin": "yī dìng",
+          "gloss": "definitely",
+          "pinyinNote": "一 is read yí before the fourth-tone 定 in speech."
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "gloss": "first"
+        },
+        {
+          "text": "看清楚",
+          "pinyin": "kàn qīng chu",
+          "gloss": "to check clearly"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "gloss": "to be"
+        },
+        {
+          "text": "哪个",
+          "pinyin": "nǎ ge",
+          "gloss": "which"
+        },
+        {
+          "text": "群",
+          "pinyin": "qún",
+          "gloss": "group (chat)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "chinese": "奶奶过生日那天，她一早就回家了，全家人一起包饺子。",
+      "english": "On Grandma's birthday she went home early in the morning, and the whole family made dumplings together.",
+      "tokens": [
+        {
+          "text": "奶奶",
+          "pinyin": "nǎi nai",
+          "gloss": "grandma"
+        },
+        {
+          "text": "过",
+          "pinyin": "guò",
+          "gloss": "to celebrate"
+        },
+        {
+          "text": "生日",
+          "pinyin": "shēng rì",
+          "gloss": "birthday"
+        },
+        {
+          "text": "那天",
+          "pinyin": "nà tiān",
+          "gloss": "that day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "gloss": "she"
+        },
+        {
+          "text": "一早",
+          "pinyin": "yī zǎo",
+          "gloss": "early in the morning",
+          "pinyinNote": "一 is read yì before the third-tone 早 in speech."
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "gloss": "at once, right away"
+        },
+        {
+          "text": "回家",
+          "pinyin": "huí jiā",
+          "gloss": "to go home"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "gloss": "(particle)"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "全家人",
+          "pinyin": "quán jiā rén",
+          "gloss": "the whole family"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yī qǐ",
+          "gloss": "together",
+          "pinyinNote": "一 is read yì before the third-tone 起 in speech."
+        },
+        {
+          "text": "包",
+          "pinyin": "bāo",
+          "gloss": "to wrap"
+        },
+        {
+          "text": "饺子",
+          "pinyin": "jiǎo zi",
+          "gloss": "dumplings"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "paragraphEnd": true
+    }
+  ],
+  "englishTranslation": "On Saturday evening, Zhou Li watched TV while sending messages on her phone. She had meant to tell her colleagues in the group chat: “The restaurant tomorrow is too far, so I'm not going.” But she didn't look carefully, and sent this message to the family group.\n\nThe next morning Mum called, sounding anxious: “Lili, are you really not coming back today? Grandma is very worried about you.” Only then did Zhou Li realise she had posted in the wrong group. Her older brother also sent a message asking: “Sis, are you angry?”\n\nZhou Li quickly phoned back, saying: “Sorry, I posted it in the wrong group. I will definitely come back today, and I won't miss Grandma's birthday.” Mum listened, felt relieved, and said with a smile: “It's all right, I thought you didn't want to come home.” Her brother wrote in the group: “So it was a misunderstanding.”\n\nFrom now on, before sending a message, Zhou Li will make sure to check carefully which group she is in. On Grandma's birthday she went home early in the morning, and the whole family made dumplings together.",
+  "vocabulary": [
+    {
+      "word": "误会",
+      "pinyin": "wù huì",
+      "meaning": "to misunderstand; misunderstanding",
+      "partOfSpeech": "verb, noun",
+      "contextMeaning": "a mix-up: the family took her message the wrong way",
+      "hskLevel": 4,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "他误会了我的意思。",
+        "pinyin": "Tā wù huì le wǒ de yì si.",
+        "english": "He misunderstood what I meant."
+      },
+      "characterBreakdown": [
+        {
+          "character": "误",
+          "meaning": "mistake, wrong"
+        },
+        {
+          "character": "会",
+          "meaning": "meet; understand (meaning not obvious in this word)"
+        }
+      ]
+    },
+    {
+      "word": "生气",
+      "pinyin": "shēng qì",
+      "meaning": "to be angry, to get upset",
+      "partOfSpeech": "verb",
+      "contextMeaning": "upset with someone; the brother asks whether she is angry",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "new",
+      "example": {
+        "chinese": "妈妈不生我的气了。",
+        "pinyin": "Mā ma bù shēng wǒ de qì le.",
+        "english": "Mum is no longer angry with me."
+      },
+      "characterBreakdown": [
+        {
+          "character": "生",
+          "meaning": "to be born; to grow (meaning not obvious in this word)"
+        },
+        {
+          "character": "气",
+          "meaning": "air; breath; temper"
+        }
+      ]
+    },
+    {
+      "word": "担心",
+      "pinyin": "dān xīn",
+      "meaning": "to worry",
+      "partOfSpeech": "verb",
+      "contextMeaning": "Grandma is worried about Zhou Li not coming home",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别担心，我明天就回来。",
+        "pinyin": "Bié dān xīn, wǒ míng tiān jiù huí lái.",
+        "english": "Don't worry, I'll be back tomorrow."
+      },
+      "characterBreakdown": [
+        {
+          "character": "担",
+          "meaning": "to carry on the shoulders (meaning not obvious in this word)"
+        },
+        {
+          "character": "心",
+          "meaning": "heart, mind"
+        }
+      ]
+    },
+    {
+      "word": "着急",
+      "pinyin": "zháo jí",
+      "meaning": "anxious, in a hurry",
+      "partOfSpeech": "adjective, verb",
+      "contextMeaning": "Mum sounds anxious on the phone",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "别着急，慢慢说。",
+        "pinyin": "Bié zháo jí, màn man shuō.",
+        "english": "Don't panic, take your time and tell me slowly."
+      },
+      "characterBreakdown": [
+        {
+          "character": "着",
+          "meaning": "to touch, to reach (meaning not obvious in this word)"
+        },
+        {
+          "character": "急",
+          "meaning": "urgent, anxious"
+        }
+      ]
+    },
+    {
+      "word": "同事",
+      "pinyin": "tóng shì",
+      "meaning": "colleague",
+      "partOfSpeech": "noun",
+      "contextMeaning": "people from Zhou Li's work, in a separate group chat",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我和同事一起去吃午饭。",
+        "pinyin": "Wǒ hé tóng shì yī qǐ qù chī wǔ fàn.",
+        "english": "My colleagues and I are going to have lunch together."
+      },
+      "characterBreakdown": [
+        {
+          "character": "同",
+          "meaning": "same, together"
+        },
+        {
+          "character": "事",
+          "meaning": "matter, affair, work"
+        }
+      ]
+    },
+    {
+      "word": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "to discover, to notice",
+      "partOfSpeech": "verb",
+      "contextMeaning": "she only realises her mistake after thinking about it",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我发现他今天很高兴。",
+        "pinyin": "Wǒ fā xiàn tā jīn tiān hěn gāo xìng.",
+        "english": "I noticed that he is very happy today."
+      },
+      "characterBreakdown": [
+        {
+          "character": "发",
+          "meaning": "to send out, to issue"
+        },
+        {
+          "character": "现",
+          "meaning": "to appear; now"
+        }
+      ]
+    },
+    {
+      "word": "一边",
+      "pinyin": "yī biān",
+      "meaning": "at the same time, while",
+      "partOfSpeech": "adverb",
+      "contextMeaning": "doing two things at once: watching TV and texting, or calling and speaking",
+      "hskLevel": 3,
+      "hskSource": "list",
+      "introduction": "previous",
+      "example": {
+        "chinese": "我喜欢一边听音乐，一边做饭。",
+        "pinyin": "Wǒ xǐ huan yī biān tīng yīn yuè, yī biān zuò fàn.",
+        "english": "I like to listen to music while cooking."
+      },
+      "characterBreakdown": [
+        {
+          "character": "一",
+          "meaning": "one"
+        },
+        {
+          "character": "边",
+          "meaning": "side, edge"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character": "误",
+      "pinyin": [
+        "wù"
+      ],
+      "meanings": [
+        "mistake; wrong; to delay"
+      ],
+      "commonWords": [
+        {
+          "word": "误会",
+          "pinyin": "wù huì",
+          "meaning": "misunderstanding"
+        },
+        {
+          "word": "耽误",
+          "pinyin": "dān wu",
+          "meaning": "to delay, to hold up"
+        },
+        {
+          "word": "错误",
+          "pinyin": "cuò wù",
+          "meaning": "mistake, error"
+        }
+      ]
+    },
+    {
+      "character": "生",
+      "pinyin": [
+        "shēng"
+      ],
+      "meanings": [
+        "to be born; to grow; life; raw"
+      ],
+      "commonWords": [
+        {
+          "word": "生气",
+          "pinyin": "shēng qì",
+          "meaning": "to be angry"
+        },
+        {
+          "word": "生日",
+          "pinyin": "shēng rì",
+          "meaning": "birthday"
+        },
+        {
+          "word": "学生",
+          "pinyin": "xué sheng",
+          "meaning": "student"
+        }
+      ]
+    },
+    {
+      "character": "担",
+      "pinyin": [
+        "dān"
+      ],
+      "meanings": [
+        "to carry on a shoulder pole; to take on; to bear"
+      ],
+      "commonWords": [
+        {
+          "word": "担心",
+          "pinyin": "dān xīn",
+          "meaning": "to worry"
+        },
+        {
+          "word": "担任",
+          "pinyin": "dān rèn",
+          "meaning": "to serve as"
+        },
+        {
+          "word": "负担",
+          "pinyin": "fù dān",
+          "meaning": "burden"
+        }
+      ]
+    },
+    {
+      "character": "着",
+      "pinyin": [
+        "zháo",
+        "zhe"
+      ],
+      "meanings": [
+        "to touch, to reach; (particle showing a continuing state)"
+      ],
+      "commonWords": [
+        {
+          "word": "着急",
+          "pinyin": "zháo jí",
+          "meaning": "anxious"
+        },
+        {
+          "word": "睡着",
+          "pinyin": "shuì zháo",
+          "meaning": "to fall asleep"
+        },
+        {
+          "word": "穿着",
+          "pinyin": "chuān zhe",
+          "meaning": "wearing (clothes)"
+        }
+      ]
+    },
+    {
+      "character": "同",
+      "pinyin": [
+        "tóng"
+      ],
+      "meanings": [
+        "same; together; alike"
+      ],
+      "commonWords": [
+        {
+          "word": "同事",
+          "pinyin": "tóng shì",
+          "meaning": "colleague"
+        },
+        {
+          "word": "同学",
+          "pinyin": "tóng xué",
+          "meaning": "classmate"
+        },
+        {
+          "word": "同意",
+          "pinyin": "tóng yì",
+          "meaning": "to agree"
+        }
+      ]
+    },
+    {
+      "character": "发",
+      "pinyin": [
+        "fā"
+      ],
+      "meanings": [
+        "to send out; to express; to issue"
+      ],
+      "commonWords": [
+        {
+          "word": "发现",
+          "pinyin": "fā xiàn",
+          "meaning": "to discover"
+        },
+        {
+          "word": "发消息",
+          "pinyin": "fā xiāo xi",
+          "meaning": "to send a message"
+        },
+        {
+          "word": "发展",
+          "pinyin": "fā zhǎn",
+          "meaning": "to develop"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "一边…一边…",
+      "name": "Two actions at the same time",
+      "explanation": "Put 一边 before each action to say that two things happen at the same time. The subject comes first, and each 一边 is followed by a verb phrase.",
+      "usage": "Use it when one person does two ongoing actions together, such as watching and texting, or talking while doing something else.",
+      "storyExample": {
+        "chinese": "周丽一边看电视，一边用手机发消息。",
+        "pinyin": "Zhōu Lì yī biān kàn diàn shì, yī biān yòng shǒu jī fā xiāo xi.",
+        "english": "Zhou Li watched TV while sending messages on her phone."
+      },
+      "extraExample": {
+        "chinese": "他一边吃饭，一边看新闻。",
+        "pinyin": "Tā yī biān chī fàn, yī biān kàn xīn wén.",
+        "english": "He reads the news while eating."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question": "妈妈为什么给周丽打电话？",
+      "questionEnglish": "Why did Mum call Zhou Li?",
+      "options": [
+        "妈妈以为周丽今天不回家",
+        "妈妈想让周丽去饭馆",
+        "妈妈想借周丽的手机"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Mum asks whether Zhou Li is really not coming back today, because the message in the family group seemed to say she would not go. Mum was worried about Grandma's birthday."
+    },
+    {
+      "question": "周丽发错群以后，她怎么做？",
+      "questionEnglish": "What did Zhou Li do after she posted in the wrong group?",
+      "options": [
+        "她请哥哥替她去奶奶家",
+        "她什么也不说，等大家忘记",
+        "她一边打电话，一边道歉"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "In the third paragraph she phoned Mum at once, apologised, and explained that she had posted in the wrong group and would come home today."
+    },
+    {
+      "question": "以后周丽会怎么做？",
+      "questionEnglish": "What will Zhou Li do from now on?",
+      "options": [
+        "以后她再也不用手机发消息了",
+        "以后她发消息前会先看清楚是哪个群",
+        "以后她不跟同事一起吃饭了"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The last paragraph says that from now on, before sending a message, she will check carefully which group she is in. The lesson follows from her mistake."
+    }
+  ],
+  "generationMetadata": {
+    "source": "generated",
+    "model": "claude-haiku-5-5",
+    "promptVersion": "4",
+    "scenario": "a misunderstanding in a group chat",
+    "generatedAt": "2026-12-27T10:04:15.540Z",
+    "warnings": [
+      "pinyin tone differs for \"看清楚\": story \"kàn qīng chu\", pinyin-pro \"kàn qīng chǔ\""
+    ]
+  }
+}
